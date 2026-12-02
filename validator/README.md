@@ -54,20 +54,5 @@ Installing these dependencies does not provide an Oriana platform, corporate
 Validator executable, XSD bundle, platform DACPAC or private access credentials.
 Those are external prerequisites, not bundled services.
 
-## Validating a Package
-
-Start with static validation, which does not connect to or deploy an application:
-
-```powershell
-.\.venv\Scripts\python.exe -m oriana_codegen.cli validate C:\path\to\candidate --stage static_integrity
-```
-
-For schema validation, supply the matching XSD bundle through `--xsd-dir` or
-`ORIANA_XSD_DIR`. Corporate validation additionally needs the external Validator
-and its configuration, matching DACPAC directory and verified build manifest.
-Runtime acceptance needs an approved, isolated target and an application-specific
-test file (see `runtime/*.example.json` for the configuration shape); that test
-file is the kind of artifact the full project keeps under `deploy_tests`.
-
 Copy `.env_example` to `.env` and fill in the paths relevant to your environment;
 never commit `.env`, `runtime.local.json` or `runtime.credentials`.
