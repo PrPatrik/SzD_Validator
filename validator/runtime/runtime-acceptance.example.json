@@ -1,0 +1,37 @@
+{
+  "format_version": "1",
+  "target_id": "REPLACE_WITH_ISOLATED_TARGET",
+  "target_sha256": "REPLACE_WITH_TARGET_MODEL_SHA256",
+  "package_hash": "REPLACE_WITH_VALIDATED_PACKAGE_HASH",
+  "specification": {
+    "id": "SPEC-001",
+    "version": "1",
+    "file": "specification.md",
+    "sha256": "REPLACE_WITH_REVIEWED_SPEC_SHA256"
+  },
+  "required_criteria": ["AC-001", "AC-CRUD-001", "AC-CRUD-002"],
+  "isolated_target": true,
+  "deploy": true,
+  "sql": [
+    {
+      "forward": {
+        "file": "package\\SQL\\CreateTestEntity.sql",
+        "sha256": "REPLACE_WITH_SQL_SHA256"
+      },
+      "rollback": {
+        "file": "rollback\\RestoreTestEntity.sql",
+        "sha256": "REPLACE_WITH_ROLLBACK_SHA256"
+      }
+    }
+  ],
+  "smoke": [
+    {
+      "file": "runtime-smoke.local.json",
+      "sha256": "REPLACE_WITH_SMOKE_PLAN_SHA256"
+    }
+  ],
+  "forms": {
+    "file": "runtime-forms.local.json",
+    "sha256": "REPLACE_WITH_FORMS_PLAN_SHA256"
+  }
+}
