@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ServiceBookRecord] AS record
+WHERE record.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="RecordID">
+      <Definition><![CDATA[
+record.[RecordID]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ServiceBookRecord_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="VehicleID">
+      <Definition><![CDATA[
+record.[VehicleID]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="ServicedOn">
+      <Definition><![CDATA[
+record.[ServicedOn]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="WorkType">
+      <Definition><![CDATA[
+record.[WorkType]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="OdometerKm">
+      <Definition><![CDATA[
+record.[OdometerKm]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="OdometerKmInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), record.[OdometerKm]) AS [OdometerKmInput]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="Cost">
+      <Definition><![CDATA[
+record.[Cost]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="CostInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), record.[Cost]) AS [CostInput]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+record.[Created]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+record.[CreatedByID]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+record.[LastModified]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+record.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+record.[Deleted]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_ServiceBookRecord_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[record.[RecordID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_StockGuard_EditForm.Movement_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_StockGuardMovement</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_StockGuardMovementEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_ItemID">
+      <Rules>
+        <!-- T-AC12 (item leg): item selection is mandatory; '0' guards the lookup's empty-FK
+             state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ItemID##]' == '' || '[##Field.ItemID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ItemID</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Movement_Item#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC7-T-AC9: real QueryTextBox lookup against OEXP_StockGuardItem, grounded
+               verbatim on round-0003's proven live QueryTextBox grammar -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_ItemID</Name>
+          <BindingName>ItemID</BindingName>
+          <Screen>Screen_OEXP_StockGuardItemQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_StockGuardItemQTB</DataDefinition>
+          <KeyColumnDefinition>item.ItemID</KeyColumnDefinition>
+          <ValueColumn>ItemName</ValueColumn>
+          <Width>280</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Direction">
+      <Rules>
+        <!-- T-AC11: no default value; empty Direction is rejected -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Direction##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Direction</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Movement_Direction#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Direction</Name>
+          <BindingName>Direction</BindingName>
+          <ComboDefinition>Combo_OEXP_StockGuardDirection</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_QuantityInput">
+      <Rules>
+        <!-- T-AC12: reject empty Quantity -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.QuantityInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_QuantityInput</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Movement_Quantity#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_QuantityInput</Name>
+          <BindingName>QuantityInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC13: digits only, 1..99999, no silent rounding. Stock-sufficiency (T-AC10) is
+               checked by the BO OnValidate, which also needs the chosen Item and Direction, so it
+               is not duplicated in this single-field rule. -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.QuantityInput##]'
+DECLARE @Quantity INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Quantity = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Quantity IS NULL OR @Quantity NOT BETWEEN 1 AND 99999
+    THEN N'[#OEXP_StockGuard_BusinessObject.InvalidQuantity#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Quantity">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Quantity</Name>
+          <BindingName>Quantity</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.QuantityInput##]'
+DECLARE @Quantity INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Quantity = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Quantity BETWEEN 1 AND 99999 THEN @Quantity END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MovedOn">
+      <Rules>
+        <!-- T-AC14: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.MovedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_MovedOn</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Movement_MovedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_MovedOn</Name>
+          <BindingName>MovedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MovementID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_MovementID</Name>
+          <BindingName>MovementID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Movement_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Movement_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

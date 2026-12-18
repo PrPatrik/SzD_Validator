@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LibraryDeskLoan] AS loan
+INNER JOIN [dbo].[OEXP_LibraryDeskBook] AS book
+    ON book.[BookID] = loan.[BookID]
+    AND book.[Deleted] = 0
+WHERE loan.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="Title">
+      <Definition><![CDATA[
+book.[Title]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="ReaderName">
+      <Definition><![CDATA[
+loan.[ReaderName]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="LoanedOn">
+      <Definition><![CDATA[
+loan.[LoanedOn]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="DueOn">
+      <Definition><![CDATA[
+loan.[DueOn]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="ReturnedOn">
+      <Definition><![CDATA[
+loan.[ReturnedOn]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="OverdueDays">
+      <!-- T-AC16/T-AC17: active loan uses today vs DueOn; closed loan uses ReturnedOn vs DueOn,
+           both floored at 0. The "today" dependency means the SQL read-back oracle must run the
+           same day as the UI check, per the spec's own note. -->
+      <Definition><![CDATA[
+CASE WHEN loan.[ReturnedOn] IS NULL
+    THEN CASE WHEN DATEDIFF(DAY, loan.[DueOn], CONVERT(DATE, GETDATE())) > 0
+        THEN DATEDIFF(DAY, loan.[DueOn], CONVERT(DATE, GETDATE())) ELSE 0 END
+    ELSE CASE WHEN DATEDIFF(DAY, loan.[DueOn], loan.[ReturnedOn]) > 0
+        THEN DATEDIFF(DAY, loan.[DueOn], loan.[ReturnedOn]) ELSE 0 END
+END AS [OverdueDays]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="LoanID">
+      <Definition><![CDATA[
+loan.[LoanID]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_LibraryDeskLoan_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_MeterReadingRead] AS reading
+WHERE reading.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="PreviousValue">
+      <Definition><![CDATA[
+reading.[PreviousValue]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="CurrentValue">
+      <Definition><![CDATA[
+reading.[CurrentValue]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="UnitPrice">
+      <Definition><![CDATA[
+reading.[UnitPrice]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="Consumption">
+      <Definition><![CDATA[
+reading.[Consumption]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="Cost">
+      <Definition><![CDATA[
+reading.[Cost]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="ReadID">
+      <Definition><![CDATA[
+reading.[ReadID]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_MeterReadingRead_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

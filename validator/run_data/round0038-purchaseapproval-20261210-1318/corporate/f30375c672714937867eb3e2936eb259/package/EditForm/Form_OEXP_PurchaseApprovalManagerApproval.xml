@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_PurchaseApproval_ManagerApproval</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_PurchaseApprovalManagerApprovalEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_Subject">
+      <!-- GROUNDING CAVEAT: Subject/Amount/Justification are joined in from the Head table by
+           this form's own DataDefinition but are not declared on this BO's own <Fields> list —
+           same explicitly-ungrounded extension of the Head/Step pattern as round-0037's
+           equivalent read-only joined fields. -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Subject</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Subject#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Subject</Name>
+          <BindingName>Subject</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Amount">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Amount</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Amount#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Amount</Name>
+          <BindingName>Amount</BindingName>
+          <Precision>2</Precision>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Justification">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Justification</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Justification#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Justification</Name>
+          <BindingName>Justification</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Decision">
+      <Rules>
+        <!-- T-AC18: no default value; empty Decision is rejected -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Decision##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Decision</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Decision#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Decision</Name>
+          <BindingName>Decision</BindingName>
+          <ComboDefinition>Combo_OEXP_PurchaseApprovalDecision</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Comment">
+      <Rules>
+        <!-- T-AC19: Comment required only when Decision=Rejected; empty Comment allowed when
+             Decision=Approved -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Decision##]' == 'Rejected' && '[##Field.Comment##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Comment</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Comment#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Comment</Name>
+          <BindingName>Comment</BindingName>
+          <MaxLength>1000</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Done">
+      <!-- T-AC9/T-AC14: saving with a valid Decision (and Comment when Rejected) completes the
+           step; Done is computed true on every successful save -->
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>CheckBox</Type>
+          <Name>CheckBox_Done</Name>
+          <BindingName>Done</BindingName>
+          <ComputedValue type="Constant" return="boolean" default="true">true</ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ManagerApprovalID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ManagerApprovalID</Name>
+          <BindingName>ManagerApprovalID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.ManagerApproval_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

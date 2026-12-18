@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+<SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PlantJournalPlant] AS plant
+WHERE plant.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+<Columns>
+<Column name="Name">
+<Definition><![CDATA[
+plant.[Name]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="Location">
+<Definition><![CDATA[
+plant.[Location]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="PlantID">
+<Definition><![CDATA[
+plant.[PlantID]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+<OutFilter><Alias>OEXP_PlantJournalPlant_ID</Alias><Type>Out</Type></OutFilter>
+</Column>
+</Columns>
+
+</DataDefinition>

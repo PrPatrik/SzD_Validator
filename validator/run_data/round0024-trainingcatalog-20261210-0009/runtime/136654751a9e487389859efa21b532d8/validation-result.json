@@ -1,0 +1,174 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "FAIL",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261210001019.6745",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 879227.8246999485,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round24.py",
+    "test_sha256": "538a1736f18506bce7eb962e2ada323c417071896815b84c8bb96470f86f7e7e",
+    "package_hash": "9887fb5486352f6c8f8b9db7ced3bea6187b8b71d3a9691aab06a52073d828aa",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0024-trainingcatalog-20261210-0009\\runtime\\136654751a9e487389859efa21b532d8",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0024-trainingcatalog-20261210-0009\\runtime\\136654751a9e487389859efa21b532d8\\report.json",
+    "restore": "PASS",
+    "checks": {
+      "baseline_restored": "PASS",
+      "fixture_cleanup": "PASS",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "PASS",
+        "criterion_id": "T-AC1",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC2",
+        "status": "PASS",
+        "criterion_id": "T-AC2",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC3",
+        "status": "FAIL",
+        "criterion_id": "T-AC3",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC4",
+        "status": "PASS",
+        "criterion_id": "T-AC4",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC5",
+        "status": "PASS",
+        "criterion_id": "T-AC5",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC6",
+        "status": "PASS",
+        "criterion_id": "T-AC6",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC7",
+        "status": "PASS",
+        "criterion_id": "T-AC7",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC8",
+        "status": "PASS",
+        "criterion_id": "T-AC8",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC9",
+        "status": "PASS",
+        "criterion_id": "T-AC9",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC10",
+        "status": "PASS",
+        "criterion_id": "T-AC10",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC11",
+        "status": "PASS",
+        "criterion_id": "T-AC11",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC12",
+        "message": "Native BoolSearch tri-state cycle is unavailable."
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC13",
+        "message": "Native BoolSearch tri-state cycle is unavailable."
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC14",
+        "message": "Native BoolSearch tri-state cycle is unavailable."
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC15",
+        "message": "Native BoolSearch tri-state cycle is unavailable."
+      },
+      {
+        "id": "T-AC16",
+        "status": "PASS",
+        "criterion_id": "T-AC16",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC17",
+        "message": "Native BoolSearch tri-state cycle is unavailable."
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "PASS",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "X-AC-DELETED",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-DELETED",
+        "message": "Native BoolSearch tri-state cycle is unavailable."
+      }
+    ],
+    "lock_retained": false,
+    "application_diagnostics": [
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261210001019.6745",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

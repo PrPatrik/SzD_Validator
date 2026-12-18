@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_CourseDesk_DisplayDefinition.RundownLesson_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_CourseDeskRundownLesson</DataDefinition>
+  <UniqueIDColumn>LessonID</UniqueIDColumn>
+  <OutFilterColumn>LessonID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">Position</By>
+    <By direction="Asc">LessonID</By>
+  </Order>
+  <Columns>
+    <Column name="Position">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.RundownLesson_Position#]</Caption>
+    </Column>
+    <Column name="Title">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.RundownLesson_Title#]</Caption>
+    </Column>
+    <Column name="LessonTypeLabel">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.RundownLesson_LessonType#]</Caption>
+    </Column>
+    <Column name="DurationMinutes">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.RundownLesson_DurationMinutes#]</Caption>
+    </Column>
+    <Column name="LessonID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="CourseID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- Grounded verbatim on round-0018's RundownSegment hidden master-context filter:
+           reads the master's selected OutFilter value via [##Filter.X##] and re-applies it
+           as the detail's own filter default/computed value, so the grid only shows the
+           selected course's lessons; no selection ⇒ empty grid (0 is never a real CourseID). -->
+      <Control>
+        <Type>TextSearch</Type>
+        <Name>FilterCourseContext</Name>
+        <Caption>[#OEXP_CourseDesk_DisplayDefinition.RundownLesson_FilterCourseContext#]</Caption>
+        <ConnectedColumnDefinition>lesson.[CourseID]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <DefaultValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_CourseDeskRundownCourse_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></DefaultValue>
+        <ComputedValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_CourseDeskRundownCourse_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></ComputedValue>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

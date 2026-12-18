@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="HUF">[#OEXP_DonationDrive_Enum.HUF#]</Value>
+      <Value key="EUR">[#OEXP_DonationDrive_Enum.EUR#]</Value>
+      <Value key="USD">[#OEXP_DonationDrive_Enum.USD#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

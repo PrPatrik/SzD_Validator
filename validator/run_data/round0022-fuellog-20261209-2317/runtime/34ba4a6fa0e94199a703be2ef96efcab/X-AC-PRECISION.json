@@ -1,0 +1,37 @@
+{
+  "id": "X-AC-PRECISION",
+  "criterion_id": "X-AC-PRECISION",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "TotalPrice",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 55,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "27000.00",
+        "TotalPriceInput": "27000.00",
+        "UnitPrice": "600.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "TotalPrice",
+      "record_id": 55,
+      "committed_unchanged": true
+    }
+  ]
+}

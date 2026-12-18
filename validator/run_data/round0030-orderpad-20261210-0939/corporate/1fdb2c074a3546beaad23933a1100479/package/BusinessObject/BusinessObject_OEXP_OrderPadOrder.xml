@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_OrderPad_BusinessObject.Order#]</Caption>
+  <Guid>81d4d1cc-4fb3-4b4d-af71-f74d95b45b36</Guid>
+  <DataTable>OEXP_OrderPadOrder</DataTable>
+  <UniqueIDColumn>OrderID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="OrderID" />
+    <Field name="OrderNumber" />
+    <Field name="CustomerName" />
+    <Field name="Status">
+      <!-- T-AC2: new records default to Draft -->
+      <DefaultValue type="Constant" return="string" default="">Draft</DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_OrderPad_BusinessObject.Order_Invalid#]"><![CDATA[
+DECLARE @OrderNumber NVARCHAR(MAX) = N'[##Field.OrderNumber##]'
+DECLARE @CustomerName NVARCHAR(MAX) = N'[##Field.CustomerName##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@OrderNumber)), N'') IS NULL OR DATALENGTH(@OrderNumber) > 60
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.RequiredOrderNumber#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@CustomerName)), N'') IS NULL OR DATALENGTH(@CustomerName) > 240
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.RequiredCustomerName#]'
+ELSE IF N'[##Field.Status##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Draft', N'Placed', N'Cancelled')
+    OR DATALENGTH(N'[##Field.Status##]') <> 2 * LEN(N'[##Field.Status##]')
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.InvalidStatus#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

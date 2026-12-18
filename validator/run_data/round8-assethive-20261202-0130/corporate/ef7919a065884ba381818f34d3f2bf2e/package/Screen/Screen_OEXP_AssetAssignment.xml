@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+    <Caption>Kiadások</Caption>
+    <Width>1000</Width>
+    <Height>650</Height>
+    <Component>Component_OEXP_AssetAssignment</Component>
+</Screen>

@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PurchaseApproval_Head] AS head
+LEFT JOIN [dbo].[OEXP_PurchaseApproval_ManagerApproval] AS mgr
+    ON mgr.[RequestID] = head.[RequestID]
+    AND mgr.[Deleted] = 0
+LEFT JOIN [dbo].[OEXP_PurchaseApproval_FinanceApproval] AS fin
+    ON fin.[RequestID] = head.[RequestID]
+    AND fin.[Deleted] = 0
+CROSS APPLY
+(
+    SELECT CASE
+        WHEN fin.[FinanceApprovalID] IS NOT NULL AND fin.[Decision] = N'Approved' THEN N'Approved'
+        WHEN fin.[FinanceApprovalID] IS NOT NULL AND fin.[Decision] = N'Rejected' THEN N'Rejected'
+        WHEN mgr.[ManagerApprovalID] IS NOT NULL AND mgr.[Decision] = N'Rejected' THEN N'Rejected'
+        WHEN mgr.[ManagerApprovalID] IS NOT NULL AND mgr.[Decision] = N'Approved' AND head.[Amount] <= 1000000 THEN N'Approved'
+        WHEN mgr.[ManagerApprovalID] IS NOT NULL AND mgr.[Decision] = N'Approved' AND head.[Amount] > 1000000 THEN N'PendingFinance'
+        WHEN mgr.[ManagerApprovalID] IS NOT NULL THEN N'PendingManager'
+        WHEN head.[Amount] <= 100000 THEN N'Approved'
+        ELSE N'PendingManager'
+    END AS [StatusCode]
+) AS status_calc
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS statusLabel
+    ON statusLabel.[TableName] = N'OEXP_PurchaseApproval_Enum'
+    AND statusLabel.[FieldName] = status_calc.[StatusCode]
+    AND statusLabel.[Lang] = N'[##Session.Language##]'
+    AND statusLabel.[Deleted] = 0
+WHERE head.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="Subject">
+      <Definition><![CDATA[
+head.[Subject]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Amount">
+      <Definition><![CDATA[
+head.[Amount]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Currency">
+      <Definition><![CDATA[
+head.[Currency]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="StatusLabel">
+      <!-- T-AC20/T-AC22/T-AC25: read-only query aggregate — the current status is derived
+           purely from which step rows exist and their recorded Decision, never a
+           stored/trigger-maintained column (same technique as round-0037's StepLabel) -->
+      <Definition><![CDATA[
+ISNULL(statusLabel.[Label], status_calc.[StatusCode]) AS [StatusLabel]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="RequestID">
+      <Definition><![CDATA[
+head.[RequestID]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

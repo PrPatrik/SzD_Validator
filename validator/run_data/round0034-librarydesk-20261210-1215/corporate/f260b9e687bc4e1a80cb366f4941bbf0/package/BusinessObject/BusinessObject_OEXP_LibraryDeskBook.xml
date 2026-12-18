@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_LibraryDesk_BusinessObject.Book#]</Caption>
+  <Guid>2f4a7e18-9b63-4a1e-8c7a-6e1d9c4f2a53</Guid>
+  <DataTable>OEXP_LibraryDeskBook</DataTable>
+  <UniqueIDColumn>BookID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="BookID" />
+    <Field name="Title" />
+    <Field name="Author" />
+    <Field name="Status">
+      <!-- T-AC1: new books default to Available; the Loan/Return triggers are the sole
+           subsequent writer of this field per the spec's lifecycle requirement -->
+      <DefaultValue type="Constant" return="string" default="">Available</DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <!-- T-AC14: delete protection for a book with an active loan.
+       GROUNDING CAVEAT: <Rights><Delete> is present in BusinessObject.xsd (bo:RuleValueType,
+       Create/View/Modify/Delete choice) so it is schema-valid, but no corpus or prior-round
+       example of <Rights><Delete> actually firing live was found anywhere in this repository
+       (round-0010's 00-task.md explicitly calls the whole <Rights> apparatus "out of scope until
+       a round deliberately targets T7" and unused by any prior round). Per this round's own
+       spec: "ha a platform nem tamogatja, ez a feltetel BLOCKED, es ezt a jelentesben ki kell
+       mondani" — this mechanism's LIVE effectiveness is therefore UNVERIFIED/BLOCKED pending an
+       L1b run; only its schema validity is established here. -->
+  <Rights>
+    <Delete type="SQL" return="boolean" default="false"><![CDATA[
+SELECT CASE WHEN EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_LibraryDeskLoan] AS loan
+    WHERE loan.[BookID] = [##Field.BookID##]
+        AND loan.[Deleted] = 0
+        AND loan.[ReturnedOn] IS NULL
+)
+    THEN 'false' ELSE 'true' END
+]]></Delete>
+  </Rights>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_LibraryDesk_BusinessObject.Book_Invalid#]"><![CDATA[
+DECLARE @Title NVARCHAR(MAX) = N'[##Field.Title##]'
+DECLARE @Author NVARCHAR(MAX) = N'[##Field.Author##]'
+DECLARE @Status NVARCHAR(MAX) = N'[##Field.Status##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@Title)), N'') IS NULL OR DATALENGTH(@Title) > 400
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.RequiredTitle#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@Author)), N'') IS NULL OR DATALENGTH(@Author) > 240
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.RequiredAuthor#]'
+ELSE IF @Status COLLATE Latin1_General_100_BIN2 NOT IN (N'Available', N'OnLoan', N'Lost')
+    OR DATALENGTH(@Status) <> 2 * LEN(@Status)
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.InvalidStatus#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

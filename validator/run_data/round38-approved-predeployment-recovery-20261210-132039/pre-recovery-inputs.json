@@ -1,0 +1,35 @@
+{
+  "format_version": "1",
+  "run_id": "d332c49cc2e84a0a9ba9a3ef552fd86c",
+  "package_hash": "da6e433cc8b28b31d80d839aa0c073fa8303b02c0b7eb23ed38b421a206f807f",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "0cf2b39a38ba92690a96b2dcf22ad99c3098ee52f4f8abf45f52c49bac9d01ec",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "d24e8b027e364da1584dee0cfeeca86974e82f91f0466b11f590cbecf2a953cd"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "1569a3c212e32135b07ee9b631639b1df4423c2ed348249da2640f8de895d226",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "07fb9386cd8c6b88dbe5a06c7bcd96f74097e56e9c2e02bd9fc9ee3a0f54d403"
+    },
+    {
+      "forward": "sql-forward-2.sql",
+      "forward_sha256": "d345e32a0b79a800b83cb9c30ceb7d7f1c9f827cb9a0aea82e34e487e5e8d7f8",
+      "rollback": "sql-rollback-2.sql",
+      "rollback_sha256": "d2d58834d8473869679dc65abd52040ad7626f11d5d05fbb3f5919d36c446bad"
+    },
+    {
+      "forward": "sql-forward-3.sql",
+      "forward_sha256": "94fb8964741be1e59a5e6cf0dd9d69cc0945c170d058c5a51a789c7a47607645",
+      "rollback": "sql-rollback-3.sql",
+      "rollback_sha256": "bd86d85b8700e44723e71b0e6b713b73c1894165d14b37506ba25794300501f6"
+    }
+  ],
+  "files": [],
+  "baselines_sha256": "474dd5018d3663df0bef4445c20b03ae282220f11e5d1adf02f3e757e4b2700a"
+}

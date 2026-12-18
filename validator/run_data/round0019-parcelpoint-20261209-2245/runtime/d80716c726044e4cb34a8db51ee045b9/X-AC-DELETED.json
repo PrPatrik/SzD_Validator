@@ -1,0 +1,23 @@
+{
+  "id": "X-AC-DELETED",
+  "criterion_id": "X-AC-DELETED",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 35,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_d45f75d6|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_d45f75d6|notes",
+        "Deleted": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_SeatPlan_BusinessObject.Event#]</Caption>
+  <Guid>4d8a7c23-6f51-4e9a-8b3d-5c2e9f1a6d84</Guid>
+  <DataTable>OEXP_SeatPlanEvent</DataTable>
+  <UniqueIDColumn>EventID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="EventID" />
+    <Field name="EventName" />
+    <Field name="Seats" />
+    <Field name="SeatsInput" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <!-- T-AC17: no engine Trigger needed here — FreeSeats is purely a read-only query aggregate
+         (see DataDefinition_OEXP_SeatPlanEventList/RundownEvent), and the "don't shrink below the
+         largest active seat" rule is enforced entirely by this OnValidate, grounded on the
+         spec's own suggested "CASE WHEN ... EXISTS/MAX(...) THEN N'message'" ValidateRule
+         grammar (round-0009 grounding). -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_SeatPlan_BusinessObject.Event_Invalid#]"><![CDATA[
+DECLARE @EventID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.EventID##]', N''))
+DECLARE @EventName NVARCHAR(MAX) = N'[##Field.EventName##]'
+DECLARE @SeatsRaw NVARCHAR(MAX) = N'[##Field.SeatsInput##]'
+DECLARE @Seats INT
+IF DATALENGTH(@SeatsRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@SeatsRaw) = 2 * LEN(@SeatsRaw)
+    AND @SeatsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Seats = TRY_CONVERT(INT, @SeatsRaw)
+DECLARE @MaxActiveSeat INT =
+(
+    SELECT MAX(booking.[SeatNumber])
+    FROM [dbo].[OEXP_SeatPlanBooking] AS booking
+    WHERE booking.[EventID] = @EventID
+        AND booking.[Deleted] = 0
+        AND booking.[Status] = N'Reserved'
+)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@EventName)), N'') IS NULL OR DATALENGTH(@EventName) > 300
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.RequiredEventName#]'
+ELSE IF @Seats IS NULL OR @Seats NOT BETWEEN 1 AND 2000
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Seats##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Seats##]', N'')) <> @Seats
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.InvalidSeats#]'
+ELSE IF @MaxActiveSeat IS NOT NULL AND @Seats < @MaxActiveSeat
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.SeatsBelowMaxActive#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

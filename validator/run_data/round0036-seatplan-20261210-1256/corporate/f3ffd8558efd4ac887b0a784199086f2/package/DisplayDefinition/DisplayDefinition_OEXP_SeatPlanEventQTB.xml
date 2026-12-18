@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_SeatPlanEventQTB</DataDefinition>
+  <UniqueIDColumn>EventID</UniqueIDColumn>
+  <OutFilterColumn>EventID</OutFilterColumn>
+  <OrderBy direction="Asc">EventName</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="EventID">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventQTB_EventID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="EventName">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventQTB_EventName#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>250</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

@@ -1,0 +1,101 @@
+{
+  "id": "T-AC16",
+  "criterion_id": "T-AC16",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_DonationDriveDonationList",
+      "pages": 1,
+      "identities": [
+        42,
+        39,
+        28
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterPurpose": "Education"
+      },
+      "expected_ids": [
+        39,
+        42
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_DonationDriveDonationList",
+      "pages": 1,
+      "identities": [
+        3,
+        40,
+        38,
+        37,
+        36,
+        35,
+        34,
+        32,
+        29,
+        24,
+        23,
+        22,
+        21,
+        20,
+        17,
+        12,
+        11,
+        10,
+        9,
+        7,
+        4
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterPurpose": "Health"
+      },
+      "expected_ids": [
+        40
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_DonationDriveDonationList",
+      "pages": 1,
+      "identities": [
+        41,
+        30
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterPurpose": "Environment"
+      },
+      "expected_ids": [
+        41
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_DonationDriveDonationList",
+      "pages": 1,
+      "identities": [
+        31,
+        27,
+        1
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterPurpose": "Other"
+      },
+      "expected_ids": []
+    }
+  ]
+}

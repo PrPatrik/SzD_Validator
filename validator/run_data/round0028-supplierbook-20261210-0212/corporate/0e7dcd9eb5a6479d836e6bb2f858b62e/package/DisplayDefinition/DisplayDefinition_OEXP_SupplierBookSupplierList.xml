@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_SupplierBookSupplierList</DataDefinition>
+  <UniqueIDColumn>SupplierID</UniqueIDColumn>
+  <OutFilterColumn>SupplierID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">SupplierName</By>
+    <By direction="Asc">SupplierID</By>
+  </Order>
+  <Columns>
+    <Column name="SupplierName">
+      <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_SupplierName#]</Caption>
+    </Column>
+    <Column name="TaxNumber">
+      <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_TaxNumber#]</Caption>
+    </Column>
+    <Column name="ContactEmail">
+      <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_ContactEmail#]</Caption>
+    </Column>
+    <Column name="Rating">
+      <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_Rating#]</Caption>
+    </Column>
+    <Column name="Status">
+      <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_Status#]</Caption>
+    </Column>
+    <Column name="PaymentDays">
+      <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_PaymentDays#]</Caption>
+    </Column>
+    <Column name="SupplierID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="SupplierName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- T-AC14: Status filter, round-0017-grounded ComboSearch grammar -->
+      <Control>
+        <Name>FilterStatus</Name>
+        <Type>ComboSearch</Type>
+        <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_Status#]</Caption>
+        <ComboDefinition>Combo_OEXP_SupplierBookStatus</ComboDefinition>
+        <ConnectedColumnDefinition>supplier.[Status]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsMultiSelect>false</IsMultiSelect>
+      </Control>
+      <!-- T-AC15: exact-match Rating filter, grounded on the real corpus TextSearch +
+           UseNumericRestriction "int32" grammar (DisplayDefinition_OWF_FinancialApprover) -->
+      <Control>
+        <Name>FilterRating</Name>
+        <Type>TextSearch</Type>
+        <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_Rating#]</Caption>
+        <ConnectedColumnDefinition><![CDATA[supplier.[Rating]]]></ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <UseNumericRestriction>int32</UseNumericRestriction>
+        <Width>120</Width>
+      </Control>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewSupplier</Name>
+        <Caption>[#OEXP_SupplierBook_DisplayDefinition.SupplierList_New#]</Caption>
+        <Screen>Screen_OEXP_SupplierBookSupplierEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_SupplierBookSupplier</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>SupplierName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_SupplierBookSupplierEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

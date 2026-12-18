@@ -1,0 +1,51 @@
+{
+  "id": "T-AC18",
+  "criterion_id": "T-AC18",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        17,
+        29,
+        41,
+        38,
+        7,
+        32,
+        53,
+        40,
+        30,
+        3,
+        43,
+        10,
+        39,
+        9,
+        50,
+        1,
+        51,
+        20,
+        19,
+        52,
+        27,
+        45,
+        4,
+        31,
+        42,
+        44
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {},
+      "expected_ids": [
+        50,
+        51,
+        52
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 13,
+        "ItemCode": "8ba85e6df0d5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": 50,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "movement",
+      "sql_record": {
+        "MovementID": 17,
+        "ItemID": 13,
+        "Direction": "In",
+        "Quantity": 50,
+        "QuantityInput": "50",
+        "MovedOn": "2026-12-01",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "movement",
+      "sql_record": {
+        "MovementID": 18,
+        "ItemID": 13,
+        "Direction": "In",
+        "Quantity": 1,
+        "QuantityInput": "1",
+        "MovedOn": "2026-12-01",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

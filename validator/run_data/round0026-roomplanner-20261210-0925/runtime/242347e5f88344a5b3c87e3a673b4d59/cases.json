@@ -1,0 +1,127 @@
+[
+  {
+    "id": "T-AC1",
+    "criterion_id": "T-AC1",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC2",
+    "criterion_id": "T-AC2",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC3",
+    "criterion_id": "T-AC3",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC4",
+    "criterion_id": "T-AC4",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC5",
+    "criterion_id": "T-AC5",
+    "status": "ERROR",
+    "message": "Execution stopped at wait_for_list: TimeoutError",
+    "executed": true
+  },
+  {
+    "id": "T-AC6",
+    "criterion_id": "T-AC6",
+    "status": "BLOCKED",
+    "message": "\u00dcres Capacity eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl."
+  },
+  {
+    "id": "T-AC7",
+    "criterion_id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Capacity csak az 1\u2013500 k\u00f6z\u00f6tti eg\u00e9sz \u00e9rt\u00e9ket fogadja el; k\u00fcl\u00f6n eset: 1, 500, 0, 501, \u22121, 10,5."
+  },
+  {
+    "id": "T-AC8",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "\u00dcres Equipment eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl."
+  },
+  {
+    "id": "T-AC9",
+    "criterion_id": "T-AC9",
+    "status": "BLOCKED",
+    "message": "Az Equipment leg\u00f6rd\u00fcl\u0151 pontosan a n\u00e9gy \u00e9rt\u00e9ket k\u00edn\u00e1lja; mindegyik menthet\u0151, a k\u00f3d helyesen t\u00e1rol\u00f3dik."
+  },
+  {
+    "id": "T-AC10",
+    "criterion_id": "T-AC10",
+    "status": "BLOCKED",
+    "message": "A Status leg\u00f6rd\u00fcl\u0151 pontosan a h\u00e1rom \u00e9rt\u00e9ket k\u00edn\u00e1lja; mindegyik menthet\u0151."
+  },
+  {
+    "id": "T-AC11",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "IsAccessible kikapcsolva menthet\u0151, \u00e9s \u00fajranyit\u00e1skor kikapcsolt."
+  },
+  {
+    "id": "T-AC12",
+    "criterion_id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "Sz\u0171r\u00e9s Floor szerint (pontos egyez\u00e9s, negat\u00edv emeletre is): csak az adott emeleti termek l\u00e1tszanak."
+  },
+  {
+    "id": "T-AC13",
+    "criterion_id": "T-AC13",
+    "status": "BLOCKED",
+    "message": "Sz\u0171r\u00e9s Equipment szerint: csak az adott felszerelts\u00e9g\u0171 termek l\u00e1tszanak."
+  },
+  {
+    "id": "T-AC14",
+    "criterion_id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "Sz\u0171r\u00e9s Status szerint: csak az adott \u00e1llapot\u00fa termek l\u00e1tszanak."
+  },
+  {
+    "id": "T-AC15",
+    "criterion_id": "T-AC15",
+    "status": "BLOCKED",
+    "message": "Sz\u0171r\u00e9s minimum f\u00e9r\u0151helyre: Capacity \u2265 megadott \u00e9rt\u00e9k; a pontosan egyenl\u0151 is megjelenik, az eggyel kisebb nem."
+  },
+  {
+    "id": "T-AC16",
+    "criterion_id": "T-AC16",
+    "status": "BLOCKED",
+    "message": "K\u00e9t sz\u0171r\u0151 egy\u00fctt (pl. Status = Free \u00e9s minimum f\u00e9r\u0151hely 10) \u00c9S kapcsolattal m\u0171k\u00f6dik; a sz\u0171r\u0151k t\u00f6rl\u00e9se ut\u00e1n az \u00f6sszes l\u00e1tszik."
+  },
+  {
+    "id": "T-AC17",
+    "criterion_id": "T-AC17",
+    "status": "BLOCKED",
+    "message": "Megl\u00e9v\u0151 terem m\u00f3dos\u00edt\u00e1sakor is \u00e9rv\u00e9nyesek a szab\u00e1lyok; elutas\u00edt\u00e1skor a t\u00e1rolt \u00e9rt\u00e9kek nem v\u00e1ltoznak."
+  },
+  {
+    "id": "T-AC18",
+    "criterion_id": "T-AC18",
+    "status": "BLOCKED",
+    "message": "A lista megny\u00edlik a megadott oszlopokkal (RoomName, Floor, Capacity, Equipment, IsAccessible, Status; RoomID rejtett), HU \u00e9s EN felirattal."
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "criterion_id": "X-AC-LOCALIZATION",
+    "status": "BLOCKED",
+    "message": "Every referenced caption, enum and validation message has HU and EN translations."
+  },
+  {
+    "id": "X-AC-STATUS",
+    "criterion_id": "X-AC-STATUS",
+    "status": "BLOCKED",
+    "message": "Clearing required Status is rejected on create and edit."
+  }
+]

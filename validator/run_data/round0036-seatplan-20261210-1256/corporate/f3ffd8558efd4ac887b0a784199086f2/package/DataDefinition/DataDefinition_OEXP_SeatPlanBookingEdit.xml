@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_SeatPlanBooking] AS booking
+WHERE booking.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="BookingID">
+      <Definition><![CDATA[
+booking.[BookingID]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_SeatPlanBooking_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="EventID">
+      <Definition><![CDATA[
+booking.[EventID]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="GuestName">
+      <Definition><![CDATA[
+booking.[GuestName]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="SeatNumber">
+      <Definition><![CDATA[
+booking.[SeatNumber]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="SeatNumberInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), booking.[SeatNumber]) AS [SeatNumberInput]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+booking.[Status]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+booking.[Created]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+booking.[CreatedByID]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+booking.[LastModified]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+booking.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+booking.[Deleted]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_SeatPlanBooking_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[booking.[BookingID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

@@ -1,0 +1,47 @@
+{
+  "id": "T-AC5",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "episode",
+      "sql_record": {
+        "EpisodeID": 5,
+        "Title": "s4_6280a6bf015b4f01be4462b36fbfd0ab_a9ebdd4b|episode",
+        "RecordingDate": "2026-12-15",
+        "TargetSeconds": 1,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "episode",
+      "sql_record": {
+        "EpisodeID": 6,
+        "Title": "s4_6280a6bf015b4f01be4462b36fbfd0ab_c99a7e9a|episode",
+        "RecordingDate": "2026-12-15",
+        "TargetSeconds": 14400,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "TargetSeconds",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "TargetSeconds",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "TargetSeconds",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

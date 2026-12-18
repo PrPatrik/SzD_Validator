@@ -1,0 +1,49 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 4,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "FloorInput": "1",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "RoomName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "RoomName",
+      "record_id": 4,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "RoomName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "RoomName",
+      "record_id": 4,
+      "committed_unchanged": true
+    }
+  ]
+}

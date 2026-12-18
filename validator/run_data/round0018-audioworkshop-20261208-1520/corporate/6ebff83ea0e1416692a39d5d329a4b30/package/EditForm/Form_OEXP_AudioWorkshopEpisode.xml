@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_AudioWorkshop_EditForm.Episode_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_AudioWorkshopEpisode</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_AudioWorkshopEpisodeEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_Title">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Title##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Title</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Episode_Title#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Title</Name>
+          <BindingName>Title</BindingName>
+          <MaxLength>200</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_RecordingDate">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.RecordingDate##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_RecordingDate</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Episode_RecordingDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_RecordingDate</Name>
+          <BindingName>RecordingDate</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_TargetSecondsInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.TargetSecondsInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_TargetSecondsInput</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Episode_TargetSeconds#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TargetSecondsInput</Name>
+          <BindingName>TargetSecondsInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_AudioWorkshop_BusinessObject.InvalidTargetSeconds#]"><![CDATA[
+/^[0-9]+$/.test('[##Field.TargetSecondsInput##]') && Number('[##Field.TargetSecondsInput##]') >= 1 && Number('[##Field.TargetSecondsInput##]') <= 14400
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_TargetSeconds">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TargetSeconds</Name>
+          <BindingName>TargetSeconds</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @TargetSecondsRaw NVARCHAR(MAX) = N'[##Field.TargetSecondsInput##]'
+DECLARE @TargetSeconds INT
+IF DATALENGTH(@TargetSecondsRaw) BETWEEN 2 AND 128
+    AND @TargetSecondsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@TargetSecondsRaw) = 2 * LEN(@TargetSecondsRaw)
+    SET @TargetSeconds = TRY_CONVERT(INT, @TargetSecondsRaw)
+SELECT CASE WHEN @TargetSeconds BETWEEN 1 AND 14400 THEN @TargetSeconds END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_EpisodeID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EpisodeID</Name>
+          <BindingName>EpisodeID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Episode_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Episode_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

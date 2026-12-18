@@ -1,0 +1,203 @@
+{
+  "target": "betanulo-new-test",
+  "lock": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock",
+  "locked": true,
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_LeaveFlowRequest_Head.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_LeaveFlowRequest_HRFinalization.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_LeaveFlowRequest_ManagerApproval.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_LeaveFlowHRDecision.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_LeaveFlowHRFinalizationEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_LeaveFlowHRFinalizationList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_LeaveFlowManagerApprovalEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_LeaveFlowManagerApprovalList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_LeaveFlowRequestHeadEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_LeaveFlowRequestList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_LeaveFlowHRFinalizationEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_LeaveFlowHRFinalizationList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_LeaveFlowManagerApprovalEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_LeaveFlowManagerApprovalList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_LeaveFlowRequestHeadEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_LeaveFlowRequestList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_LeaveFlowHRFinalizationList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_LeaveFlowManagerApprovalList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_LeaveFlowRequestList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_LeaveFlowHRFinalization.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_LeaveFlowManagerApproval.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_LeaveFlowRequestHead.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_LeaveFlow.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_LeaveFlow.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_LeaveFlowHRFinalizationEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_LeaveFlowHRFinalizationList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_LeaveFlowManagerApprovalEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_LeaveFlowManagerApprovalList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_LeaveFlowRequestHeadEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_LeaveFlowRequestList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflow/Workflow_OEXP_LeaveFlowRequest.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": false
+    }
+  ],
+  "sql_attempts": 0,
+  "sql_restored": [],
+  "sql_restore_order": [],
+  "scripts": [],
+  "sql_uncertain": false,
+  "recovery_required": true,
+  "recovery_reason": "restore_failure",
+  "run_id": "18d9d080e0ad49538db1fd68d9fb0838",
+  "manifest_sha256": "f61fb0f3f4ce50bacc35b04f6b4542cc33566a7a3e119ce040993d6cc0064228",
+  "release_pending": false
+}

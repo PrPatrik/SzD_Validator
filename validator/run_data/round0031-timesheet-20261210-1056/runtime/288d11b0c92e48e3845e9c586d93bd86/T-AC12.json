@@ -1,0 +1,75 @@
+{
+  "id": "T-AC12",
+  "criterion_id": "T-AC12",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 14,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WorkedOn",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 15,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 16,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Activity",
+      "record_id": 16,
+      "committed_unchanged": true
+    }
+  ]
+}

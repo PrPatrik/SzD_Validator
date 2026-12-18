@@ -1,0 +1,35 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "TrackingNumber",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 3,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_13ab144b|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_13ab144b|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "TrackingNumber",
+      "record_id": 3,
+      "committed_unchanged": true
+    }
+  ]
+}

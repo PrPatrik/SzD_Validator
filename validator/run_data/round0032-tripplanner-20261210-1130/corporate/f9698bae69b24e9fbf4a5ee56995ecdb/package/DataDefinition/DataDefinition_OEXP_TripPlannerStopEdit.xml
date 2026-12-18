@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TripPlannerStop] AS stop
+WHERE stop.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="StopID">
+      <Definition><![CDATA[
+stop.[StopID]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TripPlannerStop_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="TripID">
+      <Definition><![CDATA[
+stop.[TripID]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Position">
+      <Definition><![CDATA[
+stop.[Position]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="PositionInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), stop.[Position]) AS [PositionInput]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="PlaceName">
+      <Definition><![CDATA[
+stop.[PlaceName]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Nights">
+      <Definition><![CDATA[
+stop.[Nights]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="NightsInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), stop.[Nights]) AS [NightsInput]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Cost">
+      <Definition><![CDATA[
+stop.[Cost]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="CostInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), stop.[Cost]) AS [CostInput]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Transport">
+      <Definition><![CDATA[
+stop.[Transport]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+stop.[Created]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+stop.[CreatedByID]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+stop.[LastModified]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+stop.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+stop.[Deleted]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_TripPlannerStop_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[stop.[StopID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

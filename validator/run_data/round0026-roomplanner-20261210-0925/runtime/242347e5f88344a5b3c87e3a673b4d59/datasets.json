@@ -1,0 +1,6085 @@
+[
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_RoomPlannerRoomList",
+    "rows": [
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 13
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_01b272d6|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 4
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "Capacity": 8,
+        "Equipment": "None",
+        "EquipmentLabel": "Nincs",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "StatusLabel": "Foglalt",
+        "RoomID": 1
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 12
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 14
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 3
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 11
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 7
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 8
+      },
+      {
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "Capacity": 10,
+        "Equipment": "Projector",
+        "EquipmentLabel": "Projektor",
+        "IsAccessible": true,
+        "Status": "Free",
+        "StatusLabel": "Szabad",
+        "RoomID": 9
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  }
+]

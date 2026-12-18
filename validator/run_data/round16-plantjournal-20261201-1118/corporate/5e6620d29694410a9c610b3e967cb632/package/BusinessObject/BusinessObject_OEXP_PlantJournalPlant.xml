@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+<Caption>[#OEXP_PlantJournal_UI.Plant#]</Caption>
+<Guid>da258a08-9626-46d7-b7fd-0755db627178</Guid>
+<DataTable>OEXP_PlantJournalPlant</DataTable>
+<UniqueIDColumn>PlantID</UniqueIDColumn>
+<FillAuditFields>true</FillAuditFields>
+<Fields>
+<Field name="PlantID" />
+<Field name="Name" />
+<Field name="Variety" />
+<Field name="Location" />
+<Field name="Created" />
+<Field name="CreatedByID" />
+<Field name="LastModified" />
+<Field name="LastModifiedByID" />
+</Fields>
+<Methods>
+<OnValidate type="SQL" return="string" default="[#OEXP_PlantJournal_Validation.RequiredName#]"><![CDATA[
+SELECT CASE WHEN NULLIF(LTRIM(RTRIM(N'[##Field.Name##]')), N'') IS NULL
+    OR DATALENGTH(N'[##Field.Name##]') > 400 THEN N'[#OEXP_PlantJournal_Validation.RequiredName#]' ELSE N'' END
+]]></OnValidate>
+</Methods>
+</BusinessObject>

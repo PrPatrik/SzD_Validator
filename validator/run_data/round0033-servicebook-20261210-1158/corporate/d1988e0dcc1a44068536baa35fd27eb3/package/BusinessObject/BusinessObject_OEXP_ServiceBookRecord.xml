@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_ServiceBook_BusinessObject.Record#]</Caption>
+  <Guid>ab1f6f61-8c3b-4a62-9d2a-7a6a6a0c1c9d</Guid>
+  <DataTable>OEXP_ServiceBookRecord</DataTable>
+  <UniqueIDColumn>RecordID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="RecordID" />
+    <Field name="VehicleID" />
+    <Field name="ServicedOn">
+      <!-- T-AC9: new records default to today; grounded verbatim on the real corpus
+           baseline/BusinessObjectProject.xml OrderDate field (type="Constant" return="datetime",
+           [##Special.Date##] token), proven already for a DATE column in round-0021 PassLog -->
+      <DefaultValue type="Constant" return="datetime">[##Special.Date##]</DefaultValue>
+    </Field>
+    <Field name="WorkType" />
+    <Field name="OdometerKm" />
+    <Field name="OdometerKmInput" />
+    <Field name="Cost" />
+    <Field name="CostInput" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_ServiceBook_BusinessObject.Record_Invalid#]"><![CDATA[
+DECLARE @VehicleID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.VehicleID##]', N''))
+DECLARE @ServicedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ServicedOn##]', N''))
+DECLARE @WorkType NVARCHAR(MAX) = N'[##Field.WorkType##]'
+DECLARE @OdoRaw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @Odo INT
+IF DATALENGTH(@OdoRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@OdoRaw) = 2 * LEN(@OdoRaw)
+    AND @OdoRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Odo = TRY_CONVERT(INT, @OdoRaw)
+DECLARE @CostRaw NVARCHAR(MAX) = N'[##Field.CostInput##]'
+DECLARE @CostNormalized NVARCHAR(MAX) = REPLACE(@CostRaw, N',', N'.')
+DECLARE @Cost DECIMAL(9,2)
+IF @CostRaw IS NOT NULL
+    AND DATALENGTH(@CostRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CostRaw) = 2 * LEN(@CostRaw)
+    AND @CostNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@CostNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@CostNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@CostNormalized) - LEN(REPLACE(@CostNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @CostNormalized) = 0
+        OR LEN(@CostNormalized) - CHARINDEX(N'.', @CostNormalized) BETWEEN 1 AND 2)
+    SET @Cost = TRY_CONVERT(DECIMAL(9,2), @CostNormalized)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @VehicleID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_ServiceBookVehicle] AS vehicle
+    WHERE vehicle.[VehicleID] = @VehicleID
+        AND vehicle.[Deleted] = 0
+)
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.InvalidVehicle#]'
+ELSE IF @ServicedOn IS NULL
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.RequiredServicedOn#]'
+ELSE IF @WorkType COLLATE Latin1_General_100_BIN2 NOT IN (N'OilChange', N'Brakes', N'Tires', N'General', N'Other')
+    OR DATALENGTH(@WorkType) <> 2 * LEN(@WorkType)
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.InvalidWorkType#]'
+ELSE IF @Odo IS NULL OR @Odo NOT BETWEEN 0 AND 2000000
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.OdometerKm##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.OdometerKm##]', N'')) <> @Odo
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.InvalidServiceOdometerKm#]'
+ELSE IF @Cost IS NULL OR @Cost NOT BETWEEN 0.00 AND 9999999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Cost##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Cost##]', N',', N'.')) <> @Cost
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.InvalidCost#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

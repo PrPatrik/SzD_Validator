@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+    <SourceType>Database</SourceType>
+    <Source>
+        <Database>
+            <SelectionString>FROM OEXP_AssetCategory WHERE Deleted=0</SelectionString>
+            <KeyColumn>Id</KeyColumn>
+            <ValueColumn>Name</ValueColumn>
+        </Database>
+    </Source>
+</ComboDefinition>

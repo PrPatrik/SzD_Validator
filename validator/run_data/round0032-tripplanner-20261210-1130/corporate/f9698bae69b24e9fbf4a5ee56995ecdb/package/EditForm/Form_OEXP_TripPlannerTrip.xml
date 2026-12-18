@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_TripPlanner_EditForm.Trip_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_TripPlannerTrip</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_TripPlannerTripEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_TripName">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only trip name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.TripName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_TripName</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Trip_TripName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TripName</Name>
+          <BindingName>TripName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_BudgetInput">
+      <Rules>
+        <!-- T-AC3: '0.00' is a non-empty string, so Budget=0.00 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.BudgetInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_BudgetInput</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Trip_Budget#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_BudgetInput</Name>
+          <BindingName>BudgetInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC4: digits with at most one '.'/',' and at most 2 decimals, 0.00..9999999.99 -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.BudgetInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Budget DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Budget = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Budget IS NULL OR @Budget NOT BETWEEN 0.00 AND 9999999.99
+    THEN N'[#OEXP_TripPlanner_BusinessObject.InvalidBudget#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Budget">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Budget</Name>
+          <BindingName>Budget</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.BudgetInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Budget DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Budget = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Budget BETWEEN 0.00 AND 9999999.99 THEN @Budget END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_TripID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TripID</Name>
+          <BindingName>TripID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Trip_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Trip_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

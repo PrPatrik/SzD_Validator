@@ -1,0 +1,23 @@
+{
+  "format_version": "1",
+  "target": {
+    "target_id": "isolated-sandbox",
+    "instance": "OrianaSandbox",
+    "spa_url": "http://localhost:8090/OrianaSandbox/",
+    "xml_root": "C:\\Oriana\\OrianaSandbox\\XML",
+    "sql_database": "OrianaSandbox",
+    "ssh_host": "127.0.0.1",
+    "ssh_port": 2222,
+    "sql_auth": "windows",
+    "sql_server": "localhost"
+  },
+  "credentials": {
+    "mode": "file",
+    "file": "runtime.credentials"
+  },
+  "browser": "chromium",
+  "browser_executable": "C:\\path\\to\\chrome.exe",
+  "timeout_seconds": 120,
+  "known_hosts_file": "C:\\path\\to\\known_hosts",
+  "authenticated_selector": "#replace-with-verified-authenticated-marker"
+}

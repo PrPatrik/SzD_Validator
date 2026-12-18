@@ -1,0 +1,153 @@
+{
+  "id": "T-AC11",
+  "criterion_id": "T-AC11",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 29,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_28a84361|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 30,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_85b1825c|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 1,
+        "RatingInput": "1",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 29,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_28a84361|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 1,
+        "RatingInput": "1",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 31,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_eb06e6fc|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 5,
+        "RatingInput": "5",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 29,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_28a84361|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 5,
+        "RatingInput": "5",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 32,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_59dd13b0|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "Rating",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Rating",
+      "record_id": 32,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Rating",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Rating",
+      "record_id": 32,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Rating",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Rating",
+      "record_id": 32,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Rating",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Rating",
+      "record_id": 32,
+      "committed_unchanged": true
+    }
+  ]
+}

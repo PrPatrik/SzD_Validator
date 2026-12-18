@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TimeSheetProject] AS project
+LEFT JOIN
+(
+    SELECT entry.[ProjectID],
+        COUNT(*) AS [EntryCount],
+        SUM(CONVERT(DECIMAL(19,2), entry.[Hours])) AS [TotalHours]
+    FROM [dbo].[OEXP_TimeSheetEntry] AS entry
+    WHERE entry.[Deleted] = 0
+    GROUP BY entry.[ProjectID]
+) AS agg
+    ON agg.[ProjectID] = project.[ProjectID]
+WHERE project.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ProjectName">
+      <Definition><![CDATA[
+project.[ProjectName]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="HourBudget">
+      <Definition><![CDATA[
+project.[HourBudget]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="TotalHours">
+      <Definition><![CDATA[
+ISNULL(agg.[TotalHours], CONVERT(DECIMAL(9,2), 0)) AS [TotalHours]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="RemainingHours">
+      <Definition><![CDATA[
+CONVERT(DECIMAL(9,2), project.[HourBudget]) - ISNULL(agg.[TotalHours], CONVERT(DECIMAL(9,2), 0)) AS [RemainingHours]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="EntryCount">
+      <Definition><![CDATA[
+ISNULL(agg.[EntryCount], CONVERT(INT, 0)) AS [EntryCount]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="ProjectID">
+      <Definition><![CDATA[
+project.[ProjectID]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TimeSheetProject_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

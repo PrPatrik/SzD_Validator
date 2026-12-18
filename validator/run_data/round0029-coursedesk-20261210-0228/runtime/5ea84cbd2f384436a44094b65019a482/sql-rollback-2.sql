@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_CourseDesk_BusinessObject',N'OEXP_CourseDesk_Component',N'OEXP_CourseDesk_DisplayDefinition',N'OEXP_CourseDesk_EditForm',N'OEXP_CourseDesk_Enum',N'OEXP_CourseDesk_MM',N'OEXP_CourseDesk_Screen');

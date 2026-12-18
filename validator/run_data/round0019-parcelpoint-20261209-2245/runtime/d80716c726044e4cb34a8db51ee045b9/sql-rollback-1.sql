@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_ParcelPoint_BusinessObject',N'OEXP_ParcelPoint_Component',N'OEXP_ParcelPoint_DisplayDefinition',N'OEXP_ParcelPoint_EditForm',N'OEXP_ParcelPoint_MM',N'OEXP_ParcelPoint_Screen');

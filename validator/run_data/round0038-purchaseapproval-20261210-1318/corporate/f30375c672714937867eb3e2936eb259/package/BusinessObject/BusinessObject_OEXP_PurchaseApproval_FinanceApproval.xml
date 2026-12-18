@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- T-AC10-T-AC13: the firing object for this Trigger is ManagerApproval, whose own Decision
+     field is read the same way round-0006's RejectionNotice reads [##Field.Decision##]. Amount
+     lives on the Head table, not on ManagerApproval, so the band check needs a subquery joining
+     back via RequestID — an EXTRAPOLATION beyond the literal round-0006 exemplar (which never
+     needed a cross-table lookup inside a Condition), though it reuses the already fully-proven
+     EXISTS-subquery idiom from round-0008/0009's ValidateRule grounding, just inside a Trigger
+     Condition instead of a BO OnValidate. Flagged accordingly; schema-valid only here. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <ParentBusinessObject />
+  <Caption>[#OEXP_PurchaseApproval_BusinessObject.FinanceApproval#]</Caption>
+  <DataTable>OEXP_PurchaseApproval_FinanceApproval</DataTable>
+  <UniqueIDColumn>FinanceApprovalID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="FinanceApprovalID" />
+    <Field name="RequestID" />
+    <Field name="Decision" />
+    <Field name="Comment" />
+    <Field name="Done" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Triggers>
+    <Trigger action="Create" sourceBusinessObject="_OEXP_PurchaseApproval" sourceObjectType="_ManagerApproval" event="Done">
+      <Condition type="SQL" return="boolean" default="false"><![CDATA[
+SELECT CASE WHEN N'[##Field.Decision##]' = N'Approved'
+    AND EXISTS
+    (
+        SELECT 1
+        FROM [dbo].[OEXP_PurchaseApproval_Head] AS head
+        WHERE head.[RequestID] = TRY_CONVERT(INT, N'[##Field.RequestID##]')
+            AND head.[Deleted] = 0
+            AND head.[Amount] > 1000000
+    )
+    THEN 1 ELSE 0 END
+]]></Condition>
+    </Trigger>
+  </Triggers>
+  <Methods>
+    <!-- T-AC16/T-AC18/T-AC19: same Decision/Comment validation and already-Done guard as the
+         manager step -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_PurchaseApproval_BusinessObject.FinanceApproval_Invalid#]"><![CDATA[
+DECLARE @FinanceApprovalID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.FinanceApprovalID##]', N''))
+DECLARE @Decision NVARCHAR(MAX) = N'[##Field.Decision##]'
+DECLARE @Comment NVARCHAR(MAX) = N'[##Field.Comment##]'
+DECLARE @AlreadyDone BIT =
+(
+    SELECT fin.[Done]
+    FROM [dbo].[OEXP_PurchaseApproval_FinanceApproval] AS fin
+    WHERE fin.[FinanceApprovalID] = @FinanceApprovalID
+        AND fin.[Deleted] = 0
+)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @AlreadyDone = 1
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.StepAlreadyCompleted#]'
+ELSE IF @Decision COLLATE Latin1_General_100_BIN2 NOT IN (N'Approved', N'Rejected')
+    OR DATALENGTH(@Decision) <> 2 * LEN(@Decision)
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.InvalidDecision#]'
+ELSE IF @Decision = N'Rejected'
+    AND (NULLIF(LTRIM(RTRIM(@Comment)), N'') IS NULL OR DATALENGTH(@Comment) > 2000)
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.RequiredComment#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

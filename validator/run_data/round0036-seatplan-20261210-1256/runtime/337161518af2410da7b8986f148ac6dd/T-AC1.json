@@ -1,0 +1,20 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 1,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_9e331cc1|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "T-AC15",
+  "criterion_id": "T-AC15",
+  "status": "BLOCKED",
+  "message": "Localized native caption is unavailable.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 16,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ProductName",
+      "record_id": 16,
+      "committed_unchanged": true
+    }
+  ]
+}

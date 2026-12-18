@@ -1,0 +1,190 @@
+{
+  "format_version": "1",
+  "run_id": "4e1be3c188ed41aebb3f0d44598570e1",
+  "package_hash": "0f37553f0c967ccb1498be57874db0297f657dacfe764fc6f6894ff1eb4b118a",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "2cf5b360ebc2ee96d9ce30119a19bb8fef48a303643f6c82b09a180ea5883579",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "e69a2af4ed77bed175fbadf9322d5d412a28e8d941c8d03130f43f970e666bfa"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "d6812c15c1934cc9d2cfc09ca24f124dd2813e0f2dcca4b007645e005541c843",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "e13142f770c14dd8627516ea68121c147ad083d96acd522aa7f1246fddb30cb0"
+    },
+    {
+      "forward": "sql-forward-2.sql",
+      "forward_sha256": "f65899cc90b0783ed5160882e156def914c4b072ffd5055762f739d7bce1ecec",
+      "rollback": "sql-rollback-2.sql",
+      "rollback_sha256": "c6b1b001163225963f52cdf5995abc8d215273de34e9c8d58be275df1065b9a4"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_TripPlannerStop.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_TripPlannerTrip.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_TripPlannerTransport.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TripPlannerRundownStop.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TripPlannerRundownTrip.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TripPlannerStopEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TripPlannerStopList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TripPlannerTripEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TripPlannerTripList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TripPlannerTripQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TripPlannerRundownStop.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TripPlannerRundownTrip.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TripPlannerStopEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TripPlannerStopList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TripPlannerTripEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TripPlannerTripList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TripPlannerTripQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TripPlannerRundownStop.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TripPlannerRundownTrip.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TripPlannerStopList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TripPlannerTripList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TripPlannerTripQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_TripPlannerStop.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_TripPlannerTrip.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_TripPlanner.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_TripPlanner.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TripPlannerRundown.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TripPlannerStopEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TripPlannerStopList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TripPlannerTripEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TripPlannerTripList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TripPlannerTripQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "42f16a53e23decd2e60c179032bea0f64f7e997743b774b4aeb4fffa070f60ad"
+}

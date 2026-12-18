@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Minimal wrapper a self-triggering plain BusinessObject needs before its own <Triggers>
+     block is ever read, grounded verbatim on baseline/WorkflowOEXPCoin.1.xml (round-0008
+     01b-grounding.md). Per round-0007's corrected understanding, each independently
+     self-triggering BO needs to be Step[0] of its OWN Workflow.xml. -->
+<Workflow xmlns="http://effector.hu/schema/ns/workflow">
+  <Steps>
+    <Step>
+      <Caption>Kölcsönzés</Caption>
+      <BusinessObject>BusinessObject_OEXP_LibraryDeskLoan</BusinessObject>
+    </Step>
+  </Steps>
+</Workflow>

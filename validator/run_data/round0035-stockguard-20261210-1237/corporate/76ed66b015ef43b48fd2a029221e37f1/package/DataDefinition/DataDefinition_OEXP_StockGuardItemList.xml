@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_StockGuardItem] AS item
+WHERE item.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ItemCode">
+      <Definition><![CDATA[
+item.[ItemCode]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="ItemName">
+      <Definition><![CDATA[
+item.[ItemName]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="MinStock">
+      <Definition><![CDATA[
+item.[MinStock]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="CurrentStock">
+      <Definition><![CDATA[
+item.[CurrentStock]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="NeedsReorder">
+      <!-- T-AC16: read-only, SQL-computed reorder flag -->
+      <Definition><![CDATA[
+CONVERT(BIT, CASE WHEN item.[CurrentStock] < item.[MinStock] THEN 1 ELSE 0 END) AS [NeedsReorder]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="ItemID">
+      <Definition><![CDATA[
+item.[ItemID]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_StockGuardItem_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

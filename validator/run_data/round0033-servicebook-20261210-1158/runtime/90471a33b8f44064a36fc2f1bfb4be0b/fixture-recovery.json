@@ -1,0 +1,540 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_befc1771b51b42eb8b70017e4014adde_",
+  "label_sha256": "2D37F4B229C9F32E2C66254D1ACF834ADBDC50100F2916A0091C43BBA3541AAE",
+  "run_id": "197e215a893345cc95bafce2ea439b72",
+  "business_journal_format": "shared",
+  "writes_attempted": true,
+  "write_operations": [
+    {
+      "id": 1,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        1
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 2,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 3,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        3
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 4,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        4
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 5,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        6
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 6,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        7
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 7,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        9
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 8,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 9,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 10,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        11
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 11,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        12
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 12,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        13
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 13,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        14
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 14,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        15
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 15,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        16
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 16,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        17
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 17,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 18,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        18
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 19,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 20,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 21,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        20
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 22,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        21
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 23,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 24,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 25,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 26,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        23
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 27,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        24
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 28,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        25
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 29,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        26
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 30,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        27
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 31,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 32,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [
+        28
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 33,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 34,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [
+        5
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 35,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [
+        6
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 36,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [
+        8
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 37,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 38,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 39,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 40,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 41,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 42,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 43,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 44,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [
+        11
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 45,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 46,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 47,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "state": "resolved",
+      "response_ids": [
+        13
+      ],
+      "http_status": 200
+    }
+  ],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_ServiceBookRecord]": null,
+    "[dbo].[OEXP_ServiceBookVehicle]": null
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_ServiceBookRecord]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_ServiceBookVehicle]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_ServiceBookRecord",
+      "key": "RecordID",
+      "business_object": "BusinessObject_OEXP_ServiceBookRecord",
+      "marker_columns": [
+        "WorkType",
+        "OdometerKmInput",
+        "CostInput"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "table": "OEXP_ServiceBookVehicle",
+      "key": "VehicleID",
+      "business_object": "BusinessObject_OEXP_ServiceBookVehicle",
+      "marker_columns": [
+        "Plate",
+        "Model",
+        "ManufactureYearInput",
+        "OdometerKmInput"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    }
+  ]
+}

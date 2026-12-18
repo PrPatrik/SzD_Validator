@@ -1,0 +1,35 @@
+{
+  "id": "T-AC5",
+  "criterion_id": "T-AC5",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "WeightGrams",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 10,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_e127ab15|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_e127ab15|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WeightGrams",
+      "record_id": 10,
+      "committed_unchanged": true
+    }
+  ]
+}

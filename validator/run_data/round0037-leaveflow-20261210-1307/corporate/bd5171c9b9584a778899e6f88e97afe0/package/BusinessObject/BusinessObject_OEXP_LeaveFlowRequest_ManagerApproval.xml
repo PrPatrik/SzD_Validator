@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- T-AC1/T-AC17: the Trigger below is grounded VERBATIM on round-0005's
+     BusinessObject_OEXP_LeaveApproval_ManagerApproval.xml — action="Create" (not RunSQL),
+     sourceObjectType="_Head" (the PREVIOUS step's own subtype suffix), event="Done", no
+     Condition, no ForeignKey, no SQL body. Per that grounding, step advancement in this chain
+     shape is an engine-native "auto-create the next step's row, with HeadID populated by the
+     engine itself" mechanism, distinct from round-0034/0035's self-referencing RunSQL pattern.
+     GROUNDING CAVEAT (this round's own spec, matching round-0007's documented pitfall): this
+     Trigger grammar is confirmed only at the XSD/schema level (L1a) in this repository; no
+     prior round proved live step-to-step advancement end to end with a full UI. Schema-valid
+     here; LIVE effectiveness is unverified pending deployment + L1b. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <ParentBusinessObject />
+  <Caption>[#OEXP_LeaveFlow_BusinessObject.ManagerApproval#]</Caption>
+  <DataTable>OEXP_LeaveFlowRequest_ManagerApproval</DataTable>
+  <UniqueIDColumn>ManagerApprovalID</UniqueIDColumn>
+  <Fields>
+    <Field name="ManagerApprovalID" />
+    <Field name="HeadID" />
+    <Field name="ManagerNote" />
+    <Field name="Done" />
+  </Fields>
+  <Triggers>
+    <Trigger action="Create" sourceBusinessObject="_OEXP_LeaveFlowRequest" sourceObjectType="_Head" event="Done" />
+  </Triggers>
+  <Methods>
+    <!-- T-AC8/T-AC9: reject an empty/whitespace-only ManagerNote so Done is never computed true
+         (see Form_OEXP_LeaveFlowManagerApproval.xml) and the step cannot silently advance -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_LeaveFlow_BusinessObject.ManagerApproval_Invalid#]"><![CDATA[
+DECLARE @ManagerNote NVARCHAR(MAX) = N'[##Field.ManagerNote##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@ManagerNote)), N'') IS NULL OR DATALENGTH(@ManagerNote) > 600
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.RequiredManagerNote#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

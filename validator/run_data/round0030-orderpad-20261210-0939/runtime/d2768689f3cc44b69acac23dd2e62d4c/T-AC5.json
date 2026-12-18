@@ -1,0 +1,109 @@
+{
+  "id": "T-AC5",
+  "criterion_id": "T-AC5",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 10,
+        "OrderNumber": "O8cbbc9f91b7440f2b9fd",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_a5c8291c|o",
+        "Status": "Draft",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "Status",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Status",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 13,
+        "OrderNumber": "Oac1dc08d94154db4bfa8",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_6e728d38|o",
+        "Status": "Draft",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 14,
+        "OrderNumber": "O36124d2255e845e9876f",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_86bec7e5|o",
+        "Status": "Draft",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 13,
+        "OrderNumber": "Oac1dc08d94154db4bfa8",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_6e728d38|o",
+        "Status": "Draft",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 15,
+        "OrderNumber": "Of97a2358cf3640e9916e",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_e1a2a897|o",
+        "Status": "Placed",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 13,
+        "OrderNumber": "Oac1dc08d94154db4bfa8",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_6e728d38|o",
+        "Status": "Placed",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 16,
+        "OrderNumber": "O2c27dfb289db47df8a6a",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_d8824e27|o",
+        "Status": "Cancelled",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 13,
+        "OrderNumber": "Oac1dc08d94154db4bfa8",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_6e728d38|o",
+        "Status": "Cancelled",
+        "Deleted": 0
+      }
+    }
+  ]
+}

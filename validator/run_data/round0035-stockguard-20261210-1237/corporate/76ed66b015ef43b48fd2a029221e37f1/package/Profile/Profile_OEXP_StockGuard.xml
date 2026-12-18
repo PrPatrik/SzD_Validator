@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Profile xmlns="http://effector.hu/schema/ns/profile">
+  <DefaultScreen type="Constant" return="string" default=""><![CDATA[
+MM_OEXP_StockGuard/Screen_OEXP_StockGuardItemList
+]]></DefaultScreen>
+  <Menu>
+    <Item>
+      <ResourceName>MM_OEXP_StockGuard</ResourceName>
+      <Caption>[#OEXP_StockGuard_MM.Application#]</Caption>
+    </Item>
+  </Menu>
+</Profile>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_SeatPlanEventList</ResourceName>
+      <Caption>[#OEXP_SeatPlan_MM.EventList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_SeatPlanBookingList</ResourceName>
+      <Caption>[#OEXP_SeatPlan_MM.BookingList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_SeatPlanRundown</ResourceName>
+      <Caption>[#OEXP_SeatPlan_MM.Rundown#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

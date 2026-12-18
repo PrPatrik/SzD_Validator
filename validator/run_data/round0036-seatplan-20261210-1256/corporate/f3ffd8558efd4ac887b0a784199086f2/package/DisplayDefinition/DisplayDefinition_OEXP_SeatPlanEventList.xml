@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_SeatPlanEventList</DataDefinition>
+  <UniqueIDColumn>EventID</UniqueIDColumn>
+  <OutFilterColumn>EventID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">EventName</By>
+    <By direction="Asc">EventID</By>
+  </Order>
+  <Columns>
+    <Column name="EventName">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventList_EventName#]</Caption>
+    </Column>
+    <Column name="Seats">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventList_Seats#]</Caption>
+    </Column>
+    <Column name="FreeSeats">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventList_FreeSeats#]</Caption>
+    </Column>
+    <Column name="EventID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="EventName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewEvent</Name>
+        <Caption>[#OEXP_SeatPlan_DisplayDefinition.EventList_New#]</Caption>
+        <Screen>Screen_OEXP_SeatPlanEventEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_SeatPlanEvent</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>EventName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_SeatPlanEventEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

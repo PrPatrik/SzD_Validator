@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_ServiceBook_BusinessObject',N'OEXP_ServiceBook_Component',N'OEXP_ServiceBook_DisplayDefinition',N'OEXP_ServiceBook_EditForm',N'OEXP_ServiceBook_Enum',N'OEXP_ServiceBook_MM',N'OEXP_ServiceBook_Screen');

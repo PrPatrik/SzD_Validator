@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Reserved">[#OEXP_SeatPlan_Enum.Reserved#]</Value>
+      <Value key="Cancelled">[#OEXP_SeatPlan_Enum.Cancelled#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

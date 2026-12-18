@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <ParentBusinessObject />
+    <Caption>Asset assignment</Caption>
+    <Guid>2671f0f8-9062-4218-9d63-db9710523bc5</Guid>
+    <DataTable>OEXP_AssetAssignment</DataTable>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <Fields>
+        <Field name="Id" />
+        <Field name="AssetId" />
+        <Field name="EmployeeName" />
+        <Field name="IssuedAt" />
+        <Field name="ReturnedAt" />
+        <Field name="CreatedAt" />
+        <Field name="UpdatedAt" />
+    </Fields>
+</BusinessObject>

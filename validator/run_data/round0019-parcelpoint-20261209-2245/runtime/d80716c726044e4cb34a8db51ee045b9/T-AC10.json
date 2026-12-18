@@ -1,0 +1,37 @@
+{
+  "id": "T-AC10",
+  "criterion_id": "T-AC10",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 29,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_6265872c|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_6265872c|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 29,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_6265872c|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 1234,
+        "WeightGramsInput": "1234",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_6265872c|notes",
+        "Deleted": 0
+      }
+    }
+  ]
+}

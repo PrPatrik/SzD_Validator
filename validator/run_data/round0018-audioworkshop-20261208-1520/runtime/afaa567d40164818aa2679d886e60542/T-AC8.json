@@ -1,0 +1,13 @@
+{
+  "id": "T-AC8",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "EpisodeID",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

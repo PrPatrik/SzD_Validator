@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_OrderPad_DisplayDefinition.OrderList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_OrderPadOrderList</DataDefinition>
+  <UniqueIDColumn>OrderID</UniqueIDColumn>
+  <OutFilterColumn>OrderID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">OrderNumber</By>
+    <By direction="Asc">OrderID</By>
+  </Order>
+  <Columns>
+    <Column name="OrderNumber">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.OrderList_OrderNumber#]</Caption>
+    </Column>
+    <Column name="CustomerName">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.OrderList_CustomerName#]</Caption>
+    </Column>
+    <Column name="Status">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.OrderList_Status#]</Caption>
+    </Column>
+    <Column name="LineCount">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.OrderList_LineCount#]</Caption>
+    </Column>
+    <Column name="OrderTotal">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.OrderList_OrderTotal#]</Caption>
+    </Column>
+    <Column name="OrderID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="OrderNumber">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewOrder</Name>
+        <Caption>[#OEXP_OrderPad_DisplayDefinition.OrderList_New#]</Caption>
+        <Screen>Screen_OEXP_OrderPadOrderEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_OrderPadOrder</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>OrderNumber</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_OrderPadOrderEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

@@ -1,0 +1,167 @@
+{
+  "status": "FAIL",
+  "full_acceptance": false,
+  "restore": "PASS",
+  "deployment_performed": true,
+  "business_writes_attempted": true,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "criterion_id": "T-AC1",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC2",
+      "criterion_id": "T-AC2",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC3",
+      "criterion_id": "T-AC3",
+      "status": "BLOCKED",
+      "message": "Localized native caption is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "T-AC4",
+      "criterion_id": "T-AC4",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC5",
+      "criterion_id": "T-AC5",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC6",
+      "criterion_id": "T-AC6",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC7",
+      "criterion_id": "T-AC7",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC8",
+      "criterion_id": "T-AC8",
+      "status": "BLOCKED",
+      "message": "Localized native caption is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "T-AC9",
+      "criterion_id": "T-AC9",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC10",
+      "criterion_id": "T-AC10",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC11",
+      "criterion_id": "T-AC11",
+      "status": "BLOCKED",
+      "message": "Localized native caption is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "T-AC12",
+      "criterion_id": "T-AC12",
+      "status": "BLOCKED",
+      "message": "Localized native caption is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "T-AC13",
+      "criterion_id": "T-AC13",
+      "status": "BLOCKED",
+      "message": "Localized native caption is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "T-AC14",
+      "criterion_id": "T-AC14",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC15",
+      "criterion_id": "T-AC15",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC16",
+      "criterion_id": "T-AC16",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification.",
+      "executed": true
+    },
+    {
+      "id": "X-AC-LOCALIZATION",
+      "criterion_id": "X-AC-LOCALIZATION",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "X-AC-DELETED",
+      "criterion_id": "X-AC-DELETED",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification.",
+      "executed": true
+    },
+    {
+      "id": "X-AC-READONLY",
+      "criterion_id": "X-AC-READONLY",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    }
+  ],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "e08303de316b05ce6a4c1961ba039d5390658f723e81c182dc3bc4bf1603b2fa",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "specification": {
+    "path": "C:\\Oriana\\ElteAI\\ai-research-codes\\rounds\\round-0021\\01-spec.md",
+    "sha256": "e5488ef1ee8931a1fb1a2fd6af1a9d82f92edfda86d450b6afd6546fe5181470",
+    "status": "DRAFT"
+  },
+  "lock_retained": false,
+  "application_diagnostics": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261209231151.7072",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

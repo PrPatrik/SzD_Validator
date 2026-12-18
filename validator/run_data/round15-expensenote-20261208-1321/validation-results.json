@@ -1,0 +1,802 @@
+[
+  {
+    "layer": "static_integrity",
+    "status": "PASS",
+    "findings": [
+      {
+        "layer": "static_integrity",
+        "rule_id": "STATIC_SQL_DANGEROUS_OPERATION",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "OEXP_ExpenseNote_Labels",
+        "artifact_path": "OEXP_ExpenseNote_Labels.sql",
+        "location": "line 93",
+        "element_path": null,
+        "error_type": null,
+        "line": null,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Potentially destructive SQL operation: DELETE without WHERE.",
+        "suggested_fix": "Review the operation and its scope before building or deploying; no SQL was executed."
+      }
+    ],
+    "duration_ms": 11.424199969042093,
+    "metadata": {
+      "package": "C:\\Oriana\\tesztadatok\\round15-expensenote",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "xml_count": 12,
+      "sql_count": 2,
+      "sql_scope": "content, heuristic risk and basic syntax checks only; no full T-SQL parsing, execution or XML-SQL contracts",
+      "sql_syntax": {
+        "mode": "basic_heuristic",
+        "checked": 2,
+        "full_tsql_parser": false
+      },
+      "artifact_names": [
+        "BusinessObject_OEXP_ExpenseNoteEntry",
+        "Combo_OEXP_ExpenseNoteCategory",
+        "Combo_OEXP_ExpenseNoteVatRate",
+        "Component_OEXP_ExpenseNoteEdit",
+        "Component_OEXP_ExpenseNoteList",
+        "DataDefinition_OEXP_ExpenseNoteEdit",
+        "DataDefinition_OEXP_ExpenseNoteList",
+        "DisplayDefinition_OEXP_ExpenseNoteList",
+        "Form_OEXP_ExpenseNoteEntry",
+        "MM_OEXP_ExpenseNote",
+        "OEXP_ExpenseNoteEntry",
+        "OEXP_ExpenseNote_Labels",
+        "Screen_OEXP_ExpenseNoteEdit",
+        "Screen_OEXP_ExpenseNoteList"
+      ],
+      "artifacts": [
+        {
+          "name": "BusinessObject_OEXP_ExpenseNoteEntry",
+          "resource_name": "BusinessObject_OEXP_ExpenseNoteEntry",
+          "path": "BusinessObject_OEXP_ExpenseNoteEntry.xml",
+          "size_bytes": 4118,
+          "content_hash": "47e3cfe69a90182608e9a74850a47012dd28f5cd7d1e98054677571a16e947d0",
+          "artifact_type": "BusinessObject",
+          "extension": ".xml",
+          "root_type": "BusinessObject",
+          "namespace": "http://effector.hu/schema/ns/businessobject",
+          "platform_folder": "BusinessObject",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Combo_OEXP_ExpenseNoteCategory",
+          "resource_name": "Combo_OEXP_ExpenseNoteCategory",
+          "path": "Combo_OEXP_ExpenseNoteCategory.xml",
+          "size_bytes": 856,
+          "content_hash": "1b8257d0452f720067227290485e26a985765de4237ae0e3a9ae864cfec20591",
+          "artifact_type": "ComboDefinition",
+          "extension": ".xml",
+          "root_type": "ComboDefinition",
+          "namespace": "http://effector.hu/schema/ns/combodefinition",
+          "platform_folder": "ComboDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Combo_OEXP_ExpenseNoteVatRate",
+          "resource_name": "Combo_OEXP_ExpenseNoteVatRate",
+          "path": "Combo_OEXP_ExpenseNoteVatRate.xml",
+          "size_bytes": 855,
+          "content_hash": "f2ca7345e2a125e7b6b192323f8e00f3b445005650e699b144dd3b0f5bdee70f",
+          "artifact_type": "ComboDefinition",
+          "extension": ".xml",
+          "root_type": "ComboDefinition",
+          "namespace": "http://effector.hu/schema/ns/combodefinition",
+          "platform_folder": "ComboDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Component_OEXP_ExpenseNoteEdit",
+          "resource_name": "Component_OEXP_ExpenseNoteEdit",
+          "path": "Component_OEXP_ExpenseNoteEdit.xml",
+          "size_bytes": 362,
+          "content_hash": "6593aa1a0e73d7821228140b9f3c9865f94004ce1d79e6781b4cc08d19abb154",
+          "artifact_type": "Component",
+          "extension": ".xml",
+          "root_type": "Component",
+          "namespace": "http://effector.hu/schema/ns/component",
+          "platform_folder": "Component",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Component_OEXP_ExpenseNoteList",
+          "resource_name": "Component_OEXP_ExpenseNoteList",
+          "path": "Component_OEXP_ExpenseNoteList.xml",
+          "size_bytes": 317,
+          "content_hash": "1c691b15bb604a9652cca2227faeac6f49b3974332b4a200b10d0203300b1856",
+          "artifact_type": "Component",
+          "extension": ".xml",
+          "root_type": "Component",
+          "namespace": "http://effector.hu/schema/ns/component",
+          "platform_folder": "Component",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "DataDefinition_OEXP_ExpenseNoteEdit",
+          "resource_name": "DataDefinition_OEXP_ExpenseNoteEdit",
+          "path": "DataDefinition_OEXP_ExpenseNoteEdit.xml",
+          "size_bytes": 2779,
+          "content_hash": "5ae17295472052883f668c7d72856c5ba3d31996c6d4c6d5fab88424c8d46d5a",
+          "artifact_type": "DataDefinition",
+          "extension": ".xml",
+          "root_type": "DataDefinition",
+          "namespace": "http://effector.hu/schema/ns/datadefinition",
+          "platform_folder": "DataDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "DataDefinition_OEXP_ExpenseNoteList",
+          "resource_name": "DataDefinition_OEXP_ExpenseNoteList",
+          "path": "DataDefinition_OEXP_ExpenseNoteList.xml",
+          "size_bytes": 1870,
+          "content_hash": "102ef77d924d5d81a99704fff436d45f6ba9ac4550bc4b09ce8dbfcabdce0897",
+          "artifact_type": "DataDefinition",
+          "extension": ".xml",
+          "root_type": "DataDefinition",
+          "namespace": "http://effector.hu/schema/ns/datadefinition",
+          "platform_folder": "DataDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "DisplayDefinition_OEXP_ExpenseNoteList",
+          "resource_name": "DisplayDefinition_OEXP_ExpenseNoteList",
+          "path": "DisplayDefinition_OEXP_ExpenseNoteList.xml",
+          "size_bytes": 2760,
+          "content_hash": "50abaeeaf3f438df56abe378cf36b371851b7959576c8dbefb983d06f6eeb566",
+          "artifact_type": "DisplayDefinition",
+          "extension": ".xml",
+          "root_type": "DisplayDefinition",
+          "namespace": "http://effector.hu/schema/ns/displaydefinition",
+          "platform_folder": "DisplayDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Form_OEXP_ExpenseNoteEntry",
+          "resource_name": "Form_OEXP_ExpenseNoteEntry",
+          "path": "Form_OEXP_ExpenseNoteEntry.xml",
+          "size_bytes": 10256,
+          "content_hash": "90cb30a554b64e2c677b1c4fa3b03240479ae828ddaf4b80337fdfeb168638b8",
+          "artifact_type": "Form",
+          "extension": ".xml",
+          "root_type": "Form",
+          "namespace": "http://effector.hu/schema/ns/form",
+          "platform_folder": "EditForm",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "MM_OEXP_ExpenseNote",
+          "resource_name": "MM_OEXP_ExpenseNote",
+          "path": "MM_OEXP_ExpenseNote.xml",
+          "size_bytes": 281,
+          "content_hash": "0170a232024bb5e34d714a3f4ae47c8f15ba8a5263acae31c943b0c723d7ce82",
+          "artifact_type": "MinorMenu",
+          "extension": ".xml",
+          "root_type": "MinorMenu",
+          "namespace": "http://effector.hu/schema/ns/minormenu",
+          "platform_folder": "MinorMenu",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "OEXP_ExpenseNote_Labels",
+          "resource_name": "OEXP_ExpenseNote_Labels",
+          "path": "OEXP_ExpenseNote_Labels.sql",
+          "size_bytes": 8399,
+          "content_hash": "1b4342a18908e08968619c5932e213e7cefb702a759183bbb083804ad595fd73",
+          "artifact_type": "sql",
+          "extension": ".sql",
+          "root_type": null,
+          "namespace": null,
+          "platform_folder": "SQL",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "OEXP_ExpenseNoteEntry",
+          "resource_name": "OEXP_ExpenseNoteEntry",
+          "path": "OEXP_ExpenseNoteEntry.sql",
+          "size_bytes": 1874,
+          "content_hash": "6010518cd9e27b9f9e3b96415bbe1f5c080b928740ea1c50878e023758b6415a",
+          "artifact_type": "sql",
+          "extension": ".sql",
+          "root_type": null,
+          "namespace": null,
+          "platform_folder": "SQL",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Screen_OEXP_ExpenseNoteEdit",
+          "resource_name": "Screen_OEXP_ExpenseNoteEdit",
+          "path": "Screen_OEXP_ExpenseNoteEdit.xml",
+          "size_bytes": 261,
+          "content_hash": "cd801fb770854a45343324a0feabf0fe93ab88470313d92c3c65cbfbf17f8ffa",
+          "artifact_type": "Screen",
+          "extension": ".xml",
+          "root_type": "Screen",
+          "namespace": "http://effector.hu/schema/ns/screen",
+          "platform_folder": "Screen",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Screen_OEXP_ExpenseNoteList",
+          "resource_name": "Screen_OEXP_ExpenseNoteList",
+          "path": "Screen_OEXP_ExpenseNoteList.xml",
+          "size_bytes": 215,
+          "content_hash": "5b1020cf44cda483342b4f093ad5fe8d28711bc9b31b8f8ce78d57991c5b56ef",
+          "artifact_type": "Screen",
+          "extension": ".xml",
+          "root_type": "Screen",
+          "namespace": "http://effector.hu/schema/ns/screen",
+          "platform_folder": "Screen",
+          "parse_error": null,
+          "read_error": null
+        }
+      ]
+    },
+    "run_context": {
+      "run_id": "91dbc4524e2441659897a7b1ee4f69d9",
+      "started_at_utc": "2026-12-08T12:21:35.133098Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\ExpenseNote\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\ExpenseNote\\evidence\\20261117-143914-521439e8\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "static_integrity",
+    "status": "PASS",
+    "findings": [],
+    "duration_ms": 1.0929000563919544,
+    "metadata": {
+      "package": "C:\\Oriana\\tesztadatok\\round15-expensenote",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51"
+    },
+    "run_context": {
+      "run_id": "91dbc4524e2441659897a7b1ee4f69d9",
+      "started_at_utc": "2026-12-08T12:21:35.133098Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\ExpenseNote\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\ExpenseNote\\evidence\\20261117-143914-521439e8\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "schema_conformance",
+    "status": "PASS",
+    "findings": [
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "DisplayDefinition_OEXP_ExpenseNoteList",
+        "artifact_path": "DisplayDefinition_OEXP_ExpenseNoteList.xml",
+        "location": "/DisplayDefinition/Links/Link/Screen",
+        "element_path": "/DisplayDefinition/Links/Link/Screen",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 46,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/displaydefinition}Screen': [facet 'pattern'] The value 'Screen_OEXP_ExpenseNoteEdit' is not accepted by the pattern '(^$)|(^Screen[a-zA-Z0-9_]+$)'. Source: DisplayDefinition.xsd, element /DisplayDefinition/Links/Link/Screen, pattern '(^$)|(^Screen[a-zA-Z0-9_]+$)'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "DisplayDefinition_OEXP_ExpenseNoteList",
+        "artifact_path": "DisplayDefinition_OEXP_ExpenseNoteList.xml",
+        "location": "/DisplayDefinition/ControlPanel/Controls/Control/BusinessObject",
+        "element_path": "/DisplayDefinition/ControlPanel/Controls/Control/BusinessObject",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 65,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/displaydefinition}BusinessObject': [facet 'pattern'] The value 'BusinessObject_OEXP_ExpenseNoteEntry' is not accepted by the pattern '^BusinessObject([a-zA-Z0-9_])+(\\.([a-zA-Z0-9_])+)?$'. Source: DisplayDefinition.xsd, element /DisplayDefinition/ControlPanel/Controls/Control/BusinessObject, pattern '^BusinessObject([a-zA-Z0-9_])+(\\\\.([a-zA-Z0-9_])+)?$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "Form_OEXP_ExpenseNoteEntry",
+        "artifact_path": "Form_OEXP_ExpenseNoteEntry.xml",
+        "location": "/Form/BusinessObject",
+        "element_path": "/Form/BusinessObject",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 4,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/form}BusinessObject': [facet 'pattern'] The value 'BusinessObject_OEXP_ExpenseNoteEntry' is not accepted by the pattern '^BusinessObject([a-zA-Z0-9_])+(\\.([a-zA-Z0-9_])+)?$'. Source: Form.xsd, element /Form/BusinessObject, pattern '^BusinessObject([a-zA-Z0-9_])+(\\\\.([a-zA-Z0-9_])+)?$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "Screen_OEXP_ExpenseNoteEdit",
+        "artifact_path": "Screen_OEXP_ExpenseNoteEdit.xml",
+        "location": "/Screen/Component",
+        "element_path": "/Screen/Component",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 6,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/screen}Component': [facet 'pattern'] The value 'Component_OEXP_ExpenseNoteEdit' is not accepted by the pattern '^Component([A-Za-z0-9_]+)$'. Source: Screen.xsd, element /Screen/Component, pattern '^Component([A-Za-z0-9_]+)$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "Screen_OEXP_ExpenseNoteList",
+        "artifact_path": "Screen_OEXP_ExpenseNoteList.xml",
+        "location": "/Screen/Component",
+        "element_path": "/Screen/Component",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 4,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/screen}Component': [facet 'pattern'] The value 'Component_OEXP_ExpenseNoteList' is not accepted by the pattern '^Component([A-Za-z0-9_]+)$'. Source: Screen.xsd, element /Screen/Component, pattern '^Component([A-Za-z0-9_]+)$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      }
+    ],
+    "duration_ms": 44.81599997961894,
+    "metadata": {
+      "package": "C:\\Oriana\\tesztadatok\\round15-expensenote",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+      "mode": "platform_compatible",
+      "xml_total": 12,
+      "xml_checked": 12,
+      "xml_invalid": 0,
+      "compatibility_warning_count": 5,
+      "xml_unprocessed": 0,
+      "sql_total": 2,
+      "strict_xsd_conformant": false,
+      "compatibility_accepted": true,
+      "not_checkable": false
+    },
+    "run_context": {
+      "run_id": "91dbc4524e2441659897a7b1ee4f69d9",
+      "started_at_utc": "2026-12-08T12:21:35.133098Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\ExpenseNote\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\ExpenseNote\\evidence\\20261117-143914-521439e8\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "corporate_validator",
+    "status": "PASS",
+    "findings": [
+      {
+        "layer": "corporate_validator",
+        "rule_id": "CORPORATE_VALIDATOR_VERSION_OUTDATED",
+        "severity": "warning",
+        "category": "environment",
+        "artifact": null,
+        "artifact_path": null,
+        "location": null,
+        "element_path": null,
+        "error_type": null,
+        "line": null,
+        "column": null,
+        "rule_id_inferred": true,
+        "repairable": false,
+        "message": "##[warning]The validator version (1.0.0.1) is not the latest version (2025.09.10.2).",
+        "suggested_fix": "Review validator/XSD version alignment; this warning does not imply an XML repair."
+      }
+    ],
+    "duration_ms": 2909.6114999847487,
+    "metadata": {
+      "run_id": "91dbc4524e2441659897a7b1ee4f69d9",
+      "package": "C:\\Oriana\\tesztadatok\\round15-expensenote",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "run_dir": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate\\91dbc4524e2441659897a7b1ee4f69d9",
+      "working_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+      "returncode": 0,
+      "duration_ms": 2778.2804999733344,
+      "stdout_bytes": 256,
+      "stderr_bytes": 0,
+      "stdout_encoding": "utf-8",
+      "coverage_limited": false,
+      "coverage_reasons": [],
+      "reported_warning_count": 1,
+      "reported_error_count": 0,
+      "validator_version": "1.0.0.1",
+      "latest_validator_version": "2025.09.10.2",
+      "effective_config": {
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\ExpenseNote\\bin\\Release",
+        "dacpac_sha256": "2b4074455c4bfbb2d0459e66f4db9dcda58cfdd19960a4bac17c694d74051a5f",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "timeout_seconds": 120,
+        "working_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+        "output_encoding": "utf-8"
+      },
+      "log_errors": [],
+      "build_evidence": {
+        "build_id": "5f952dee439c4034a0afe8d3f13fc21e",
+        "build_manifest": "C:\\Oriana\\database-build\\ExpenseNote\\evidence\\20261117-143914-521439e8\\sql-build-manifest.json",
+        "build_manifest_sha256": "7a9a92c5a18bc1f942f5e35adbea240e0291f7f56278283302d5d67e65ae8fba",
+        "verified": true
+      },
+      "argv": [
+        "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "-e",
+        "-p",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate\\91dbc4524e2441659897a7b1ee4f69d9\\package",
+        "-c",
+        "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "--dacpac",
+        "C:\\Oriana\\database-build\\ExpenseNote\\bin\\Release"
+      ],
+      "staged_package": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate\\91dbc4524e2441659897a7b1ee4f69d9\\package",
+      "staged_package_hash_before": "d18d9bf5f3e3bd185b82c5a39d732abf07376787447913e8f5b83029922cade2",
+      "dacpac_sha256": "2b4074455c4bfbb2d0459e66f4db9dcda58cfdd19960a4bac17c694d74051a5f",
+      "process_failure_type": null,
+      "stdout": "Validator 1.0.0.1 stared.\r\nStarted\r\n##[warning]The validator version (1.0.0.1) is not the latest version (2025.09.10.2).\r\nDatabaseSchemaDacFx :: Dac packages loaded.\r\n0 Warning(s)\r\n0 Error(s)\r\nFinished.\r\nTime elapsed 00:00:02.0098325\r\nValidator finished.\r\n",
+      "stderr": "",
+      "summary_warning_count": 0,
+      "summary_error_count": 0,
+      "validation_failure_termination": false,
+      "unclassified_line_count": 0,
+      "package_unchanged": true,
+      "staged_package_unchanged": true,
+      "staged_package_hash_after": "d18d9bf5f3e3bd185b82c5a39d732abf07376787447913e8f5b83029922cade2",
+      "stdout_log": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate\\91dbc4524e2441659897a7b1ee4f69d9\\corporate.stdout.txt",
+      "stderr_log": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate\\91dbc4524e2441659897a7b1ee4f69d9\\corporate.stderr.txt",
+      "report_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate\\91dbc4524e2441659897a7b1ee4f69d9\\report.json",
+      "legacy_output_mirror": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\validator_output-91dbc4524e2441659897a7b1ee4f69d9.txt"
+    },
+    "run_context": {
+      "run_id": "91dbc4524e2441659897a7b1ee4f69d9",
+      "started_at_utc": "2026-12-08T12:21:35.133098Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\ExpenseNote\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\ExpenseNote\\evidence\\20261117-143914-521439e8\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "runtime_acceptance",
+    "status": "FAIL",
+    "findings": [
+      {
+        "layer": "runtime_acceptance",
+        "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+        "severity": "warning",
+        "category": "execution",
+        "artifact": null,
+        "artifact_path": null,
+        "location": null,
+        "element_path": null,
+        "error_type": null,
+        "line": null,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261208132205.2299",
+        "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+      }
+    ],
+    "duration_ms": 310986.3986999844,
+    "metadata": {
+      "scope": "generated_deploy_test",
+      "runtime_executed": true,
+      "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round15.py",
+      "test_sha256": "e5a33576545b917c087f1f62b659d236b306e077d6c72982a63143a64655fcf9",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "target_id": "betanulo-new-test",
+      "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+      "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f",
+      "returncode": 1,
+      "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\report.json",
+      "restore": "PASS",
+      "checks": {
+        "baseline_restored": "PASS",
+        "fixture_cleanup": "PASS",
+        "deployment_close": "PASS",
+        "connection_close": "PASS",
+        "package_unchanged": "PASS"
+      },
+      "full_acceptance": false,
+      "cases": [
+        {
+          "id": "T-AC1",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC2",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC3",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC4",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC5",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC6",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC7",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC8",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC9",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC10",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC11",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC12",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC13",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC14",
+          "status": "FAIL",
+          "message": "Acceptance assertion failed."
+        },
+        {
+          "id": "T-AC15",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC16",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC17",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC18",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC19",
+          "status": "FAIL",
+          "message": "Acceptance assertion failed."
+        },
+        {
+          "id": "T-AC20",
+          "status": "BLOCKED",
+          "message": "Native binding or prerequisite fixture is unavailable."
+        },
+        {
+          "id": "T-AC21",
+          "status": "BLOCKED",
+          "message": "Native binding or prerequisite fixture is unavailable."
+        },
+        {
+          "id": "T-AC22",
+          "status": "BLOCKED",
+          "message": "Native binding or prerequisite fixture is unavailable."
+        },
+        {
+          "id": "X-AC-LOCALIZATION",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-DELETED",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-FORMAT",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-NET-EDIT",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-DATES",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        }
+      ],
+      "lock_retained": false,
+      "application_diagnostics": [
+        {
+          "operation": "Login",
+          "http_status": 422,
+          "kind": "http",
+          "reference_code": "261208132205.2299",
+          "lookup_status": "pending",
+          "authentication_probe": "resolved"
+        }
+      ]
+    },
+    "run_context": {
+      "run_id": "91dbc4524e2441659897a7b1ee4f69d9",
+      "started_at_utc": "2026-12-08T12:21:35.133098Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\ExpenseNote\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\ExpenseNote\\evidence\\20261117-143914-521439e8\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": false
+  }
+]

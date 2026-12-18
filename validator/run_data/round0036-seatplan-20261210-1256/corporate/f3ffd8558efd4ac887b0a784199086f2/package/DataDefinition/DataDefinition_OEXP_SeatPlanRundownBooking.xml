@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_SeatPlanBooking] AS booking
+INNER JOIN [dbo].[OEXP_SeatPlanEvent] AS event
+    ON event.[EventID] = booking.[EventID]
+    AND event.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS statusLabel
+    ON statusLabel.[TableName] = N'OEXP_SeatPlan_Enum'
+    AND statusLabel.[FieldName] = booking.[Status]
+    AND statusLabel.[Lang] = N'[##Session.Language##]'
+    AND statusLabel.[Deleted] = 0
+WHERE booking.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="GuestName">
+      <Definition><![CDATA[
+booking.[GuestName]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="SeatNumber">
+      <Definition><![CDATA[
+booking.[SeatNumber]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="StatusLabel">
+      <Definition><![CDATA[
+ISNULL(statusLabel.[Label], booking.[Status]) AS [StatusLabel]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+    <Column name="BookingID">
+      <Definition><![CDATA[
+booking.[BookingID]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_SeatPlanBooking_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="EventID">
+      <Definition><![CDATA[
+booking.[EventID]
+]]></Definition>
+      <IdColumn>BookingID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_SeatPlanRundownEvent_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[booking.[EventID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

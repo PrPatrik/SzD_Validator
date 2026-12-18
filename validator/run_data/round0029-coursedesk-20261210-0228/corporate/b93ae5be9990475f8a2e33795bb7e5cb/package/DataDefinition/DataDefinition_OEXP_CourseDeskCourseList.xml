@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_CourseDeskCourse] AS course
+LEFT JOIN
+(
+    SELECT lesson.[CourseID],
+        COUNT(*) AS [LessonCount],
+        SUM(CONVERT(BIGINT, lesson.[DurationMinutes])) AS [TotalMinutes],
+        SUM(CASE WHEN lesson.[LessonType] = N'Exam' THEN 1 ELSE 0 END) AS [ExamCount]
+    FROM [dbo].[OEXP_CourseDeskLesson] AS lesson
+    WHERE lesson.[Deleted] = 0
+    GROUP BY lesson.[CourseID]
+) AS agg
+    ON agg.[CourseID] = course.[CourseID]
+WHERE course.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="CourseName">
+      <Definition><![CDATA[
+course.[CourseName]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="CourseCode">
+      <Definition><![CDATA[
+course.[CourseCode]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="MaxParticipants">
+      <Definition><![CDATA[
+course.[MaxParticipants]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="LessonCount">
+      <Definition><![CDATA[
+ISNULL(agg.[LessonCount], CONVERT(INT, 0)) AS [LessonCount]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="TotalMinutes">
+      <Definition><![CDATA[
+ISNULL(agg.[TotalMinutes], CONVERT(BIGINT, 0)) AS [TotalMinutes]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="ExamCount">
+      <Definition><![CDATA[
+ISNULL(agg.[ExamCount], CONVERT(INT, 0)) AS [ExamCount]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="CourseID">
+      <Definition><![CDATA[
+course.[CourseID]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_CourseDeskCourse_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Grounded on round-0005/0006's Workflow_OEXP_*.xml naming and structure. Lists all three
+     steps of the chain, the branching itself lives in each step's own Trigger Condition
+     (round-0006's exclusive-Condition pattern), not in this file. -->
+<Workflow xmlns="http://effector.hu/schema/ns/workflow">
+  <Steps>
+    <Step>
+      <Caption>Request</Caption>
+      <BusinessObject>BusinessObject_OEXP_PurchaseApproval_Head</BusinessObject>
+    </Step>
+    <Step>
+      <Caption>ManagerApproval</Caption>
+      <BusinessObject>BusinessObject_OEXP_PurchaseApproval_ManagerApproval</BusinessObject>
+    </Step>
+    <Step>
+      <Caption>FinanceApproval</Caption>
+      <BusinessObject>BusinessObject_OEXP_PurchaseApproval_FinanceApproval</BusinessObject>
+    </Step>
+  </Steps>
+</Workflow>

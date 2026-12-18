@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_ExpenseNote_EditForm.Entry_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_ExpenseNoteEntry</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_ExpenseNoteEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_Title">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA['[##Field.Title##]' == '']]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Title</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_Title#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Title</Name>
+          <BindingName>Title</BindingName>
+          <MaxLength>200</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ExpenseDate">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA['[##Field.ExpenseDate##]' == '']]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ExpenseDate</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_ExpenseDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>DatePicker_ExpenseDate</Name>
+          <BindingName>ExpenseDate</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Category">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA['[##Field.Category##]' == '']]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Category</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_Category#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Category</Name>
+          <BindingName>Category</BindingName>
+          <ComboDefinition>Combo_OEXP_ExpenseNoteCategory</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_NetAmountInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA['[##Field.NetAmountInput##]' == '']]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_NetAmountInput</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_NetAmount#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_NetAmountInput</Name>
+          <BindingName>NetAmountInput</BindingName>
+          <MaxLength>64</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_VatRate">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA['[##Field.VatRate##]' == '']]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_VatRate</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_VatRate#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_VatRate</Name>
+          <BindingName>VatRate</BindingName>
+          <ComboDefinition>Combo_OEXP_ExpenseNoteVatRate</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_VatAmount">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[true]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_VatAmount</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_VatAmount#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_VatAmount</Name>
+          <BindingName>VatAmount</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.NetAmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @NetAmount DECIMAL(12,2)
+
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @NetAmount = TRY_CONVERT(DECIMAL(12,2), @Normalized)
+
+IF @NetAmount NOT BETWEEN 0.01 AND 1000000.00
+    SET @NetAmount = NULL
+
+DECLARE @VatRate INT = TRY_CONVERT(INT, NULLIF(LTRIM(RTRIM(N'[##Field.VatRate##]')), N''))
+
+SELECT CASE WHEN @VatRate IN (0, 27)
+    THEN CONVERT(DECIMAL(12,2), ROUND(@NetAmount * @VatRate / 100.00, 2)) END
+          ]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_GrossAmount">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[true]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_GrossAmount</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_GrossAmount#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_GrossAmount</Name>
+          <BindingName>GrossAmount</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.NetAmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @NetAmount DECIMAL(12,2)
+
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @NetAmount = TRY_CONVERT(DECIMAL(12,2), @Normalized)
+
+IF @NetAmount NOT BETWEEN 0.01 AND 1000000.00
+    SET @NetAmount = NULL
+
+DECLARE @VatRate INT = TRY_CONVERT(INT, NULLIF(LTRIM(RTRIM(N'[##Field.VatRate##]')), N''))
+
+SELECT CASE WHEN @VatRate IN (0, 27)
+    THEN CONVERT(DECIMAL(12,2), @NetAmount
+        + CONVERT(DECIMAL(12,2), ROUND(@NetAmount * @VatRate / 100.00, 2))) END
+          ]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Notes">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Notes</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_Notes#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Notes</Name>
+          <BindingName>Notes</BindingName>
+          <IsMultiline>true</IsMultiline>
+          <MaxLength>500</MaxLength>
+          <CharacterCounterType>Remaining</CharacterCounterType>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_NetAmount">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[false]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[true]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_NetAmount</Name>
+          <BindingName>NetAmount</BindingName>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.NetAmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @NetAmount DECIMAL(12,2)
+
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @NetAmount = TRY_CONVERT(DECIMAL(12,2), @Normalized)
+
+IF @NetAmount NOT BETWEEN 0.01 AND 1000000.00
+    SET @NetAmount = NULL
+
+SELECT @NetAmount
+          ]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_EntryID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[false]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[true]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EntryID</Name>
+          <BindingName>EntryID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_ExpenseNote_EditForm.Entry_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

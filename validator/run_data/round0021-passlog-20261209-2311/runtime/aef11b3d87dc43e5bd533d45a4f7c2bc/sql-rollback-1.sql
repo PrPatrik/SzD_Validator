@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_PassLog_BusinessObject',N'OEXP_PassLog_Component',N'OEXP_PassLog_DisplayDefinition',N'OEXP_PassLog_EditForm',N'OEXP_PassLog_MM',N'OEXP_PassLog_Screen');

@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_TimeSheet_BusinessObject',N'OEXP_TimeSheet_Component',N'OEXP_TimeSheet_DisplayDefinition',N'OEXP_TimeSheet_EditForm',N'OEXP_TimeSheet_Enum',N'OEXP_TimeSheet_MM',N'OEXP_TimeSheet_Screen');

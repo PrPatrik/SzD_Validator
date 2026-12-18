@@ -1,0 +1,299 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_TripPlanner_EditForm.Stop_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_TripPlannerStop</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_TripPlannerStopEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_TripID">
+      <Rules>
+        <!-- T-AC6: Trip selection is mandatory; '0' guards the lookup's empty-FK state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.TripID##]' == '' || '[##Field.TripID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_TripID</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_Trip#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC6: real QueryTextBox lookup against OEXP_TripPlannerTrip, grounded
+               verbatim on round-0003's proven live QueryTextBox grammar -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_TripID</Name>
+          <BindingName>TripID</BindingName>
+          <Screen>Screen_OEXP_TripPlannerTripQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_TripPlannerTripQTB</DataDefinition>
+          <KeyColumnDefinition>trip.TripID</KeyColumnDefinition>
+          <ValueColumn>TripName</ValueColumn>
+          <Width>250</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PositionInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PositionInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PositionInput</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_Position#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PositionInput</Name>
+          <BindingName>PositionInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC7: digits only, 1..99, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Position = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Position IS NULL OR @Position NOT BETWEEN 1 AND 99
+    THEN N'[#OEXP_TripPlanner_BusinessObject.InvalidPosition#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PlaceName">
+      <Rules>
+        <!-- T-AC8: reject empty or whitespace-only place name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PlaceName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PlaceName</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_PlaceName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PlaceName</Name>
+          <BindingName>PlaceName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_NightsInput">
+      <Rules>
+        <!-- T-AC9: '0' is a non-empty string, so Nights=0 (a pass-through stop) is
+             correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.NightsInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_NightsInput</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_Nights#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_NightsInput</Name>
+          <BindingName>NightsInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC9: digits only, 0..60, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.NightsInput##]'
+DECLARE @Nights INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Nights = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Nights IS NULL OR @Nights NOT BETWEEN 0 AND 60
+    THEN N'[#OEXP_TripPlanner_BusinessObject.InvalidNights#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CostInput">
+      <Rules>
+        <!-- T-AC10: '0.00' is a non-empty string, so Cost=0.00 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CostInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CostInput</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_Cost#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CostInput</Name>
+          <BindingName>CostInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC10: digits with at most one '.'/',' and at most 2 decimals, 0.00..9999999.99 -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.CostInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Cost DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Cost = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Cost IS NULL OR @Cost NOT BETWEEN 0.00 AND 9999999.99
+    THEN N'[#OEXP_TripPlanner_BusinessObject.InvalidCost#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Transport">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Transport##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Transport</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_Transport#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Transport</Name>
+          <BindingName>Transport</BindingName>
+          <ComboDefinition>Combo_OEXP_TripPlannerTransport</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Position">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Position</Name>
+          <BindingName>Position</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Position = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Position BETWEEN 1 AND 99 THEN @Position END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Nights">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Nights</Name>
+          <BindingName>Nights</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.NightsInput##]'
+DECLARE @Nights INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Nights = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Nights BETWEEN 0 AND 60 THEN @Nights END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Cost">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Cost</Name>
+          <BindingName>Cost</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.CostInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Cost DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Cost = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Cost BETWEEN 0.00 AND 9999999.99 THEN @Cost END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_StopID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_StopID</Name>
+          <BindingName>StopID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_TripPlanner_EditForm.Stop_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

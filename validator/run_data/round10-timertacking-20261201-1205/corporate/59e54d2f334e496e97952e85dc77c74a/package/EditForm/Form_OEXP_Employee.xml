@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+    <Caption>[#OEXP_EditForm.Employee_Caption#]</Caption>
+    <BusinessObject>BusinessObject_OEXP_Employee</BusinessObject>
+    <DataDefinition>DataDefinition_OEXP_Employee</DataDefinition>
+    <ControlGroups>
+        <ControlGroup name="CG_NameLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Name</Name>
+                    <Caption>[#OEXP_EditForm.Employee_Name#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Name">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Name</Name>
+                    <BindingName>Name</BindingName>
+                    <IsMultiline>false</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_EmailLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Email</Name>
+                    <Caption>[#OEXP_EditForm.Employee_Email#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Email">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Email</Name>
+                    <BindingName>Email</BindingName>
+                    <IsMultiline>false</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_DepartmentLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Department</Name>
+                    <Caption>[#OEXP_EditForm.Employee_Department#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Department">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Department</Name>
+                    <BindingName>Department</BindingName>
+                    <IsMultiline>false</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_UserLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_User</Name>
+                    <Caption>[#OEXP_EditForm.Employee_UserID#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_User">
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_UserID</Name>
+                    <BindingName>UserID</BindingName>
+                    <Precision type="Constant" return="int" default="0">0</Precision>
+                    <IsMultiline>false</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_ManagerLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Manager</Name>
+                    <Caption>[#OEXP_EditForm.Employee_Manager#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Manager">
+            <Controls>
+                <Control>
+                    <Type>QueryTextBox</Type>
+                    <Name>QueryTextBox_Manager</Name>
+                    <BindingName>ManagerID</BindingName>
+                    <Screen>Screen_OEXP_Employee</Screen>
+                    <DataDefinition>DataDefinition_OEXP_Employee</DataDefinition>
+                    <KeyColumnDefinition>[e].[EmployeeID]</KeyColumnDefinition>
+                    <ValueColumn>Name</ValueColumn>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_TargetLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_WeeklyTargetHours</Name>
+                    <Caption>[#OEXP_EditForm.Employee_Target#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Target">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_WeeklyTargetHours</Name>
+                    <BindingName>WeeklyTargetHours</BindingName>
+                    <Precision type="Constant" return="int" default="0">0</Precision>
+                    <IsMultiline>false</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Actions">
+            <Controls>
+                <Control>
+                    <Type>SaveButton</Type>
+                    <Name>Save</Name>
+                    <Caption>[#OEXP_EditForm.Employee_Save#]</Caption>
+                </Control>
+                <Control>
+                    <Type>CancelButton</Type>
+                    <Name>Cancel</Name>
+                    <Caption>[#OEXP_EditForm.Employee_Cancel#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+    </ControlGroups>
+</Form>

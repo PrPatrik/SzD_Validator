@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect><![CDATA[
+    FROM OEXP_CourseDeskCourse course WITH(NOLOCK)
+    WHERE course.Deleted=0 AND 1=1
+	]]></SqlSelect>
+  <Columns>
+    <Column name="CourseID">
+      <Definition>course.CourseID</Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="CourseName">
+      <Definition>course.CourseName</Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="CourseCode">
+      <Definition>course.CourseCode</Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

@@ -1,0 +1,13 @@
+{
+  "approved_run_id": "d332c49cc2e84a0a9ba9a3ef552fd86c",
+  "approved_evidence_sha256": "7ee357f87fa1bc57d356fdc3b515a3a1315598a7ee49ae93153c6d9a2db19392",
+  "package_hash": "da6e433cc8b28b31d80d839aa0c073fa8303b02c0b7eb23ed38b421a206f807f",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "predeployment_abort": true,
+  "sql_writes_attempted": false,
+  "business_writes_attempted": false,
+  "verified_unmodified_xml_paths": 31,
+  "original_baselines_verified": "PASS",
+  "unchanged_original_frozen_baseline_prefix": true,
+  "global_registry_sha256": "fe6b783f4d52f04a9848537e0b81f65d3b39aef5a78fe3e886452e714c19b86f"
+}

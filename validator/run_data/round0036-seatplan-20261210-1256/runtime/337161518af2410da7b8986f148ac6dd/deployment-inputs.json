@@ -1,0 +1,190 @@
+{
+  "format_version": "1",
+  "run_id": "23212b24cac04254ad16b4097e4b21f4",
+  "package_hash": "416bd7cb20ccadf5fa77710c1681a03266b9095599f82760d1fef41de15fac8a",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "b450a10a228f7e970f8b7ae94e37db2c9c38938042fd77aef072fd8c199c66e9",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "f123147c6e005e1f10d20afc3599f1b56bde9107b30ddbb3f06cb02f138d363b"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "53e8cf199da5eaf8f14d667aad685d3055d3df8d8092bc16706b5f50e867f35f",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "320d751fa4e8d6aac8fe39129603c71f72147f16330add4351d4d02de7ffdab9"
+    },
+    {
+      "forward": "sql-forward-2.sql",
+      "forward_sha256": "c1781b3ea8c6eb0a10c8c544de49baad83dbfade386ac8c3f54c37f981b5501d",
+      "rollback": "sql-rollback-2.sql",
+      "rollback_sha256": "c1484967d34194de59b91287e3b016be578f8fe125d2181a84fa33d2662da9a7"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_SeatPlanBooking.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_SeatPlanEvent.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_SeatPlanStatus.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SeatPlanBookingEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SeatPlanBookingList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SeatPlanEventEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SeatPlanEventList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SeatPlanEventQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SeatPlanRundownBooking.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SeatPlanRundownEvent.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SeatPlanBookingEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SeatPlanBookingList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SeatPlanEventEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SeatPlanEventList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SeatPlanEventQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SeatPlanRundownBooking.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SeatPlanRundownEvent.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_SeatPlanBookingList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_SeatPlanEventList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_SeatPlanEventQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_SeatPlanRundownBooking.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_SeatPlanRundownEvent.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_SeatPlanBooking.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_SeatPlanEvent.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_SeatPlan.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_SeatPlan.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SeatPlanBookingEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SeatPlanBookingList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SeatPlanEventEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SeatPlanEventList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SeatPlanEventQTB.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SeatPlanRundown.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "92b6d00f4a977dd51322afcdca8b62531b8aace8d2611801f33fed8138f349cd"
+}

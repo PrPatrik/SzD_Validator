@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Free">[#OEXP_RoomPlanner_Enum.Free#]</Value>
+      <Value key="Occupied">[#OEXP_RoomPlanner_Enum.Occupied#]</Value>
+      <Value key="Maintenance">[#OEXP_RoomPlanner_Enum.Maintenance#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

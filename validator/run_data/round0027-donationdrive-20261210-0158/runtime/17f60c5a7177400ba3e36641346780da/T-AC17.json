@@ -1,0 +1,28 @@
+{
+  "id": "T-AC17",
+  "criterion_id": "T-AC17",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_DonationDriveDonationList",
+      "pages": 1,
+      "identities": [
+        42,
+        28
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterCurrency": "EUR",
+        "FilterPurpose": "Education"
+      },
+      "expected_ids": [
+        42
+      ]
+    }
+  ]
+}

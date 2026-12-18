@@ -1,0 +1,139 @@
+[
+  {
+    "id": "T-AC1",
+    "criterion_id": "T-AC1",
+    "status": "FAIL",
+    "message": "Persisted field mismatch: CurrentStock",
+    "executed": true
+  },
+  {
+    "id": "T-AC2",
+    "criterion_id": "T-AC2",
+    "status": "FAIL",
+    "message": "No visible validation evidence for the rejected input.",
+    "executed": true
+  },
+  {
+    "id": "T-AC3",
+    "criterion_id": "T-AC3",
+    "status": "FAIL",
+    "message": "Persisted field mismatch: MinStock",
+    "executed": true
+  },
+  {
+    "id": "T-AC4",
+    "criterion_id": "T-AC4",
+    "status": "FAIL",
+    "message": "No visible validation evidence for the rejected input.",
+    "executed": true
+  },
+  {
+    "id": "T-AC5",
+    "criterion_id": "T-AC5",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC6",
+    "criterion_id": "T-AC6",
+    "status": "FAIL",
+    "message": "Persisted field mismatch: MinStock",
+    "executed": true
+  },
+  {
+    "id": "T-AC7",
+    "criterion_id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC8",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC9",
+    "criterion_id": "T-AC9",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC10",
+    "criterion_id": "T-AC10",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC11",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC12",
+    "criterion_id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC13",
+    "criterion_id": "T-AC13",
+    "status": "FAIL",
+    "message": "No visible validation evidence for the rejected input.",
+    "executed": true
+  },
+  {
+    "id": "T-AC14",
+    "criterion_id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC15",
+    "criterion_id": "T-AC15",
+    "status": "BLOCKED",
+    "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC16",
+    "criterion_id": "T-AC16",
+    "status": "FAIL",
+    "message": "Visible columns differ from the specification: expected ['ItemCode', 'ItemName', 'MinStock', 'CurrentStock', 'NeedsReorder'], observed ['ItemCode', 'ItemName', 'MinStock', 'CurrentStock', 'NeedsReorder', 'ItemID'].",
+    "executed": true
+  },
+  {
+    "id": "T-AC17",
+    "criterion_id": "T-AC17",
+    "status": "ERROR",
+    "message": "Execution stopped at wait_for_requests: RuntimeError",
+    "executed": true
+  },
+  {
+    "id": "T-AC18",
+    "criterion_id": "T-AC18",
+    "status": "BLOCKED",
+    "message": "Mozg\u00e1s n\u00e9lk\u00fcli cikk a T\u00f6rl\u00e9s gombbal t\u00f6r\u00f6lhet\u0151 (`Deleted = 1`), a v\u00e9delem nem akad\u00e1lyoz."
+  },
+  {
+    "id": "T-AC19",
+    "criterion_id": "T-AC19",
+    "status": "BLOCKED",
+    "message": "A cikklista megny\u00edlik a megadott oszlopokkal (ItemCode, ItemName, MinStock, CurrentStock, NeedsReorder; ItemID rejtett), a mozg\u00e1slista a (Item, Direction, Quantity, MovedOn; MovementID rejtett) oszlopokkal, HU \u00e9s EN felirattal."
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "criterion_id": "X-AC-LOCALIZATION",
+    "status": "BLOCKED",
+    "message": "Every referenced HU and EN translation exists."
+  }
+]

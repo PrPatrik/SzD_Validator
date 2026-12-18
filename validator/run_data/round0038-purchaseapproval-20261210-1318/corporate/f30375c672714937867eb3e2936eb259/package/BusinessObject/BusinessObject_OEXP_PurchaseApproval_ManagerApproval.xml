@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- T-AC7-T-AC9: the Trigger's Condition reads [##Field.Amount##] directly off the FIRING
+     object (Head), exactly like round-0006's Decision-gated RejectionNotice Condition reads
+     [##Field.Decision##] off its own firing object (ManagerApproval). The bands are expressed as
+     a strict numeric DECIMAL comparison (Amount > 100000), covering the whole number line with
+     the auto-approval branch with no gap/overlap, per the round's own "100000,01 a vezetoi
+     savba esik" interpretation. Same schema-valid/live-effectiveness caveat as round-0037's
+     Trigger grammar applies. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <ParentBusinessObject />
+  <Caption>[#OEXP_PurchaseApproval_BusinessObject.ManagerApproval#]</Caption>
+  <DataTable>OEXP_PurchaseApproval_ManagerApproval</DataTable>
+  <UniqueIDColumn>ManagerApprovalID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="ManagerApprovalID" />
+    <Field name="RequestID" />
+    <Field name="Decision" />
+    <Field name="Comment" />
+    <Field name="Done" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Triggers>
+    <Trigger action="Create" sourceBusinessObject="_OEXP_PurchaseApproval" sourceObjectType="_Head" event="Done">
+      <Condition type="SQL" return="boolean" default="false"><![CDATA[
+SELECT CASE WHEN TRY_CONVERT(DECIMAL(12,2), N'[##Field.Amount##]') > 100000 THEN 1 ELSE 0 END
+]]></Condition>
+    </Trigger>
+  </Triggers>
+  <Methods>
+    <!-- T-AC18/T-AC19: Decision required; Comment required only when Decision=Rejected.
+         T-AC17/T-AC20 (defense in depth): reject re-saving a row whose Done is already true, so
+         an already-completed manager step cannot re-trigger Finance's own Create event a second
+         time. -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_PurchaseApproval_BusinessObject.ManagerApproval_Invalid#]"><![CDATA[
+DECLARE @ManagerApprovalID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.ManagerApprovalID##]', N''))
+DECLARE @Decision NVARCHAR(MAX) = N'[##Field.Decision##]'
+DECLARE @Comment NVARCHAR(MAX) = N'[##Field.Comment##]'
+DECLARE @AlreadyDone BIT =
+(
+    SELECT mgr.[Done]
+    FROM [dbo].[OEXP_PurchaseApproval_ManagerApproval] AS mgr
+    WHERE mgr.[ManagerApprovalID] = @ManagerApprovalID
+        AND mgr.[Deleted] = 0
+)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @AlreadyDone = 1
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.StepAlreadyCompleted#]'
+ELSE IF @Decision COLLATE Latin1_General_100_BIN2 NOT IN (N'Approved', N'Rejected')
+    OR DATALENGTH(@Decision) <> 2 * LEN(@Decision)
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.InvalidDecision#]'
+ELSE IF @Decision = N'Rejected'
+    AND (NULLIF(LTRIM(RTRIM(@Comment)), N'') IS NULL OR DATALENGTH(@Comment) > 2000)
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.RequiredComment#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

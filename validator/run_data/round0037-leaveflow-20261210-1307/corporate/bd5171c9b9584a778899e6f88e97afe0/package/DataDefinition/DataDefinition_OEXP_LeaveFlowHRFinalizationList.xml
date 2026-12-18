@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LeaveFlowRequest_HRFinalization] AS hrf
+INNER JOIN [dbo].[OEXP_LeaveFlowRequest_ManagerApproval] AS mgr
+    ON mgr.[HeadID] = hrf.[HeadID]
+INNER JOIN [dbo].[OEXP_LeaveFlowRequest_Head] AS head
+    ON head.[HeadID] = hrf.[HeadID]
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS hrDecisionLabel
+    ON hrDecisionLabel.[TableName] = N'OEXP_LeaveFlow_Enum'
+    AND hrDecisionLabel.[FieldName] = hrf.[HRDecision]
+    AND hrDecisionLabel.[Lang] = N'[##Session.Language##]'
+    AND hrDecisionLabel.[Deleted] = 0
+WHERE 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="EmployeeName">
+      <Definition><![CDATA[
+head.[EmployeeName]
+]]></Definition>
+      <IdColumn>HRFinalizationID</IdColumn>
+    </Column>
+    <Column name="FromDate">
+      <Definition><![CDATA[
+head.[FromDate]
+]]></Definition>
+      <IdColumn>HRFinalizationID</IdColumn>
+    </Column>
+    <Column name="ToDate">
+      <Definition><![CDATA[
+head.[ToDate]
+]]></Definition>
+      <IdColumn>HRFinalizationID</IdColumn>
+    </Column>
+    <Column name="HRDecisionLabel">
+      <Definition><![CDATA[
+ISNULL(hrDecisionLabel.[Label], hrf.[HRDecision]) AS [HRDecisionLabel]
+]]></Definition>
+      <IdColumn>HRFinalizationID</IdColumn>
+    </Column>
+    <Column name="Done">
+      <Definition><![CDATA[
+hrf.[Done]
+]]></Definition>
+      <IdColumn>HRFinalizationID</IdColumn>
+    </Column>
+    <Column name="HRFinalizationID">
+      <Definition><![CDATA[
+hrf.[HRFinalizationID]
+]]></Definition>
+      <IdColumn>HRFinalizationID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_LeaveFlowHRFinalization_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

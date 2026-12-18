@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_DonationDrive_BusinessObject',N'OEXP_DonationDrive_Component',N'OEXP_DonationDrive_DisplayDefinition',N'OEXP_DonationDrive_EditForm',N'OEXP_DonationDrive_Enum',N'OEXP_DonationDrive_MM',N'OEXP_DonationDrive_Screen');

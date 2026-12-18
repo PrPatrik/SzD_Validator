@@ -1,0 +1,25 @@
+{
+  "id": "T-AC8",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "game",
+      "sql_record": {
+        "GameID": 8,
+        "Name": "s4_d8692ac8964a402ca476454d69546c50_3c7a2f92|game",
+        "Category": "Family",
+        "MinPlayers": 20,
+        "MinPlayersInput": "20",
+        "MaxPlayers": 20,
+        "MaxPlayersInput": "20",
+        "DurationMinutes": 30,
+        "DurationMinutesInput": "30",
+        "Owned": false,
+        "Notes": null,
+        "Deleted": 0
+      }
+    }
+  ]
+}

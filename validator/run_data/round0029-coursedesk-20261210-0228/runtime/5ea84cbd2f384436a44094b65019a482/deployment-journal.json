@@ -1,0 +1,217 @@
+{
+  "target": "betanulo-new-test",
+  "lock": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock",
+  "locked": false,
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_CourseDeskCourse.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_CourseDeskLesson.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_CourseDeskLessonType.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_CourseDeskCourseEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_CourseDeskCourseList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_CourseDeskCourseQTB.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_CourseDeskLessonEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_CourseDeskLessonList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_CourseDeskRundownCourse.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_CourseDeskRundownLesson.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_CourseDeskCourseEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_CourseDeskCourseList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_CourseDeskCourseQTB.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_CourseDeskLessonEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_CourseDeskLessonList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_CourseDeskRundownCourse.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_CourseDeskRundownLesson.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_CourseDeskCourseList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_CourseDeskCourseQTB.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_CourseDeskLessonList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_CourseDeskRundownCourse.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_CourseDeskRundownLesson.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_CourseDeskCourse.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_CourseDeskLesson.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_CourseDesk.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_CourseDesk.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_CourseDeskCourseEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_CourseDeskCourseList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_CourseDeskCourseQTB.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_CourseDeskLessonEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_CourseDeskLessonList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_CourseDeskRundown.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    }
+  ],
+  "sql_attempts": 3,
+  "sql_restored": [
+    2,
+    1,
+    0
+  ],
+  "sql_restore_order": [],
+  "scripts": [
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-0.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-1.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-2.sql"
+  ],
+  "sql_uncertain": false,
+  "recovery_required": false,
+  "recovery_reason": null,
+  "run_id": "171a041ae5484d70aabbf796b8fa301c",
+  "manifest_sha256": "7cba35647733df03b7c4b4411b627380691fd3fcd73e97ce97864bfe0f7a7b13",
+  "release_pending": true
+}

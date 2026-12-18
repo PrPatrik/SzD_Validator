@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownRecord_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_ServiceBookRundownRecord</DataDefinition>
+  <UniqueIDColumn>RecordID</UniqueIDColumn>
+  <OutFilterColumn>RecordID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">ServicedOn</By>
+    <By direction="Desc">RecordID</By>
+  </Order>
+  <Columns>
+    <Column name="ServicedOn">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownRecord_ServicedOn#]</Caption>
+    </Column>
+    <Column name="WorkTypeLabel">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownRecord_WorkType#]</Caption>
+    </Column>
+    <Column name="OdometerKm">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownRecord_OdometerKm#]</Caption>
+    </Column>
+    <Column name="Cost">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownRecord_Cost#]</Caption>
+    </Column>
+    <Column name="RecordID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="VehicleID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- Grounded verbatim on round-0018/0032's hidden master-context filter pattern -->
+      <Control>
+        <Type>TextSearch</Type>
+        <Name>FilterVehicleContext</Name>
+        <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownRecord_FilterVehicleContext#]</Caption>
+        <ConnectedColumnDefinition>record.[VehicleID]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <DefaultValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_ServiceBookRundownVehicle_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></DefaultValue>
+        <ComputedValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_ServiceBookRundownVehicle_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></ComputedValue>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

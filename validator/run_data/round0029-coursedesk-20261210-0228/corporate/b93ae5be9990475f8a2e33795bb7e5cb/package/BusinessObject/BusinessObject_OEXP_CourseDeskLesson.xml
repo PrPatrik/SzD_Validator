@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_CourseDesk_BusinessObject.Lesson#]</Caption>
+  <Guid>c376a450-2655-4308-accb-d3d686925215</Guid>
+  <DataTable>OEXP_CourseDeskLesson</DataTable>
+  <UniqueIDColumn>LessonID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="LessonID" />
+    <Field name="CourseID" />
+    <Field name="Position" />
+    <Field name="PositionInput" />
+    <Field name="Title" />
+    <Field name="DurationMinutes" />
+    <Field name="DurationMinutesInput" />
+    <Field name="LessonType" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_CourseDesk_BusinessObject.Lesson_Invalid#]"><![CDATA[
+DECLARE @CourseID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.CourseID##]', N''))
+DECLARE @PositionRaw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@PositionRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PositionRaw) = 2 * LEN(@PositionRaw)
+    AND @PositionRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Position = TRY_CONVERT(INT, @PositionRaw)
+DECLARE @Title NVARCHAR(MAX) = N'[##Field.Title##]'
+DECLARE @DurationRaw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@DurationRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@DurationRaw) = 2 * LEN(@DurationRaw)
+    AND @DurationRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @DurationRaw)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @CourseID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_CourseDeskCourse] AS course
+    WHERE course.[CourseID] = @CourseID
+        AND course.[Deleted] = 0
+)
+    SET @Message = N'[#OEXP_CourseDesk_BusinessObject.InvalidCourse#]'
+ELSE IF @Position IS NULL OR @Position NOT BETWEEN 1 AND 99
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Position##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Position##]', N'')) <> @Position
+    SET @Message = N'[#OEXP_CourseDesk_BusinessObject.InvalidPosition#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@Title)), N'') IS NULL OR DATALENGTH(@Title) > 300
+    SET @Message = N'[#OEXP_CourseDesk_BusinessObject.RequiredTitle#]'
+ELSE IF @DurationMinutes IS NULL OR @DurationMinutes NOT BETWEEN 5 AND 480
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationMinutes##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationMinutes##]', N'')) <> @DurationMinutes
+    SET @Message = N'[#OEXP_CourseDesk_BusinessObject.InvalidDurationMinutes#]'
+ELSE IF N'[##Field.LessonType##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Lecture', N'Lab', N'Exam')
+    OR DATALENGTH(N'[##Field.LessonType##]') <> 2 * LEN(N'[##Field.LessonType##]')
+    SET @Message = N'[#OEXP_CourseDesk_BusinessObject.InvalidLessonType#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

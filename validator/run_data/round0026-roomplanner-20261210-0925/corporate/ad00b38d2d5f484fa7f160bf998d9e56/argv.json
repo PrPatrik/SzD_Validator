@@ -1,0 +1,10 @@
+[
+  "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+  "-e",
+  "-p",
+  "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0026-roomplanner-20261210-0925\\corporate\\ad00b38d2d5f484fa7f160bf998d9e56\\package",
+  "-c",
+  "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+  "--dacpac",
+  "C:\\Oriana\\database-build\\RoomPlanner\\evidence\\20261209-210340-fa2cadd9\\dacpacs"
+]

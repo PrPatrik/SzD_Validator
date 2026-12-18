@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_AudioWorkshopEpisode] AS episode
+LEFT JOIN
+(
+    SELECT segment.[EpisodeID],
+        SUM(CONVERT(BIGINT, segment.[DurationSeconds])) AS [TotalSeconds]
+    FROM [dbo].[OEXP_AudioWorkshopSegment] AS segment
+    WHERE segment.[Deleted] = 0
+    GROUP BY segment.[EpisodeID]
+) AS duration
+    ON duration.[EpisodeID] = episode.[EpisodeID]
+WHERE episode.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="Title">
+      <Definition><![CDATA[
+episode.[Title]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="RecordingDate">
+      <Definition><![CDATA[
+episode.[RecordingDate]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="TargetSeconds">
+      <Definition><![CDATA[
+episode.[TargetSeconds]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="TotalSeconds">
+      <Definition><![CDATA[
+ISNULL(duration.[TotalSeconds], CONVERT(BIGINT, 0)) AS [TotalSeconds]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="RemainingSeconds">
+      <Definition><![CDATA[
+CONVERT(BIGINT, episode.[TargetSeconds]) - ISNULL(duration.[TotalSeconds], CONVERT(BIGINT, 0)) AS [RemainingSeconds]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="EpisodeID">
+      <Definition><![CDATA[
+episode.[EpisodeID]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_AudioWorkshopEpisode_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

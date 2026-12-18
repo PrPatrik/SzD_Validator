@@ -1,0 +1,66 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 14,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "update",
+      "entity": "lesson",
+      "sql_record": {
+        "LessonID": 14,
+        "CourseID": 21,
+        "Position": 1,
+        "PositionInput": "1",
+        "Title": "s4_d3c712b5e1844565848de6b461821acb_2527c907",
+        "DurationMinutes": 45,
+        "DurationMinutesInput": "45",
+        "LessonType": "Lecture",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "lesson",
+      "sql_record": {
+        "LessonID": 14,
+        "CourseID": 21,
+        "Position": 1,
+        "PositionInput": "1",
+        "Title": "s4_d3c712b5e1844565848de6b461821acb_2527c907",
+        "DurationMinutes": 45,
+        "DurationMinutesInput": "45",
+        "LessonType": "Lab",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "lesson",
+      "sql_record": {
+        "LessonID": 14,
+        "CourseID": 21,
+        "Position": 1,
+        "PositionInput": "1",
+        "Title": "s4_d3c712b5e1844565848de6b461821acb_2527c907",
+        "DurationMinutes": 45,
+        "DurationMinutesInput": "45",
+        "LessonType": "Exam",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "LessonType",
+      "record_id": 14,
+      "committed_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_e2085c367a58458496d1c1d75420f48e_",
+  "label_sha256": "1C00EE7249ECE3F9B38AA11BA9C9A533856CF109AA1340FB0CF5DCFB975E9921",
+  "run_id": "4e1be3c188ed41aebb3f0d44598570e1",
+  "business_journal_format": "shared",
+  "writes_attempted": true,
+  "write_operations": [
+    {
+      "id": 1,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_TripPlannerTrip",
+      "state": "resolved",
+      "response_ids": [
+        4
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 2,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_TripPlannerTrip",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 3,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_TripPlannerTrip",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 4,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_TripPlannerTrip",
+      "state": "resolved",
+      "response_ids": [
+        7
+      ],
+      "http_status": 200
+    }
+  ],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_TripPlannerStop]": null,
+    "[dbo].[OEXP_TripPlannerTrip]": null
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_TripPlannerStop]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_TripPlannerTrip]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_TripPlannerStop",
+      "key": "StopID",
+      "business_object": "BusinessObject_OEXP_TripPlannerStop",
+      "marker_columns": [
+        "PositionInput",
+        "PlaceName",
+        "NightsInput",
+        "CostInput",
+        "Transport"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "table": "OEXP_TripPlannerTrip",
+      "key": "TripID",
+      "business_object": "BusinessObject_OEXP_TripPlannerTrip",
+      "marker_columns": [
+        "TripName",
+        "BudgetInput"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}

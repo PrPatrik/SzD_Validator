@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <ParentBusinessObject />
+    <Caption>Asset</Caption>
+    <Guid>59e315bb-8711-4586-a244-c3f7bf0e04ef</Guid>
+    <DataTable>OEXP_Asset</DataTable>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <Fields>
+        <Field name="Id" />
+        <Field name="CategoryId" />
+        <Field name="Name" />
+        <Field name="Manufacturer" />
+        <Field name="Model" />
+        <Field name="SerialNumber" />
+        <Field name="ServiceTag" />
+        <Field name="PurchaseDate" />
+        <Field name="WarrantyExpiry" />
+        <Field name="Status">
+            <DefaultValue type="Constant" return="string" default="">Available</DefaultValue>
+        </Field>
+        <Field name="LicenseQuantity" />
+        <Field name="CreatedAt" />
+        <Field name="UpdatedAt" />
+    </Fields>
+</BusinessObject>

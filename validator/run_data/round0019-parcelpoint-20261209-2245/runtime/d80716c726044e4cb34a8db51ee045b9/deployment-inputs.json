@@ -1,0 +1,79 @@
+{
+  "format_version": "1",
+  "run_id": "b39a260caff144669010584ef8110510",
+  "package_hash": "54a9a08c496456cead4d6de0dd240f27baed59df402671abfdc3332cf5987b1f",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "50db4be110fad30c20efbfe583608db0d14b4a29cbc449687ae28888da787acb",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "a0416a34c992e058c163e12141c4fbb2ee0aae5a3f4a4a49b3e0aff926ef8d3d"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "e0a5d4e2936f71050d39406ee930cb116fe5bb8e155bf16e06b13bd51fe3b674",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "9e980cd2819757e2e99edd8d8ddf7d8019b11c62d27d791090531cc30a680080"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_ParcelPointParcel.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_ParcelPointParcelEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_ParcelPointParcelList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_ParcelPointParcelEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_ParcelPointParcelList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_ParcelPointParcelList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_ParcelPointParcel.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_ParcelPoint.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_ParcelPoint.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_ParcelPointParcelEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_ParcelPointParcelList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "0bb1d78f7c651881df411ddd4ccf1f8521ba6f61b5449808b362462d6bbde119"
+}

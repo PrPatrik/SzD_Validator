@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Development">[#OEXP_TimeSheet_Enum.Development#]</Value>
+      <Value key="Testing">[#OEXP_TimeSheet_Enum.Testing#]</Value>
+      <Value key="Meeting">[#OEXP_TimeSheet_Enum.Meeting#]</Value>
+      <Value key="Other">[#OEXP_TimeSheet_Enum.Other#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

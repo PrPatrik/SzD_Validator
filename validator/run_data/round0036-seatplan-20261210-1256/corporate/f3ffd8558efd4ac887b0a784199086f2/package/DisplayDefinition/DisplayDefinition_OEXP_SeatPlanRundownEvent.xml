@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownEvent_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_SeatPlanRundownEvent</DataDefinition>
+  <UniqueIDColumn>EventID</UniqueIDColumn>
+  <OutFilterColumn>EventID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">EventName</By>
+    <By direction="Asc">EventID</By>
+  </Order>
+  <Columns>
+    <Column name="EventName">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownEvent_EventName#]</Caption>
+    </Column>
+    <Column name="Seats">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownEvent_Seats#]</Caption>
+    </Column>
+    <Column name="FreeSeats">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownEvent_FreeSeats#]</Caption>
+    </Column>
+    <Column name="EventID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls></Controls>
+  </ControlPanel>
+</DisplayDefinition>

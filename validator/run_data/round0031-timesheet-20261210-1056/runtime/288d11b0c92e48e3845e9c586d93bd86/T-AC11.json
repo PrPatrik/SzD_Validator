@@ -1,0 +1,73 @@
+{
+  "id": "T-AC11",
+  "criterion_id": "T-AC11",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_ProjectID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 13,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "update",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 13,
+        "ProjectID": 18,
+        "WorkedOn": "2026-12-01",
+        "Hours": "8.00",
+        "HoursInput": "8.00",
+        "Activity": "Development",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 13,
+        "ProjectID": 18,
+        "WorkedOn": "2026-12-01",
+        "Hours": "8.00",
+        "HoursInput": "8.00",
+        "Activity": "Testing",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 13,
+        "ProjectID": 18,
+        "WorkedOn": "2026-12-01",
+        "Hours": "8.00",
+        "HoursInput": "8.00",
+        "Activity": "Meeting",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 13,
+        "ProjectID": 18,
+        "WorkedOn": "2026-12-01",
+        "Hours": "8.00",
+        "HoursInput": "8.00",
+        "Activity": "Other",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Activity",
+      "record_id": 13,
+      "committed_unchanged": true
+    }
+  ]
+}

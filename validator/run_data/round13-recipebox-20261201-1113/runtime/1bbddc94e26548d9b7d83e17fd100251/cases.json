@@ -1,0 +1,157 @@
+[
+  {
+    "id": "T-AC1",
+    "status": "ERROR",
+    "message": "Execution stopped at open_new_form: TimeoutError"
+  },
+  {
+    "id": "T-AC2",
+    "status": "BLOCKED",
+    "message": "Title required"
+  },
+  {
+    "id": "T-AC3",
+    "status": "BLOCKED",
+    "message": "Category required"
+  },
+  {
+    "id": "T-AC4",
+    "status": "BLOCKED",
+    "message": "Instructions required"
+  },
+  {
+    "id": "T-AC5",
+    "status": "BLOCKED",
+    "message": "Preparation required, not zero"
+  },
+  {
+    "id": "T-AC6",
+    "status": "BLOCKED",
+    "message": "Cooking required, not zero"
+  },
+  {
+    "id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Reject negative preparation"
+  },
+  {
+    "id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "Reject negative cooking"
+  },
+  {
+    "id": "T-AC9",
+    "status": "BLOCKED",
+    "message": "Accept zero times, store zero total"
+  },
+  {
+    "id": "T-AC10",
+    "status": "BLOCKED",
+    "message": "Reject preparation above 1440"
+  },
+  {
+    "id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "Reject cooking above 1440"
+  },
+  {
+    "id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "Reject zero servings"
+  },
+  {
+    "id": "T-AC13",
+    "status": "BLOCKED",
+    "message": "Reject servings above 100"
+  },
+  {
+    "id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "Default two servings"
+  },
+  {
+    "id": "T-AC15",
+    "status": "BLOCKED",
+    "message": "Persist computed total 35"
+  },
+  {
+    "id": "T-AC16",
+    "status": "BLOCKED",
+    "message": "Recompute total 45 on edit"
+  },
+  {
+    "id": "T-AC17",
+    "status": "BLOCKED",
+    "message": "Total is not editable"
+  },
+  {
+    "id": "T-AC18",
+    "status": "BLOCKED",
+    "message": "Exact category options"
+  },
+  {
+    "id": "T-AC19",
+    "status": "BLOCKED",
+    "message": "Preserve multiline instructions"
+  },
+  {
+    "id": "T-AC20",
+    "status": "BLOCKED",
+    "message": "Optional notes"
+  },
+  {
+    "id": "T-AC21",
+    "status": "BLOCKED",
+    "message": "Maximum boundary total 2880"
+  },
+  {
+    "id": "T-AC22",
+    "status": "BLOCKED",
+    "message": "Minimum one serving"
+  },
+  {
+    "id": "T-AC23",
+    "status": "BLOCKED",
+    "message": "List columns and New form"
+  },
+  {
+    "id": "T-AC24",
+    "status": "BLOCKED",
+    "message": "Edit selected identity"
+  },
+  {
+    "id": "T-AC25",
+    "status": "BLOCKED",
+    "message": "Soup category filter"
+  },
+  {
+    "id": "T-AC26",
+    "status": "BLOCKED",
+    "message": "Clear category filter"
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "status": "BLOCKED",
+    "message": "Every referenced label has HU and EN"
+  },
+  {
+    "id": "X-AC-DELETED",
+    "status": "BLOCKED",
+    "message": "The list excludes the owned deleted fixture"
+  },
+  {
+    "id": "X-AC-FRACTION-PREPMINUTES",
+    "status": "BLOCKED",
+    "message": "Reject fractional PrepMinutes without silent rounding"
+  },
+  {
+    "id": "X-AC-FRACTION-COOKMINUTES",
+    "status": "BLOCKED",
+    "message": "Reject fractional CookMinutes without silent rounding"
+  },
+  {
+    "id": "X-AC-FRACTION-SERVINGS",
+    "status": "BLOCKED",
+    "message": "Reject fractional Servings without silent rounding"
+  }
+]

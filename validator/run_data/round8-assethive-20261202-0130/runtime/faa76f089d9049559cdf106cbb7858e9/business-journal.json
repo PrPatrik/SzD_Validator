@@ -1,0 +1,44 @@
+{
+  "run_id": "61ce83f823954a4688e54ccf0d4e52b4",
+  "baseline": {
+    "category": [],
+    "asset": [],
+    "assignment": []
+  },
+  "intents": [
+    {
+      "entity": "category",
+      "column": "Name",
+      "value": "s4_d900576d8e914799b20b4802a1ccb352_category_1",
+      "before_ids": [],
+      "state": "prepared"
+    }
+  ],
+  "owned": {
+    "category": {},
+    "asset": {},
+    "assignment": {}
+  },
+  "uncertain": false,
+  "write_attempted": false,
+  "write_operations": [
+    {
+      "id": 1,
+      "case_id": "T-AC1.1",
+      "state": "prepared",
+      "requests": []
+    },
+    {
+      "id": 2,
+      "case_id": "T-AC1.2",
+      "state": "prepared",
+      "requests": []
+    },
+    {
+      "id": 3,
+      "case_id": "T-AC2.1",
+      "state": "prepared",
+      "requests": []
+    }
+  ]
+}

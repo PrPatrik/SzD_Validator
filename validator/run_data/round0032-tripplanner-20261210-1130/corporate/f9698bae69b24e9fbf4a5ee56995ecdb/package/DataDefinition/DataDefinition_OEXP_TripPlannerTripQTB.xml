@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect><![CDATA[
+    FROM OEXP_TripPlannerTrip trip WITH(NOLOCK)
+    WHERE trip.Deleted=0 AND 1=1
+	]]></SqlSelect>
+  <Columns>
+    <Column name="TripID">
+      <Definition>trip.TripID</Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="TripName">
+      <Definition>trip.TripName</Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

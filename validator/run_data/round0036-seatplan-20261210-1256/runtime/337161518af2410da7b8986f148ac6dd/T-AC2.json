@@ -1,0 +1,45 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 2,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_9e89360f|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "EventName",
+      "record_id": 2,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "EventName",
+      "record_id": 2,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "EventName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "EventName",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

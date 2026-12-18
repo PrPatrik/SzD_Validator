@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+    <TabOverflowType>Shrinking</TabOverflowType>
+    <Tabs>
+        <Tab id="assetCategoryTab">
+            <Caption>Eszközkategóriák</Caption>
+            <ResourceName>DisplayDefinition_OEXP_AssetCategory</ResourceName>
+        </Tab>
+    </Tabs>
+</Component>

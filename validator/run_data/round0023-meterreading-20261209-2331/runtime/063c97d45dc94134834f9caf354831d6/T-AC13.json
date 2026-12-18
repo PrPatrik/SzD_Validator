@@ -1,0 +1,73 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 23,
+        "PreviousValue": 1200,
+        "PreviousValueInput": "1200",
+        "CurrentValue": 1350,
+        "CurrentValueInput": "1350",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 150,
+        "Cost": "1875.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 24,
+        "PreviousValue": 500,
+        "PreviousValueInput": "500",
+        "CurrentValue": 500,
+        "CurrentValueInput": "500",
+        "UnitPrice": "0.0000",
+        "UnitPriceInput": "0",
+        "Consumption": 0,
+        "Cost": "0.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 25,
+        "PreviousValue": 1200,
+        "PreviousValueInput": "1200",
+        "CurrentValue": 1350,
+        "CurrentValueInput": "1350",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 150,
+        "Cost": "1875.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 25,
+        "PreviousValue": 1200,
+        "PreviousValueInput": "1200",
+        "CurrentValue": 1200,
+        "CurrentValueInput": "1200",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 0,
+        "Cost": "0.0000",
+        "Deleted": 0
+      }
+    }
+  ]
+}

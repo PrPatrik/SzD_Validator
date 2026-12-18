@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_LeaveFlow_EditForm.Head_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_LeaveFlowRequest_Head</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_LeaveFlowRequestHeadEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_EmployeeName">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only employee name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.EmployeeName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_EmployeeName</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.Head_EmployeeName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EmployeeName</Name>
+          <BindingName>EmployeeName</BindingName>
+          <MaxLength>100</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_FromDate">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.FromDate##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_FromDate</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.Head_FromDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_FromDate</Name>
+          <BindingName>FromDate</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ToDate">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ToDate##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ToDate</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.Head_ToDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ToDate</Name>
+          <BindingName>ToDate</BindingName>
+          <!-- T-AC5/T-AC6: cross-field date-order check. Grounded verbatim on round-0002's real
+               corpus ValidateRule grammar: type="SQL" return="string", the returned string
+               itself IS the shown message (empty = valid) -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @FromDate DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.FromDate##]', N''))
+DECLARE @ToDate DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ToDate##]', N''))
+SELECT CASE WHEN @FromDate IS NOT NULL AND @ToDate IS NOT NULL AND @ToDate < @FromDate
+    THEN N'[#OEXP_LeaveFlow_BusinessObject.InvalidToDate#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Reason">
+      <Rules>
+        <!-- T-AC4: reject empty or whitespace-only reason -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Reason##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Reason</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.Head_Reason#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Reason</Name>
+          <BindingName>Reason</BindingName>
+          <MaxLength>300</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Done">
+      <!-- T-AC1: submitting this form IS completing the Submission step, so Done is always
+           computed true on every successful save, exactly once the OnValidate above has already
+           passed. GROUNDING CAVEAT: no round-0005/0006 exemplar shows how a step's Done field is
+           actually set by a Form (those rounds only grounded the BO/Workflow XML, not a full UI);
+           this reuses the already-proven hidden ComputedValue grammar (established across every
+           earlier round's raw-input-mirror fields) rather than inventing a new control type. -->
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>CheckBox</Type>
+          <Name>CheckBox_Done</Name>
+          <BindingName>Done</BindingName>
+          <ComputedValue type="Constant" return="boolean" default="true">true</ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HeadID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HeadID</Name>
+          <BindingName>HeadID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.Head_Submit#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.Head_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

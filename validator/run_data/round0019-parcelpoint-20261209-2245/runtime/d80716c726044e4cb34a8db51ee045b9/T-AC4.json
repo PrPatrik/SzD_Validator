@@ -1,0 +1,35 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "ReceivedOn",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 8,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_e8f9b0bf|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_e8f9b0bf|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ReceivedOn",
+      "record_id": 8,
+      "committed_unchanged": true
+    }
+  ]
+}

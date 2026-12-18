@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_SeatPlan_EditForm.Event_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_SeatPlanEvent</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_SeatPlanEventEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_EventName">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only event name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.EventName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_EventName</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Event_EventName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EventName</Name>
+          <BindingName>EventName</BindingName>
+          <MaxLength>150</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_SeatsInput">
+      <Rules>
+        <!-- T-AC3: reject empty Seats -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.SeatsInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_SeatsInput</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Event_Seats#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SeatsInput</Name>
+          <BindingName>SeatsInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC4: digits only, 1..2000, no silent rounding. The "don't shrink below the
+               largest active seat" rule (T-AC17) needs a self-reference to the record's own
+               EventID, so it is checked only in the BO OnValidate, not duplicated here. -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.SeatsInput##]'
+DECLARE @Seats INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Seats = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Seats IS NULL OR @Seats NOT BETWEEN 1 AND 2000
+    THEN N'[#OEXP_SeatPlan_BusinessObject.InvalidSeats#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Seats">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Seats</Name>
+          <BindingName>Seats</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.SeatsInput##]'
+DECLARE @Seats INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Seats = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Seats BETWEEN 1 AND 2000 THEN @Seats END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_EventID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EventID</Name>
+          <BindingName>EventID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Event_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Event_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

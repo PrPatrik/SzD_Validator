@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_OrderPadOrder] AS ord
+LEFT JOIN
+(
+    SELECT line.[OrderID],
+        COUNT(*) AS [LineCount],
+        SUM(CONVERT(DECIMAL(28,2), line.[LineTotal])) AS [OrderTotal]
+    FROM [dbo].[OEXP_OrderPadLine] AS line
+    WHERE line.[Deleted] = 0
+    GROUP BY line.[OrderID]
+) AS agg
+    ON agg.[OrderID] = ord.[OrderID]
+WHERE ord.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="OrderNumber">
+      <Definition><![CDATA[
+ord.[OrderNumber]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="CustomerName">
+      <Definition><![CDATA[
+ord.[CustomerName]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+ord.[Status]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="LineCount">
+      <Definition><![CDATA[
+ISNULL(agg.[LineCount], CONVERT(INT, 0)) AS [LineCount]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="OrderTotal">
+      <Definition><![CDATA[
+ISNULL(agg.[OrderTotal], CONVERT(DECIMAL(18,2), 0)) AS [OrderTotal]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="OrderID">
+      <Definition><![CDATA[
+ord.[OrderID]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_OrderPadOrder_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

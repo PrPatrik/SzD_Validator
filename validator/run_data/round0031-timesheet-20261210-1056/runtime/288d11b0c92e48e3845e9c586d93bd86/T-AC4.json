@@ -1,0 +1,123 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 7,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_6088edb3|p",
+        "HourBudget": 100,
+        "HourBudgetInput": "100",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 8,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_1965263c|p",
+        "HourBudget": 1,
+        "HourBudgetInput": "1",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 7,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_6088edb3|p",
+        "HourBudget": 1,
+        "HourBudgetInput": "1",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 9,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_4330c33b|p",
+        "HourBudget": 9999,
+        "HourBudgetInput": "9999",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 7,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_6088edb3|p",
+        "HourBudget": 9999,
+        "HourBudgetInput": "9999",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 10,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_08922eb7|p",
+        "HourBudget": 100,
+        "HourBudgetInput": "100",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "HourBudget",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "HourBudget",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "HourBudget",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "HourBudget",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "HourBudget",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "HourBudget",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "HourBudget",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "HourBudget",
+      "record_id": 10,
+      "committed_unchanged": true
+    }
+  ]
+}

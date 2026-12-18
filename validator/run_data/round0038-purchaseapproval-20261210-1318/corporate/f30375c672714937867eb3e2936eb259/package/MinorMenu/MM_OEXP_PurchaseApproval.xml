@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_PurchaseApprovalRequestList</ResourceName>
+      <Caption>[#OEXP_PurchaseApproval_MM.RequestList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_PurchaseApprovalRequestEdit</ResourceName>
+      <Caption>[#OEXP_PurchaseApproval_MM.RequestEdit#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_PurchaseApprovalManagerApprovalList</ResourceName>
+      <Caption>[#OEXP_PurchaseApproval_MM.ManagerApprovalList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_PurchaseApprovalFinanceApprovalList</ResourceName>
+      <Caption>[#OEXP_PurchaseApproval_MM.FinanceApprovalList#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+    <SourceType>Database</SourceType>
+    <Source>
+        <Database>
+            <SelectionString><![CDATA[
+SELECT [states].[Status] AS [Status], COALESCE([labels].[Label], [states].[Status]) AS [StatusLabel]
+FROM (VALUES (N'Piszkozat', N'Draft'), (N'Beküldve', N'Submitted'), (N'Jóváhagyva', N'Approved'), (N'Elutasítva', N'Rejected')) AS [states]([Status], [LabelKey])
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS [labels]
+    ON [labels].[TableName] = N'OEXP_Status' AND [labels].[FieldName] = [states].[LabelKey]
+    AND [labels].[Lang] = N'[##Session.Language##]' AND [labels].[Deleted] = 0
+    AND [labels].[LookupID] = 0 AND [labels].[Department] = 0
+WHERE 1 = 1 AND 1=1
+            ]]></SelectionString>
+            <KeyColumn>Status</KeyColumn>
+            <ValueColumn>StatusLabel</ValueColumn>
+        </Database>
+    </Source>
+</ComboDefinition>

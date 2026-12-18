@@ -1,0 +1,10 @@
+[
+  "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+  "-e",
+  "-p",
+  "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0033-servicebook-20261210-1158\\corporate\\d1988e0dcc1a44068536baa35fd27eb3\\package",
+  "-c",
+  "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+  "--dacpac",
+  "C:\\Oriana\\database-build\\ServiceBook\\evidence\\20261209-210433-7a64190b\\dacpacs"
+]

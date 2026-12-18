@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LeaveFlowRequest_Head] AS head
+WHERE 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="HeadID">
+      <Definition><![CDATA[
+head.[HeadID]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_LeaveFlowRequestHead_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="EmployeeName">
+      <Definition><![CDATA[
+head.[EmployeeName]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="FromDate">
+      <Definition><![CDATA[
+head.[FromDate]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="ToDate">
+      <Definition><![CDATA[
+head.[ToDate]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="Reason">
+      <Definition><![CDATA[
+head.[Reason]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="Done">
+      <Definition><![CDATA[
+head.[Done]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_LeaveFlowRequestHead_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[head.[HeadID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

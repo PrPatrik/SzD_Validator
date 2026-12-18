@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownLine_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_OrderPadRundownLine</DataDefinition>
+  <UniqueIDColumn>LineID</UniqueIDColumn>
+  <OutFilterColumn>LineID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">LineTotal</By>
+    <By direction="Asc">LineID</By>
+  </Order>
+  <Columns>
+    <Column name="ProductName">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownLine_ProductName#]</Caption>
+    </Column>
+    <Column name="Quantity">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownLine_Quantity#]</Caption>
+    </Column>
+    <Column name="UnitPrice">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownLine_UnitPrice#]</Caption>
+    </Column>
+    <Column name="LineTotal">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownLine_LineTotal#]</Caption>
+    </Column>
+    <Column name="LineID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="OrderID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- Grounded verbatim on round-0018's hidden master-context filter pattern -->
+      <Control>
+        <Type>TextSearch</Type>
+        <Name>FilterOrderContext</Name>
+        <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownLine_FilterOrderContext#]</Caption>
+        <ConnectedColumnDefinition>line.[OrderID]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <DefaultValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_OrderPadRundownOrder_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></DefaultValue>
+        <ComputedValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_OrderPadRundownOrder_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></ComputedValue>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

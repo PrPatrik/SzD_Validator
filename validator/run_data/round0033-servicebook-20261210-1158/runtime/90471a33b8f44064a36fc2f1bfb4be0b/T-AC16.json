@@ -1,0 +1,156 @@
+{
+  "id": "T-AC16",
+  "criterion_id": "T-AC16",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['Plate', 'Model', 'ManufactureYear', 'OdometerKm', 'ServiceCount', 'TotalServiceCost', 'LastServiceOn', 'MaxServiceKm'], observed ['Plate', 'Model', 'ManufactureYear', 'OdometerKm', 'ServiceCount', '",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 40,
+        "Plate": "715c40d90a22",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_changed",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 18,
+        "VehicleID": 40,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 60000,
+        "OdometerKmInput": "60000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "independent_sql_oracle",
+      "row": {
+        "ServiceCount": 1,
+        "TotalServiceCost": "25000.00",
+        "LastServiceOn": "2026-03-01",
+        "MaxServiceKm": 60000
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "Plate",
+        "Model",
+        "ManufactureYear",
+        "OdometerKm",
+        "ServiceCount",
+        "TotalServiceCost",
+        "LastServiceOn",
+        "MaxServiceKm"
+      ],
+      "observed": [
+        "Plate",
+        "Model",
+        "ManufactureYear",
+        "OdometerKm",
+        "ServiceCount",
+        "TotalServiceCost",
+        "LastServiceOn",
+        "MaxServiceKm",
+        "VehicleID"
+      ],
+      "defined": [
+        "Plate",
+        "Model",
+        "ManufactureYear",
+        "OdometerKm",
+        "ServiceCount",
+        "TotalServiceCost",
+        "LastServiceOn",
+        "MaxServiceKm",
+        "VehicleID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "Plate",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Model",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ManufactureYear",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "OdometerKm",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ServiceCount",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "TotalServiceCost",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "LastServiceOn",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "MaxServiceKm",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "VehicleID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

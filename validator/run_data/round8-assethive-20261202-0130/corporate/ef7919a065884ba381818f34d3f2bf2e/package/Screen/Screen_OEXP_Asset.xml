@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+    <Caption>Eszközlista</Caption>
+    <Width>1200</Width>
+    <Height>750</Height>
+    <Component>Component_OEXP_Asset</Component>
+</Screen>

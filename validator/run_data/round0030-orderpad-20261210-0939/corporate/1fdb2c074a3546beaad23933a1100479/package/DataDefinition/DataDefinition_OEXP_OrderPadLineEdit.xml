@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_OrderPadLine] AS line
+WHERE line.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="LineID">
+      <Definition><![CDATA[
+line.[LineID]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_OrderPadLine_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="OrderID">
+      <Definition><![CDATA[
+line.[OrderID]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="ProductName">
+      <Definition><![CDATA[
+line.[ProductName]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="Quantity">
+      <Definition><![CDATA[
+line.[Quantity]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="QuantityInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), line.[Quantity]) AS [QuantityInput]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="UnitPrice">
+      <Definition><![CDATA[
+line.[UnitPrice]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="UnitPriceInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), line.[UnitPrice]) AS [UnitPriceInput]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="LineTotal">
+      <Definition><![CDATA[
+line.[LineTotal]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+line.[Created]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+line.[CreatedByID]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+line.[LastModified]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+line.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+line.[Deleted]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_OrderPadLine_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[line.[LineID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

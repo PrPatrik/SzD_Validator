@@ -1,0 +1,491 @@
+{
+  "prefix": "s4_e2085c367a58458496d1c1d75420f48e_",
+  "pending": false,
+  "entity": null,
+  "owned_ids": {
+    "trip": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "stop": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "intents": [
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [],
+        "stop": []
+      },
+      "fixture_values": {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": "50000.00",
+        "BudgetInput": "50000.00"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1
+        ],
+        "stop": []
+      },
+      "fixture_values": {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": "100000.00",
+        "BudgetInput": "100000.00"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2
+        ],
+        "stop": []
+      },
+      "fixture_values": {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": "10000.00",
+        "BudgetInput": "10000.00"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "stop",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3
+        ],
+        "stop": []
+      },
+      "fixture_values": {
+        "TripID": 2,
+        "Position": 1,
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_B1",
+        "Nights": 2,
+        "Cost": "30000.00",
+        "Transport": "Train",
+        "PositionInput": "1",
+        "NightsInput": "2",
+        "CostInput": "30000.00"
+      },
+      "parent_proof": [
+        "trip",
+        "TripID",
+        2
+      ]
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "stop",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3
+        ],
+        "stop": [
+          1
+        ]
+      },
+      "fixture_values": {
+        "TripID": 2,
+        "Position": 2,
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_B2",
+        "Nights": 0,
+        "Cost": "5000.50",
+        "Transport": "Bus",
+        "PositionInput": "2",
+        "NightsInput": "0",
+        "CostInput": "5000.50"
+      },
+      "parent_proof": [
+        "trip",
+        "TripID",
+        2
+      ]
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "stop",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3
+        ],
+        "stop": [
+          1,
+          2
+        ]
+      },
+      "fixture_values": {
+        "TripID": 2,
+        "Position": 3,
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_B3",
+        "Nights": 4,
+        "Cost": "45000.00",
+        "Transport": "Plane",
+        "PositionInput": "3",
+        "NightsInput": "4",
+        "CostInput": "45000.00"
+      },
+      "parent_proof": [
+        "trip",
+        "TripID",
+        2
+      ]
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "stop",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3
+        ],
+        "stop": [
+          1,
+          2,
+          3
+        ]
+      },
+      "fixture_values": {
+        "TripID": 3,
+        "Position": 1,
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_C1",
+        "Nights": 3,
+        "Cost": "12000.00",
+        "Transport": "Plane",
+        "PositionInput": "1",
+        "NightsInput": "3",
+        "CostInput": "12000.00"
+      },
+      "parent_proof": [
+        "trip",
+        "TripID",
+        3
+      ]
+    },
+    {
+      "action": "open_new",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "fixture_values": {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": "100000.00",
+        "BudgetInput": "100000.00"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "reject_edit_5",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "reject_edit_5",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "fixture_values": {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": "100000.00",
+        "BudgetInput": "100000.00"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "reject_edit_6",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "update_6",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "open_new",
+      "entity": "trip",
+      "before_ids": {
+        "trip": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "stop": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    }
+  ]
+}

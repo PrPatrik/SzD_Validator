@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TimeSheetProjectQTB</DataDefinition>
+  <UniqueIDColumn>ProjectID</UniqueIDColumn>
+  <OutFilterColumn>ProjectID</OutFilterColumn>
+  <OrderBy direction="Asc">ProjectName</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="ProjectID">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectQTB_ProjectID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="ProjectName">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectQTB_ProjectName#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>250</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

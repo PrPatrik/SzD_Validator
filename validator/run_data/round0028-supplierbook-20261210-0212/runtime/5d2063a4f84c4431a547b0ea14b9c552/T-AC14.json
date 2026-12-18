@@ -1,0 +1,141 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "supplier",
+      "id": 50,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "supplier",
+      "id": 51,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "supplier",
+      "id": 52,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        17,
+        29,
+        7,
+        32,
+        30,
+        3,
+        43,
+        10,
+        39,
+        9,
+        51,
+        20,
+        19,
+        27,
+        45,
+        4,
+        31,
+        42,
+        44
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterStatus": "Candidate"
+      },
+      "expected_ids": [
+        51
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        40,
+        50,
+        1
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterStatus": "Approved"
+      },
+      "expected_ids": [
+        50
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        41,
+        38,
+        52
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterStatus": "Blocked"
+      },
+      "expected_ids": [
+        52
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        17,
+        29,
+        41,
+        38,
+        7,
+        32,
+        40,
+        30,
+        3,
+        43,
+        10,
+        39,
+        9,
+        50,
+        1,
+        51,
+        20,
+        19,
+        52,
+        27,
+        45,
+        4,
+        31,
+        42,
+        44
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {},
+      "expected_ids": [
+        50,
+        51,
+        52
+      ]
+    }
+  ]
+}

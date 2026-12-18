@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_ParkingSpot_BusinessObject',N'OEXP_ParkingSpot_Component',N'OEXP_ParkingSpot_DisplayDefinition',N'OEXP_ParkingSpot_EditForm',N'OEXP_ParkingSpot_MM',N'OEXP_ParkingSpot_Screen');

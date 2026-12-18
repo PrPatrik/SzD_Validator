@@ -1,0 +1,25 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 3,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_665c17aa|r",
+        "Floor": 1,
+        "FloorInput": "1",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    }
+  ]
+}

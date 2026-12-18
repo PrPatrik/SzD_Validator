@@ -1,0 +1,181 @@
+{
+  "status": "BLOCKED",
+  "full_acceptance": false,
+  "restore": "PASS",
+  "deployment_performed": true,
+  "business_writes_attempted": true,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "criterion_id": "T-AC1",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC2",
+      "criterion_id": "T-AC2",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC3",
+      "criterion_id": "T-AC3",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC4",
+      "criterion_id": "T-AC4",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC5",
+      "criterion_id": "T-AC5",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC6",
+      "criterion_id": "T-AC6",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC7",
+      "criterion_id": "T-AC7",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC8",
+      "criterion_id": "T-AC8",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC9",
+      "criterion_id": "T-AC9",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC10",
+      "criterion_id": "T-AC10",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC11",
+      "criterion_id": "T-AC11",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC12",
+      "criterion_id": "T-AC12",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC13",
+      "criterion_id": "T-AC13",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC14",
+      "criterion_id": "T-AC14",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC15",
+      "criterion_id": "T-AC15",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC16",
+      "criterion_id": "T-AC16",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC17",
+      "criterion_id": "T-AC17",
+      "status": "BLOCKED",
+      "message": "DateRange_ReportedOn is declared in XML, but no reviewed native date-range start/end binding is available; inclusive boundary and combined-date filtering remain unverified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC18",
+      "criterion_id": "T-AC18",
+      "status": "BLOCKED",
+      "message": "DateRange_ReportedOn is declared in XML, but no reviewed native date-range start/end binding is available; inclusive boundary and combined-date filtering remain unverified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC19",
+      "criterion_id": "T-AC19",
+      "status": "BLOCKED",
+      "message": "Current-language list exercised; a reviewed HU/EN native session-switch binding is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "X-AC-LOCALIZATION",
+      "criterion_id": "X-AC-LOCALIZATION",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "X-AC-DELETED",
+      "criterion_id": "X-AC-DELETED",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    }
+  ],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "f0c70c2b40c69c60afd532d97cbe63659330d8c899b7529246bbfaacb78c3e79",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "specification": {
+    "path": "C:\\Oriana\\ElteAI\\ai-research-codes\\rounds\\round-0025\\01-spec.md",
+    "sha256": "1bd23064b0dbd80baf438fad7381d17113c17d47fa1e02542ed27d54434227dc",
+    "status": "DRAFT"
+  },
+  "lock_retained": false,
+  "application_diagnostics": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261210013506.4986",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

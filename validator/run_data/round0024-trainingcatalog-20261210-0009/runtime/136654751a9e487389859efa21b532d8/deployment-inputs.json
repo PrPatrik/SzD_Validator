@@ -1,0 +1,89 @@
+{
+  "format_version": "1",
+  "run_id": "f5de2ef51e78478d863a19004d700e08",
+  "package_hash": "9887fb5486352f6c8f8b9db7ced3bea6187b8b71d3a9691aab06a52073d828aa",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "8d41e8fc971c6a740b67007b96ef2208bf2575e0e944735689c7816a5023ceb0",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "44074fa1612d77070b233ea3d1cbbb70208150cfd7476140f67c6aa2d59d3a6e"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "7c8edacf97d0414bb6ff2fcc420c60406ad4639e3f4f4402324b9a666ff2378f",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "35508d9ea03f6d85a50e5bcd3f0388cbb985b3ce29cfdad9b587ae1961b58985"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_TrainingCatalogCourse.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_TrainingCatalogFormat.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_TrainingCatalogLevel.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TrainingCatalogCourseEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TrainingCatalogCourseList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TrainingCatalogCourseEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TrainingCatalogCourseList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TrainingCatalogCourseList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_TrainingCatalogCourse.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_TrainingCatalog.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_TrainingCatalog.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TrainingCatalogCourseEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TrainingCatalogCourseList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "ae0d4f46c5473bb338fe472e353072e126056d4f2399d393c74f581af1f36da0"
+}

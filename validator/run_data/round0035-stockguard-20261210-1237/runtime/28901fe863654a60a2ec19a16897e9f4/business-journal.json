@@ -1,0 +1,2409 @@
+{
+  "prefix": "s4_0fc01edf13d4491dbea6a38567356fa2_",
+  "pending": false,
+  "entity": null,
+  "owned_ids": {
+    "item": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "movement": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ]
+  },
+  "intents": [
+    {
+      "action": "open_new",
+      "entity": "item",
+      "before_ids": {
+        "item": [],
+        "movement": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1
+        ],
+        "movement": []
+      },
+      "fixture_values": {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": "10",
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "reject_edit_2",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "reject_edit_2",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2
+        ],
+        "movement": []
+      },
+      "fixture_values": {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": "10",
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "reject_edit_3",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "update_3",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3
+        ],
+        "movement": []
+      },
+      "fixture_values": {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": "10",
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "reject_edit_4",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "movement": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "movement": []
+      },
+      "fixture_values": {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "movement": []
+      },
+      "fixture_values": {
+        "ItemID": 5,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        5
+      ]
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "movement": [
+          1
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "movement": [
+          1
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "22330036a366",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e1df8984|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "movement": [
+          1
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 6,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        6
+      ]
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "movement": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "action": "update_6",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "movement": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "movement": [
+          1,
+          2
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "50539850b8f7",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e67e5929|i",
+        "MinStock": "10",
+        "CurrentStock": 0,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "movement": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "movement": [
+          1,
+          2,
+          3
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "a759f59e059b",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "movement": [
+          1,
+          2,
+          3
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 8,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        8
+      ]
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "1aa61a2452c6",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 9,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        9
+      ]
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "8d7e6dbc54a5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 10,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        10
+      ]
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "80df53bf086b",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 11,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        11
+      ]
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 11,
+        "Direction": "In",
+        "Quantity": "1",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "1"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        11
+      ]
+    },
+    {
+      "action": "reject_edit_12",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "ccc502c98644",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 12,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        12
+      ]
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 12,
+        "Direction": "In",
+        "Quantity": "1",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "1"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        12
+      ]
+    },
+    {
+      "action": "reject_edit_15",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "8ba85e6df0d5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 13,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        13
+      ]
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 13,
+        "Direction": "In",
+        "Quantity": "1",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "1"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        13
+      ]
+    },
+    {
+      "action": "reject_edit_18",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "f8c686e8a969",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 14,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        14
+      ]
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 14,
+        "Direction": "In",
+        "Quantity": "1",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "1"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        14
+      ]
+    },
+    {
+      "action": "reject_edit_21",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "981e49350db4",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0fffe7f7|i",
+        "MinStock": "10",
+        "CurrentStock": 0,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "01b9470aacab",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c986ec0c|i",
+        "MinStock": "20",
+        "CurrentStock": 15,
+        "MinStockInput": "20"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 16,
+        "Direction": "In",
+        "Quantity": "15",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "15"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        16
+      ]
+    },
+    {
+      "action": "open_new",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "def9531d252a",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_85c94c81|i",
+        "MinStock": "10",
+        "CurrentStock": 0,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "fixture_values": {
+        "ItemCode": "1e428bbce3be",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d221ba02|i",
+        "MinStock": "10",
+        "CurrentStock": 50,
+        "MinStockInput": "10"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "movement",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "fixture_values": {
+        "ItemID": 18,
+        "Direction": "In",
+        "Quantity": "50",
+        "MovedOn": "2026-12-01",
+        "QuantityInput": "50"
+      },
+      "parent_proof": [
+        "item",
+        "ItemID",
+        18
+      ]
+    },
+    {
+      "action": "native_delete",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "item",
+      "before_ids": {
+        "item": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "movement": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      }
+    }
+  ]
+}

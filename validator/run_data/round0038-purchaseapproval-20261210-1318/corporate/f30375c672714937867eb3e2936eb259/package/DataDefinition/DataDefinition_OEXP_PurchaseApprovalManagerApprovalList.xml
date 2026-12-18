@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PurchaseApproval_ManagerApproval] AS mgr
+INNER JOIN [dbo].[OEXP_PurchaseApproval_Head] AS head
+    ON head.[RequestID] = mgr.[RequestID]
+    AND head.[Deleted] = 0
+WHERE mgr.[Deleted] = 0 AND mgr.[Done] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="Subject">
+      <Definition><![CDATA[
+head.[Subject]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="Amount">
+      <Definition><![CDATA[
+head.[Amount]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="Justification">
+      <Definition><![CDATA[
+head.[Justification]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="ManagerApprovalID">
+      <Definition><![CDATA[
+mgr.[ManagerApprovalID]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_PurchaseApprovalManagerApproval_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

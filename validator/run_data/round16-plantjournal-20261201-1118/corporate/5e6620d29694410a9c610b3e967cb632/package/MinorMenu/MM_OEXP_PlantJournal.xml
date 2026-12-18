@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+<Menu><Item><ResourceName>Screen_OEXP_PlantJournalPlantList</ResourceName><Caption>[#OEXP_PlantJournal_UI.Plants#]</Caption></Item>
+<Item><ResourceName>Screen_OEXP_PlantJournalCareList</ResourceName><Caption>[#OEXP_PlantJournal_UI.Cares#]</Caption></Item>
+<Item><ResourceName>Screen_OEXP_PlantJournalOverview</ResourceName><Caption>[#OEXP_PlantJournal_UI.Overview#]</Caption></Item></Menu>
+</MinorMenu>

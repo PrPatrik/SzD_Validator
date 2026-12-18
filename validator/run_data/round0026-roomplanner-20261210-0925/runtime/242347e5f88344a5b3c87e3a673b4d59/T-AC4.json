@@ -1,0 +1,85 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 7,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 1,
+        "FloorInput": "1",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 8,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_d9355fd9|r",
+        "Floor": 0,
+        "FloorInput": "0",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 7,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_b9b71b8d|r",
+        "Floor": 0,
+        "FloorInput": "0",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 9,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_f5b93616|r",
+        "Floor": 1,
+        "FloorInput": "1",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "Floor",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Floor",
+      "record_id": 9,
+      "committed_unchanged": true
+    }
+  ]
+}

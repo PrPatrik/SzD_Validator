@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_OrderPadOrder] AS ord
+WHERE ord.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="OrderID">
+      <Definition><![CDATA[
+ord.[OrderID]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_OrderPadOrder_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="OrderNumber">
+      <Definition><![CDATA[
+ord.[OrderNumber]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="CustomerName">
+      <Definition><![CDATA[
+ord.[CustomerName]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+ord.[Status]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+ord.[Created]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+ord.[CreatedByID]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+ord.[LastModified]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+ord.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+ord.[Deleted]
+]]></Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_OrderPadOrder_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[ord.[OrderID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

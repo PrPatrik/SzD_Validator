@@ -1,0 +1,125 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['Plate', 'Model', 'ManufactureYear', 'OdometerKm', 'ServiceCount', 'TotalServiceCost', 'LastServiceOn', 'MaxServiceKm'], observed ['Plate', 'Model', 'ManufactureYear', 'OdometerKm', 'ServiceCount', '",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "independent_sql_oracle",
+      "row": {
+        "ServiceCount": 0,
+        "TotalServiceCost": "0.00",
+        "LastServiceOn": null,
+        "MaxServiceKm": null
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "Plate",
+        "Model",
+        "ManufactureYear",
+        "OdometerKm",
+        "ServiceCount",
+        "TotalServiceCost",
+        "LastServiceOn",
+        "MaxServiceKm"
+      ],
+      "observed": [
+        "Plate",
+        "Model",
+        "ManufactureYear",
+        "OdometerKm",
+        "ServiceCount",
+        "TotalServiceCost",
+        "LastServiceOn",
+        "MaxServiceKm",
+        "VehicleID"
+      ],
+      "defined": [
+        "Plate",
+        "Model",
+        "ManufactureYear",
+        "OdometerKm",
+        "ServiceCount",
+        "TotalServiceCost",
+        "LastServiceOn",
+        "MaxServiceKm",
+        "VehicleID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "Plate",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Model",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ManufactureYear",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "OdometerKm",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ServiceCount",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "TotalServiceCost",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "LastServiceOn",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "MaxServiceKm",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "VehicleID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

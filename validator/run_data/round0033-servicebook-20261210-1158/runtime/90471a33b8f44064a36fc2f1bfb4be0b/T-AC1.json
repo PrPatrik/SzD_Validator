@@ -1,0 +1,23 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 1,
+        "Plate": "c40440460dce",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_6efc2bd6|v",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      }
+    }
+  ]
+}

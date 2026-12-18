@@ -1,0 +1,59 @@
+{
+  "id": "T-AC10",
+  "criterion_id": "T-AC10",
+  "status": "BLOCKED",
+  "message": "Native QTB_EventID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 22,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_2885e8f6|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 14,
+        "EventID": 22,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_4989a2aa|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "SeatNumber",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "SeatNumber",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "SeatNumber",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "SeatNumber",
+      "record_id": 14,
+      "committed_unchanged": true
+    }
+  ]
+}

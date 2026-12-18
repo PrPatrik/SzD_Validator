@@ -1,0 +1,486 @@
+[
+  {
+    "id": "T-AC1.1",
+    "criterion_id": "T-AC1",
+    "status": "BLOCKED",
+    "message": "First-start seeding requires a clean database, not the reused category table.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC1.2",
+    "criterion_id": "T-AC1",
+    "status": "BLOCKED",
+    "message": "First-start seeding requires a clean database, not the reused category table.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC2.1",
+    "criterion_id": "T-AC2",
+    "status": "FAIL",
+    "message": "Required UI action is absent or ambiguous: new",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    },
+    "application_calls": [
+      {
+        "operation": "GetScreen",
+        "http_status": 200
+      },
+      {
+        "operation": "GetDataset",
+        "http_status": 200
+      }
+    ],
+    "screenshot": "T-AC2.1.png"
+  },
+  {
+    "id": "T-AC2.2",
+    "criterion_id": "T-AC2",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC2.3",
+    "criterion_id": "T-AC2",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.2"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC2.4",
+    "criterion_id": "T-AC2",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC3.1",
+    "criterion_id": "T-AC3",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC3.2",
+    "criterion_id": "T-AC3",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC4.1",
+    "criterion_id": "T-AC4",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC4.2",
+    "criterion_id": "T-AC4",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC4.3",
+    "criterion_id": "T-AC4",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC5.1",
+    "criterion_id": "T-AC5",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC5.2",
+    "criterion_id": "T-AC5",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1",
+      "T-AC5.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC5.3",
+    "criterion_id": "T-AC5",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC6.1",
+    "criterion_id": "T-AC6",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC7.1",
+    "criterion_id": "T-AC7",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1",
+      "T-AC6.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC8.1",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC8.2",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1",
+      "T-AC8.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC9.1",
+    "criterion_id": "T-AC9",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1",
+      "T-AC6.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC9.2",
+    "criterion_id": "T-AC9",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1",
+      "T-AC8.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC10.1",
+    "criterion_id": "T-AC10",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC10.2",
+    "criterion_id": "T-AC10",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC11.1",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC11.2",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1",
+      "T-AC11.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  },
+  {
+    "id": "T-AC11.3",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "blocked_by": [
+      "T-AC2.1",
+      "T-AC11.1"
+    ],
+    "message": "A prerequisite failed or safe execution was stopped.",
+    "owned_counts": {
+      "category": 0,
+      "asset": 0,
+      "assignment": 0
+    },
+    "rows": {
+      "category": [],
+      "asset": [],
+      "assignment": []
+    }
+  }
+]

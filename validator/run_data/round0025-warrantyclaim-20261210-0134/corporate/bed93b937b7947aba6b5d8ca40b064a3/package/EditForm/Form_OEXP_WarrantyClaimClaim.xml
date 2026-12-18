@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_WarrantyClaimClaim</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_WarrantyClaimClaimEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_ProductName">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only product name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ProductName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ProductName</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_ProductName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ProductName</Name>
+          <BindingName>ProductName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PurchasedOn">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PurchasedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PurchasedOn</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_PurchasedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_PurchasedOn</Name>
+          <BindingName>PurchasedOn</BindingName>
+          <!-- T-AC11-T-AC15: PurchasedOn must not be after ReportedOn. Round-grounded
+               SQL-string ValidateRule (round-0002): the returned string IS the message. -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @PurchasedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.PurchasedOn##]', N''))
+DECLARE @ReportedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ReportedOn##]', N''))
+SELECT CASE WHEN @PurchasedOn IS NOT NULL AND @ReportedOn IS NOT NULL AND @PurchasedOn > @ReportedOn
+    THEN N'[#OEXP_WarrantyClaim_BusinessObject.InvalidDateOrder#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ReportedOn">
+      <Rules>
+        <!-- T-AC2: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ReportedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ReportedOn</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_ReportedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ReportedOn</Name>
+          <BindingName>ReportedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Description">
+      <Rules>
+        <!-- T-AC4: reject empty or whitespace-only description -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Description##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Description</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_Description#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Description</Name>
+          <BindingName>Description</BindingName>
+          <IsMultiline>true</IsMultiline>
+          <MaxLength>500</MaxLength>
+          <CharacterCounterType>Remaining</CharacterCounterType>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Status">
+      <Rules>
+        <!-- T-AC7/T-AC8: no default beyond BO Field.DefaultValue (New); four fixed codes -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Status##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Status</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_Status#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Status</Name>
+          <BindingName>Status</BindingName>
+          <ComboDefinition>Combo_OEXP_WarrantyClaimStatus</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_EstimatedCostInput">
+      <!-- T-AC9: no Required rule — an empty value is valid and must persist as NULL -->
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_EstimatedCostInput</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_EstimatedCost#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EstimatedCostInput</Name>
+          <BindingName>EstimatedCostInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC10: when filled, 0.00..9999999.99, at most 2 decimals, no silent rounding;
+               an empty value passes (CASE's ELSE branch) -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.EstimatedCostInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @EstimatedCost DECIMAL(9,2)
+IF NULLIF(LTRIM(RTRIM(@Raw)), N'') IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @EstimatedCost = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN NULLIF(LTRIM(RTRIM(@Raw)), N'') IS NULL THEN N''
+    WHEN @EstimatedCost IS NULL OR @EstimatedCost NOT BETWEEN 0.00 AND 9999999.99
+        THEN N'[#OEXP_WarrantyClaim_BusinessObject.InvalidEstimatedCost#]'
+    ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_EstimatedCost">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EstimatedCost</Name>
+          <BindingName>EstimatedCost</BindingName>
+          <Precision>2</Precision>
+          <!-- T-AC9: no match → SELECT returns no row value → bound field becomes NULL,
+               not 0 -->
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.EstimatedCostInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @EstimatedCost DECIMAL(9,2)
+IF NULLIF(LTRIM(RTRIM(@Raw)), N'') IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @EstimatedCost = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @EstimatedCost BETWEEN 0.00 AND 9999999.99 THEN @EstimatedCost END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ClaimID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ClaimID</Name>
+          <BindingName>ClaimID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_WarrantyClaim_EditForm.Claim_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

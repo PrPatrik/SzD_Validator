@@ -1,0 +1,37 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "CurrentValue",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 8,
+        "PreviousValue": 1200,
+        "PreviousValueInput": "1200",
+        "CurrentValue": 1350,
+        "CurrentValueInput": "1350",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 150,
+        "Cost": "1875.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "CurrentValue",
+      "record_id": 8,
+      "committed_unchanged": true
+    }
+  ]
+}

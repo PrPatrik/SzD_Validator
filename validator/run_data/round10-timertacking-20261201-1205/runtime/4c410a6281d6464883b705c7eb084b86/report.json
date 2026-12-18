@@ -1,0 +1,1256 @@
+{
+  "status": "FAIL",
+  "full_acceptance": false,
+  "restore": "PASS",
+  "deployment_performed": true,
+  "business_writes_attempted": true,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "status": "PASS",
+      "message": "Observed UI behavior with committed SQL readback."
+    },
+    {
+      "id": "T-AC2",
+      "status": "PASS",
+      "message": "Observed UI behavior with committed SQL readback."
+    },
+    {
+      "id": "T-AC3",
+      "status": "PASS",
+      "message": "Observed UI behavior with committed SQL readback."
+    },
+    {
+      "id": "T-AC4",
+      "status": "BLOCKED",
+      "message": "Complete UI acceptance not established."
+    },
+    {
+      "id": "T-AC5",
+      "status": "BLOCKED",
+      "message": "Complete UI acceptance not established."
+    },
+    {
+      "id": "T-AC6",
+      "status": "BLOCKED",
+      "message": "Complete UI acceptance not established."
+    },
+    {
+      "id": "T-AC7",
+      "status": "BLOCKED",
+      "message": "Complete UI acceptance not established."
+    },
+    {
+      "id": "T-AC8",
+      "status": "FAIL",
+      "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+    },
+    {
+      "id": "T-AC9",
+      "status": "BLOCKED",
+      "message": "Complete UI acceptance not established."
+    },
+    {
+      "id": "T-AC10",
+      "status": "FAIL",
+      "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+    },
+    {
+      "id": "T-AC11",
+      "status": "BLOCKED",
+      "message": "SQL guard/query passed; corresponding full UI acceptance remains unverified."
+    },
+    {
+      "id": "T-AC12",
+      "status": "FAIL",
+      "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+    },
+    {
+      "id": "T-AC13",
+      "status": "FAIL",
+      "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+    },
+    {
+      "id": "T-AC14",
+      "status": "BLOCKED",
+      "message": "SQL guard/query passed; corresponding full UI acceptance remains unverified."
+    },
+    {
+      "id": "ID-AC1",
+      "status": "BLOCKED",
+      "message": "Complete UI acceptance not established."
+    },
+    {
+      "id": "ID-AC2",
+      "status": "BLOCKED",
+      "message": "SQL guard/query passed; corresponding full UI acceptance remains unverified."
+    }
+  ],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "063dda37d6aca0e581d57da572f332337bc859a89130bd29f1511c33960ccc8b",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "phase": "automatic",
+  "preflight": {
+    "metadata_and_ddl_guard": {
+      "visible": 1,
+      "ddl_triggers": 0
+    }
+  },
+  "employee_probe": "employee-probe.json",
+  "sql_cases": [
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 3,
+        "error_number": 51010,
+        "error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "expected_error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "before_rows": [
+          {
+            "TimeEntryID": 1,
+            "EmployeeID": 2,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 2,
+            "EmployeeID": 3,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 3,
+            "EmployeeID": 4,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 4,
+            "EmployeeID": 5,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 5,
+            "EmployeeID": 3,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 6,
+            "EmployeeID": 4,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 1,
+            "EmployeeID": 2,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 2,
+            "EmployeeID": 3,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 3,
+            "EmployeeID": 4,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 4,
+            "EmployeeID": 5,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 5,
+            "EmployeeID": 3,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 6,
+            "EmployeeID": 4,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 2
+          },
+          {
+            "TimeEntryID": 3
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "submit",
+      "criterion": "T-AC8",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "FAIL"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 6,
+        "error_number": 51010,
+        "error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "expected_error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "before_rows": [
+          {
+            "TimeEntryID": 7,
+            "EmployeeID": 6,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 8,
+            "EmployeeID": 7,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 9,
+            "EmployeeID": 8,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 10,
+            "EmployeeID": 9,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 11,
+            "EmployeeID": 7,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 12,
+            "EmployeeID": 8,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 7,
+            "EmployeeID": 6,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 8,
+            "EmployeeID": 7,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 9,
+            "EmployeeID": 8,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 10,
+            "EmployeeID": 9,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 11,
+            "EmployeeID": 7,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 12,
+            "EmployeeID": 8,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 8
+          },
+          {
+            "TimeEntryID": 9
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "approve",
+      "criterion": "T-AC10",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "FAIL"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 10,
+        "error_number": 51010,
+        "error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "expected_error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "before_rows": [
+          {
+            "TimeEntryID": 13,
+            "EmployeeID": 10,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 14,
+            "EmployeeID": 11,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 15,
+            "EmployeeID": 12,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 16,
+            "EmployeeID": 13,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 17,
+            "EmployeeID": 11,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 18,
+            "EmployeeID": 12,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 13,
+            "EmployeeID": 10,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 14,
+            "EmployeeID": 11,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 15,
+            "EmployeeID": 12,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 16,
+            "EmployeeID": 13,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 17,
+            "EmployeeID": 11,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 18,
+            "EmployeeID": 12,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 14
+          },
+          {
+            "TimeEntryID": 15
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "reject",
+      "criterion": "T-AC12",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "FAIL"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 14,
+        "error_number": 51010,
+        "error_message": "A rejection comment is required and must not exceed 500 characters.",
+        "expected_error_message": "A rejection comment is required and must not exceed 500 characters.",
+        "before_rows": [
+          {
+            "TimeEntryID": 19,
+            "EmployeeID": 14,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 20,
+            "EmployeeID": 15,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 21,
+            "EmployeeID": 16,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 22,
+            "EmployeeID": 17,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 23,
+            "EmployeeID": 15,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 24,
+            "EmployeeID": 16,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 19,
+            "EmployeeID": 14,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 20,
+            "EmployeeID": 15,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 21,
+            "EmployeeID": 16,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 22,
+            "EmployeeID": 17,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 23,
+            "EmployeeID": 15,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 24,
+            "EmployeeID": 16,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 20
+          },
+          {
+            "TimeEntryID": 21
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "blank",
+      "criterion": "T-AC11",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "PASS"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 18,
+        "error_number": 51010,
+        "error_message": "This action is not permitted for any selected record.",
+        "expected_error_message": "This action is not permitted for any selected record.",
+        "before_rows": [
+          {
+            "TimeEntryID": 25,
+            "EmployeeID": 18,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 26,
+            "EmployeeID": 19,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 27,
+            "EmployeeID": 20,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 28,
+            "EmployeeID": 21,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 29,
+            "EmployeeID": 19,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 30,
+            "EmployeeID": 20,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 25,
+            "EmployeeID": 18,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 26,
+            "EmployeeID": 19,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 27,
+            "EmployeeID": 20,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 28,
+            "EmployeeID": 21,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 29,
+            "EmployeeID": 19,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 30,
+            "EmployeeID": 20,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 26
+          },
+          {
+            "TimeEntryID": 27
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "self-approve",
+      "criterion": "T-AC13",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "PASS"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 22,
+        "error_number": 51010,
+        "error_message": "This action is not permitted for any selected record.",
+        "expected_error_message": "This action is not permitted for any selected record.",
+        "before_rows": [
+          {
+            "TimeEntryID": 31,
+            "EmployeeID": 22,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 32,
+            "EmployeeID": 23,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 33,
+            "EmployeeID": 24,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 34,
+            "EmployeeID": 25,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 35,
+            "EmployeeID": 23,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 36,
+            "EmployeeID": 24,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 31,
+            "EmployeeID": 22,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 32,
+            "EmployeeID": 23,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 33,
+            "EmployeeID": 24,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 34,
+            "EmployeeID": 25,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 35,
+            "EmployeeID": 23,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 36,
+            "EmployeeID": 24,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 32
+          },
+          {
+            "TimeEntryID": 33
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "self-reject",
+      "criterion": "T-AC13",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "PASS"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 26,
+        "error_number": 51010,
+        "error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "expected_error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "before_rows": [
+          {
+            "TimeEntryID": 37,
+            "EmployeeID": 26,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 38,
+            "EmployeeID": 27,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 39,
+            "EmployeeID": 28,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 40,
+            "EmployeeID": 29,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 41,
+            "EmployeeID": 27,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 42,
+            "EmployeeID": 28,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 37,
+            "EmployeeID": 26,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 38,
+            "EmployeeID": 27,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 39,
+            "EmployeeID": 28,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 40,
+            "EmployeeID": 29,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 41,
+            "EmployeeID": 27,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 42,
+            "EmployeeID": 28,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 38
+          },
+          {
+            "TimeEntryID": 39
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "mixed-approve",
+      "criterion": "T-AC13",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "FAIL"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 30,
+        "error_number": 51010,
+        "error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "expected_error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "before_rows": [
+          {
+            "TimeEntryID": 43,
+            "EmployeeID": 30,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 44,
+            "EmployeeID": 31,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 45,
+            "EmployeeID": 32,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 46,
+            "EmployeeID": 33,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 47,
+            "EmployeeID": 31,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 48,
+            "EmployeeID": 32,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 43,
+            "EmployeeID": 30,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 44,
+            "EmployeeID": 31,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 45,
+            "EmployeeID": 32,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 46,
+            "EmployeeID": 33,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 47,
+            "EmployeeID": 31,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 48,
+            "EmployeeID": 32,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 44
+          },
+          {
+            "TimeEntryID": 45
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "mixed-reject",
+      "criterion": "T-AC13",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "FAIL"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 35,
+        "error_number": 51010,
+        "error_message": "The user has no unambiguous active employee mapping.",
+        "expected_error_message": "The user has no unambiguous active employee mapping.",
+        "before_rows": [
+          {
+            "TimeEntryID": 49,
+            "EmployeeID": 34,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 50,
+            "EmployeeID": 35,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 51,
+            "EmployeeID": 36,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 52,
+            "EmployeeID": 37,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 53,
+            "EmployeeID": 35,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 54,
+            "EmployeeID": 36,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 49,
+            "EmployeeID": 34,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 50,
+            "EmployeeID": 35,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 51,
+            "EmployeeID": 36,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 52,
+            "EmployeeID": 37,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 53,
+            "EmployeeID": 35,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 54,
+            "EmployeeID": 36,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [],
+        "expected_queue": [
+          {
+            "TimeEntryID": 50
+          },
+          {
+            "TimeEntryID": 51
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "missing",
+      "criterion": "ID-AC2",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "PASS"
+    },
+    {
+      "result": {
+        "actor_user_id": 5000001,
+        "actor_employee_id": 38,
+        "error_number": null,
+        "error_message": null,
+        "expected_error_message": "This action is unavailable: native workflow integration is not connected. No data was changed.",
+        "before_rows": [
+          {
+            "TimeEntryID": 55,
+            "EmployeeID": 38,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 56,
+            "EmployeeID": 39,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 57,
+            "EmployeeID": 40,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 58,
+            "EmployeeID": 41,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 59,
+            "EmployeeID": 39,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 60,
+            "EmployeeID": 40,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "after_rows": [
+          {
+            "TimeEntryID": 55,
+            "EmployeeID": 38,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 56,
+            "EmployeeID": 39,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 57,
+            "EmployeeID": 40,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 58,
+            "EmployeeID": 41,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 59,
+            "EmployeeID": 39,
+            "Status": "Piszkozat",
+            "RejectionNote": null,
+            "Deleted": 0
+          },
+          {
+            "TimeEntryID": 60,
+            "EmployeeID": 40,
+            "Status": "Bek\u00fcldve",
+            "RejectionNote": null,
+            "Deleted": 1
+          }
+        ],
+        "actual_queue": [
+          {
+            "TimeEntryID": 56
+          },
+          {
+            "TimeEntryID": 57
+          }
+        ],
+        "expected_queue": [
+          {
+            "TimeEntryID": 56
+          },
+          {
+            "TimeEntryID": 57
+          }
+        ]
+      },
+      "remaining_employees": 0,
+      "remaining_entries": 0,
+      "remaining_prs": 0,
+      "id": "queue",
+      "criterion": "T-AC14",
+      "scope": "transactional_sql_not_ui_acceptance",
+      "status": "PASS"
+    }
+  ],
+  "lock_retained": false,
+  "application_diagnostics": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261201120737.5036",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

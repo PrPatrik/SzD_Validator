@@ -1,0 +1,8 @@
+{
+  "id": "X-AC-LOOKUP",
+  "criterion_id": "X-AC-LOOKUP",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": []
+}

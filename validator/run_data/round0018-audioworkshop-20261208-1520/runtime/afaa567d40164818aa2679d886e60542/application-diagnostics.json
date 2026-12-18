@@ -1,0 +1,14 @@
+{
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "truncated": false,
+  "errors": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261208152057.4801",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

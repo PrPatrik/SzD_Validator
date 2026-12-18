@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Education">[#OEXP_DonationDrive_Enum.Education#]</Value>
+      <Value key="Health">[#OEXP_DonationDrive_Enum.Health#]</Value>
+      <Value key="Environment">[#OEXP_DonationDrive_Enum.Environment#]</Value>
+      <Value key="Other">[#OEXP_DonationDrive_Enum.Other#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

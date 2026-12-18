@@ -1,0 +1,16 @@
+[STDOUT]
+Validator 1.0.0.1 stared.
+Started
+##[warning]The validator version (1.0.0.1) is not the latest version (2025.09.10.2).
+DatabaseSchemaDacFx :: Dac packages loaded.
+##[warning]BusinessObject_OEXP_LeaveFlowRequest_HRFinalization: The 'Guid' element is missing!
+##[warning]BusinessObject_OEXP_LeaveFlowRequest_Head: The 'Guid' element is missing!
+##[warning]BusinessObject_OEXP_LeaveFlowRequest_ManagerApproval: The 'Guid' element is missing!
+##[warning]Workflow_OEXP_LeaveFlowRequest: The 'Guid' element is missing!
+4 Warning(s)
+0 Error(s)
+Finished.
+Time elapsed 00:00:01.2039516
+Validator finished.
+
+[STDERR]

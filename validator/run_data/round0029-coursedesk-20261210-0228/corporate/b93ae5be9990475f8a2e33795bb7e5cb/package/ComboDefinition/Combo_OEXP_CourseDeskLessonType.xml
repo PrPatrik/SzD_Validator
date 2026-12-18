@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Lecture">[#OEXP_CourseDesk_Enum.Lecture#]</Value>
+      <Value key="Lab">[#OEXP_CourseDesk_Enum.Lab#]</Value>
+      <Value key="Exam">[#OEXP_CourseDesk_Enum.Exam#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

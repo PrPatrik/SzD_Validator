@@ -1,0 +1,21 @@
+{
+  "id": "T-AC6",
+  "criterion_id": "T-AC6",
+  "status": "BLOCKED",
+  "message": "Native QTB_EventID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 18,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_e87ab64c|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

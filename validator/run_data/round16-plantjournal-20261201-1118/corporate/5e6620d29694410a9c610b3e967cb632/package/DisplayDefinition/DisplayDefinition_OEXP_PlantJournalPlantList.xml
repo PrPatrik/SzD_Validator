@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+<Caption>[#OEXP_PlantJournal_UI.Plants#]</Caption><DataDefinition>DataDefinition_OEXP_PlantJournalPlantList</DataDefinition>
+<UniqueIDColumn>PlantID</UniqueIDColumn><OutFilterColumn>PlantID</OutFilterColumn><ViewType>Table</ViewType>
+<Order><By direction="Asc">PlantID</By></Order>
+<Columns>
+<Column name="Name">
+<Caption>[#OEXP_PlantJournal_Field.Name#]</Caption>
+
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+<Column name="Variety">
+<Caption>[#OEXP_PlantJournal_Field.Variety#]</Caption>
+
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+<Column name="Location">
+<Caption>[#OEXP_PlantJournal_Field.Location#]</Caption>
+
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+<Column name="PlantID">
+
+<Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+</Columns>
+<Links><Link><ColumnName>Name</ColumnName><Type>Exists</Type><Screen>Screen_OEXP_PlantJournalPlantEdit</Screen></Link></Links>
+<ControlPanel><Controls><Control><Name>NewPlantID</Name><Type>NewObjectButton</Type>
+<Caption>[#OEXP_PlantJournal_UI.NewPlant#]</Caption><Screen>Screen_OEXP_PlantJournalPlantEdit</Screen>
+<BusinessObject idColumn="PlantID">BusinessObject_OEXP_PlantJournalPlant</BusinessObject></Control></Controls></ControlPanel>
+</DisplayDefinition>

@@ -1,0 +1,86 @@
+{
+  "id": "T-AC17",
+  "criterion_id": "T-AC17",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['Plate', 'ServicedOn', 'WorkTypeLabel', 'OdometerKm', 'Cost'], observed ['Plate', 'ServicedOn', 'WorkTypeLabel', 'OdometerKm', 'Cost', 'RecordID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "list_columns",
+      "expected": [
+        "Plate",
+        "ServicedOn",
+        "WorkTypeLabel",
+        "OdometerKm",
+        "Cost"
+      ],
+      "observed": [
+        "Plate",
+        "ServicedOn",
+        "WorkTypeLabel",
+        "OdometerKm",
+        "Cost",
+        "RecordID"
+      ],
+      "defined": [
+        "Plate",
+        "ServicedOn",
+        "WorkTypeLabel",
+        "OdometerKm",
+        "Cost",
+        "RecordID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "Plate",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ServicedOn",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "WorkTypeLabel",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "OdometerKm",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Cost",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "RecordID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

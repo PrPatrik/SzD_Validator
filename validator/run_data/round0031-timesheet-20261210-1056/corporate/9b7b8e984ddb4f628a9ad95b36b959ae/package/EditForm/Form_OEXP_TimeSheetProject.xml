@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_TimeSheet_EditForm.Project_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_TimeSheetProject</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_TimeSheetProjectEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_ProjectName">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only project name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ProjectName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ProjectName</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Project_ProjectName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ProjectName</Name>
+          <BindingName>ProjectName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HourBudgetInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.HourBudgetInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_HourBudgetInput</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Project_HourBudget#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HourBudgetInput</Name>
+          <BindingName>HourBudgetInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC4: digits only, 1..9999, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.HourBudgetInput##]'
+DECLARE @HourBudget INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @HourBudget = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @HourBudget IS NULL OR @HourBudget NOT BETWEEN 1 AND 9999
+    THEN N'[#OEXP_TimeSheet_BusinessObject.InvalidHourBudget#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HourBudget">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HourBudget</Name>
+          <BindingName>HourBudget</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.HourBudgetInput##]'
+DECLARE @HourBudget INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @HourBudget = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @HourBudget BETWEEN 1 AND 9999 THEN @HourBudget END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ProjectID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ProjectID</Name>
+          <BindingName>ProjectID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Project_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Project_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_ExpenseNote_BusinessObject',N'OEXP_ExpenseNote_Component',N'OEXP_ExpenseNote_DisplayDefinition',N'OEXP_ExpenseNote_EditForm',N'OEXP_ExpenseNote_Enum',N'OEXP_ExpenseNote_MM',N'OEXP_ExpenseNote_Screen');

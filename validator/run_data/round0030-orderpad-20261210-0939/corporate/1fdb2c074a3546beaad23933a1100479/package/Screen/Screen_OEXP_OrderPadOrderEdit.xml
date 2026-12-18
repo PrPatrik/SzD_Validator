@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+  <Caption>[#OEXP_OrderPad_Screen.OrderEdit#]</Caption>
+  <Component>Component_OEXP_OrderPadOrderEdit</Component>
+  <Width>600</Width>
+  <Height>400</Height>
+</Screen>

@@ -1,0 +1,216 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_AudioWorkshopSegment</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_AudioWorkshopSegmentEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_EpisodeID">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.EpisodeID##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_EpisodeID</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_Episode#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_EpisodeID</Name>
+          <BindingName>EpisodeID</BindingName>
+          <ComboDefinition>Combo_OEXP_AudioWorkshopEpisode</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Title">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Title##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Title</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_Title#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Title</Name>
+          <BindingName>Title</BindingName>
+          <MaxLength>200</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PositionInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PositionInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PositionInput</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_Position#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PositionInput</Name>
+          <BindingName>PositionInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_AudioWorkshop_BusinessObject.InvalidPosition#]"><![CDATA[
+/^[0-9]+$/.test('[##Field.PositionInput##]') && Number('[##Field.PositionInput##]') >= 1 && Number('[##Field.PositionInput##]') <= 999
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_SegmentType">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.SegmentType##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_SegmentType</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_SegmentType#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_SegmentType</Name>
+          <BindingName>SegmentType</BindingName>
+          <ComboDefinition>Combo_OEXP_AudioWorkshopSegmentType</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DurationSecondsInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.DurationSecondsInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_DurationSecondsInput</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_DurationSeconds#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DurationSecondsInput</Name>
+          <BindingName>DurationSecondsInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_AudioWorkshop_BusinessObject.InvalidDurationSeconds#]"><![CDATA[
+/^[0-9]+$/.test('[##Field.DurationSecondsInput##]') && Number('[##Field.DurationSecondsInput##]') >= 1 && Number('[##Field.DurationSecondsInput##]') <= 7200
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Notes">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Notes</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_Notes#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Notes</Name>
+          <BindingName>Notes</BindingName>
+          <IsMultiline>true</IsMultiline>
+          <MaxLength>1000</MaxLength>
+          <CharacterCounterType>Remaining</CharacterCounterType>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Position">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Position</Name>
+          <BindingName>Position</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @PositionRaw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@PositionRaw) BETWEEN 2 AND 128
+    AND @PositionRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@PositionRaw) = 2 * LEN(@PositionRaw)
+    SET @Position = TRY_CONVERT(INT, @PositionRaw)
+SELECT CASE WHEN @Position BETWEEN 1 AND 999 THEN @Position END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DurationSeconds">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DurationSeconds</Name>
+          <BindingName>DurationSeconds</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @DurationSecondsRaw NVARCHAR(MAX) = N'[##Field.DurationSecondsInput##]'
+DECLARE @DurationSeconds INT
+IF DATALENGTH(@DurationSecondsRaw) BETWEEN 2 AND 128
+    AND @DurationSecondsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@DurationSecondsRaw) = 2 * LEN(@DurationSecondsRaw)
+    SET @DurationSeconds = TRY_CONVERT(INT, @DurationSecondsRaw)
+SELECT CASE WHEN @DurationSeconds BETWEEN 1 AND 7200 THEN @DurationSeconds END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_SegmentID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SegmentID</Name>
+          <BindingName>SegmentID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_AudioWorkshop_EditForm.Segment_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

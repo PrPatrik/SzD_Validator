@@ -1,0 +1,37 @@
+{
+  "id": "T-AC6",
+  "criterion_id": "T-AC6",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 12,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_65174017|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 12,
+      "committed_unchanged": true
+    }
+  ]
+}

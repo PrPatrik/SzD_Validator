@@ -1,0 +1,48 @@
+{
+  "state": "prepared",
+  "prefix": "s4_7f89ddc813264d10b249a0ad604855ff_",
+  "label_sha256": null,
+  "run_id": "d332c49cc2e84a0a9ba9a3ef552fd86c",
+  "business_journal_format": "absent",
+  "writes_attempted": false,
+  "write_operations": [],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_PurchaseApproval_FinanceApproval]": null,
+    "[dbo].[OEXP_PurchaseApproval_Head]": null,
+    "[dbo].[OEXP_PurchaseApproval_ManagerApproval]": null
+  },
+  "table_baselines": {},
+  "tables": [
+    {
+      "table": "OEXP_PurchaseApproval_FinanceApproval",
+      "key": "FinanceApprovalID",
+      "business_object": "BusinessObject_OEXP_PurchaseApproval_FinanceApproval",
+      "marker_columns": [],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_PurchaseApproval_Head",
+      "key": "RequestID",
+      "business_object": "BusinessObject_OEXP_PurchaseApproval_Head",
+      "marker_columns": [],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_PurchaseApproval_ManagerApproval",
+      "key": "ManagerApprovalID",
+      "business_object": "BusinessObject_OEXP_PurchaseApproval_ManagerApproval",
+      "marker_columns": [],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    }
+  ]
+}

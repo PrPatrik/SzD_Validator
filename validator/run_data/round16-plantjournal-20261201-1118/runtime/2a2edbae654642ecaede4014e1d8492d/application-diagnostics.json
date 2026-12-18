@@ -1,0 +1,28 @@
+{
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "truncated": false,
+  "errors": [
+    {
+      "operation": "CreateFormData",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261201112120.6569",
+      "lookup_status": "resolved",
+      "sql": {
+        "exception_type": "SqlException",
+        "kind": "foreign_key",
+        "table": "dbo.OEXP_PlantJournalPlant",
+        "column": "PlantID",
+        "constraint": "FK_OEXP_PlantJournalCare_PlantID"
+      }
+    },
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261201111917.5418",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

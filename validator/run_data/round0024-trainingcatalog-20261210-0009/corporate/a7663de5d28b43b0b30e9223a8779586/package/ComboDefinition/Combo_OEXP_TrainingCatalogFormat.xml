@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="InPerson">[#OEXP_TrainingCatalog_Enum.InPerson#]</Value>
+      <Value key="Online">[#OEXP_TrainingCatalog_Enum.Online#]</Value>
+      <Value key="Blended">[#OEXP_TrainingCatalog_Enum.Blended#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

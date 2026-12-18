@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LeaveFlowRequest_ManagerApproval] AS mgr
+INNER JOIN [dbo].[OEXP_LeaveFlowRequest_Head] AS head
+    ON head.[HeadID] = mgr.[HeadID]
+WHERE 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="EmployeeName">
+      <Definition><![CDATA[
+head.[EmployeeName]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="FromDate">
+      <Definition><![CDATA[
+head.[FromDate]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="ToDate">
+      <Definition><![CDATA[
+head.[ToDate]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="ManagerNote">
+      <Definition><![CDATA[
+mgr.[ManagerNote]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="Done">
+      <Definition><![CDATA[
+mgr.[Done]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+    <Column name="ManagerApprovalID">
+      <Definition><![CDATA[
+mgr.[ManagerApprovalID]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_LeaveFlowManagerApproval_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="HeadID">
+      <Definition><![CDATA[
+mgr.[HeadID]
+]]></Definition>
+      <IdColumn>ManagerApprovalID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_LeaveFlowManagerApproval_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[mgr.[ManagerApprovalID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

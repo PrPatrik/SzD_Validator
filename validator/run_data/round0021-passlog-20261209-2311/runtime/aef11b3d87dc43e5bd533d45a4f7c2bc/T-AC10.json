@@ -1,0 +1,24 @@
+{
+  "id": "T-AC10",
+  "criterion_id": "T-AC10",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 20,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_54cc27c3|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-10",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 1,
+        "Deleted": 0
+      }
+    }
+  ]
+}

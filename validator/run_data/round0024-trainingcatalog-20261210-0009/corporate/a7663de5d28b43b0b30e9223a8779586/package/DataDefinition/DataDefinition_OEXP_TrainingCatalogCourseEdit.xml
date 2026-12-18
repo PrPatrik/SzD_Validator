@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TrainingCatalogCourse] AS course
+WHERE course.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="CourseID">
+      <Definition><![CDATA[
+course.[CourseID]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TrainingCatalogCourse_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[
+course.[Title]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="Level">
+      <Definition><![CDATA[
+course.[Level]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="Format">
+      <Definition><![CDATA[
+course.[Format]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="DurationMinutes">
+      <Definition><![CDATA[
+course.[DurationMinutes]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="DurationMinutesInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), course.[DurationMinutes]) AS [DurationMinutesInput]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="Price">
+      <Definition><![CDATA[
+course.[Price]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="PriceInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), course.[Price]) AS [PriceInput]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="IsActive">
+      <Definition><![CDATA[
+course.[IsActive]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+course.[Created]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+course.[CreatedByID]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+course.[LastModified]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+course.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+course.[Deleted]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_TrainingCatalogCourse_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[course.[CourseID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

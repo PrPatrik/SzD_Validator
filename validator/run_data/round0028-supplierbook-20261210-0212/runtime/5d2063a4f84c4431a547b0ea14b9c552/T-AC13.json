@@ -1,0 +1,153 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 42,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_ed8f72ff|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 43,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_8c2bdc90|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 0,
+        "PaymentDaysInput": "0",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 42,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_ed8f72ff|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 0,
+        "PaymentDaysInput": "0",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 44,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_eea5ced8|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 180,
+        "PaymentDaysInput": "180",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 42,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_ed8f72ff|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 180,
+        "PaymentDaysInput": "180",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 45,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_c71f9ea7|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "PaymentDays",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "PaymentDays",
+      "record_id": 45,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "PaymentDays",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "PaymentDays",
+      "record_id": 45,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "PaymentDays",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "PaymentDays",
+      "record_id": 45,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "PaymentDays",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "PaymentDays",
+      "record_id": 45,
+      "committed_unchanged": true
+    }
+  ]
+}

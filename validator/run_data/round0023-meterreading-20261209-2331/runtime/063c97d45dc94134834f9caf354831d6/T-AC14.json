@@ -1,0 +1,57 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 26,
+        "PreviousValue": 1200,
+        "PreviousValueInput": "1200",
+        "CurrentValue": 1350,
+        "CurrentValueInput": "1350",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 150,
+        "Cost": "1875.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 27,
+        "PreviousValue": 1200,
+        "PreviousValueInput": "1200",
+        "CurrentValue": 1350,
+        "CurrentValueInput": "1350",
+        "UnitPrice": "0.0000",
+        "UnitPriceInput": "0",
+        "Consumption": 150,
+        "Cost": "0.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 28,
+        "PreviousValue": 100,
+        "PreviousValueInput": "100",
+        "CurrentValue": 107,
+        "CurrentValueInput": "107",
+        "UnitPrice": "0.3333",
+        "UnitPriceInput": "0.3333",
+        "Consumption": 7,
+        "Cost": "2.3331",
+        "Deleted": 0
+      }
+    }
+  ]
+}

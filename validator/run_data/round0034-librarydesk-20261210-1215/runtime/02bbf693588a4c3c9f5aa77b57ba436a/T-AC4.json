@@ -1,0 +1,8 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": []
+}

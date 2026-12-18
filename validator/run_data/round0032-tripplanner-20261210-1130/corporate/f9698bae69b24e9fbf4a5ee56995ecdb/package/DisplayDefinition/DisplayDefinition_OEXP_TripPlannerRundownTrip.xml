@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownTrip_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TripPlannerRundownTrip</DataDefinition>
+  <UniqueIDColumn>TripID</UniqueIDColumn>
+  <OutFilterColumn>TripID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">TripName</By>
+    <By direction="Asc">TripID</By>
+  </Order>
+  <Columns>
+    <Column name="TripName">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownTrip_TripName#]</Caption>
+    </Column>
+    <Column name="Budget">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownTrip_Budget#]</Caption>
+    </Column>
+    <Column name="StopCount">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownTrip_StopCount#]</Caption>
+    </Column>
+    <Column name="TotalNights">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownTrip_TotalNights#]</Caption>
+    </Column>
+    <Column name="TotalCost">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownTrip_TotalCost#]</Caption>
+    </Column>
+    <Column name="RemainingBudget">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownTrip_RemainingBudget#]</Caption>
+    </Column>
+    <Column name="TripID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls></Controls>
+  </ControlPanel>
+</DisplayDefinition>

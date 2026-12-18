@@ -1,0 +1,6 @@
+{
+  "id": "T-AC13",
+  "status": "FAIL",
+  "message": "Valid UI save did not create exactly one active identity.",
+  "observations": []
+}

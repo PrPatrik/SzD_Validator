@@ -1,0 +1,20 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "trip",
+      "sql_record": {
+        "TripID": 4,
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": "100000.00",
+        "BudgetInput": "100000.00",
+        "Deleted": 0
+      }
+    }
+  ]
+}

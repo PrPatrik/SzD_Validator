@@ -1,0 +1,128 @@
+{
+  "id": "T-AC17",
+  "criterion_id": "T-AC17",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal'], observed ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal', 'OrderID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "order",
+      "id": 26,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "order",
+      "id": 27,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "order",
+      "id": 28,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 21,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 22,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 23,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 24,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "OrderNumber",
+        "CustomerName",
+        "Status",
+        "LineCount",
+        "OrderTotal"
+      ],
+      "observed": [
+        "OrderNumber",
+        "CustomerName",
+        "Status",
+        "LineCount",
+        "OrderTotal",
+        "OrderID"
+      ],
+      "defined": [
+        "OrderNumber",
+        "CustomerName",
+        "Status",
+        "LineCount",
+        "OrderTotal",
+        "OrderID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "OrderNumber",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "CustomerName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Status",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "LineCount",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "OrderTotal",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "OrderID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TimeSheetProjectList</DataDefinition>
+  <UniqueIDColumn>ProjectID</UniqueIDColumn>
+  <OutFilterColumn>ProjectID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">ProjectName</By>
+    <By direction="Asc">ProjectID</By>
+  </Order>
+  <Columns>
+    <Column name="ProjectName">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectList_ProjectName#]</Caption>
+    </Column>
+    <Column name="HourBudget">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectList_HourBudget#]</Caption>
+    </Column>
+    <Column name="TotalHours">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectList_TotalHours#]</Caption>
+    </Column>
+    <Column name="RemainingHours">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectList_RemainingHours#]</Caption>
+    </Column>
+    <Column name="EntryCount">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectList_EntryCount#]</Caption>
+    </Column>
+    <Column name="ProjectID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="ProjectName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewProject</Name>
+        <Caption>[#OEXP_TimeSheet_DisplayDefinition.ProjectList_New#]</Caption>
+        <Screen>Screen_OEXP_TimeSheetProjectEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_TimeSheetProject</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>ProjectName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_TimeSheetProjectEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

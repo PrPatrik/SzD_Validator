@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+    <Menu>
+        <Item>
+            <Caption>[#OEXP_RecipeBox_MM.Recipes#]</Caption>
+            <ResourceName>ScreenOEXP_RecipeBoxRecipe</ResourceName>
+        </Item>
+    </Menu>
+</MinorMenu>

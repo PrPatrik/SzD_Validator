@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+  <Caption>[#OEXP_LibraryDesk_Screen.LoanEdit#]</Caption>
+  <Component>Component_OEXP_LibraryDeskLoanEdit</Component>
+  <Width>550</Width>
+  <Height>420</Height>
+</Screen>

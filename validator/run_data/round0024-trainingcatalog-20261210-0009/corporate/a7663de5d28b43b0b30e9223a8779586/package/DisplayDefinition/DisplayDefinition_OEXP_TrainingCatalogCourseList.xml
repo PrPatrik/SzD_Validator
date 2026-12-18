@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TrainingCatalogCourseList</DataDefinition>
+  <UniqueIDColumn>CourseID</UniqueIDColumn>
+  <OutFilterColumn>CourseID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">Title</By>
+    <By direction="Asc">CourseID</By>
+  </Order>
+  <Columns>
+    <Column name="Title">
+      <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_Title#]</Caption>
+    </Column>
+    <Column name="LevelLabel">
+      <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_Level#]</Caption>
+    </Column>
+    <Column name="FormatLabel">
+      <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_Format#]</Caption>
+    </Column>
+    <Column name="DurationMinutes">
+      <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_DurationMinutes#]</Caption>
+    </Column>
+    <Column name="Price">
+      <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_Price#]</Caption>
+    </Column>
+    <Column name="IsActive">
+      <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_IsActive#]</Caption>
+    </Column>
+    <Column name="CourseID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="Level">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="Format">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="Title">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- T-AC12: Level filter. Grounded on round-0017's ComboSearch grammar
+           (Combo_OEXP_BoardShelfCategory): Type/Name/Caption/ComboDefinition/
+           ConnectedColumnDefinition/Operator/IsMultiSelect. Clearing the selection
+           removes the filter condition (shows all). -->
+      <Control>
+        <Name>FilterLevel</Name>
+        <Type>ComboSearch</Type>
+        <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_Level#]</Caption>
+        <ComboDefinition>Combo_OEXP_TrainingCatalogLevel</ComboDefinition>
+        <ConnectedColumnDefinition>course.[Level]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsMultiSelect>false</IsMultiSelect>
+      </Control>
+      <!-- T-AC13: Format filter, same grammar -->
+      <Control>
+        <Name>FilterFormat</Name>
+        <Type>ComboSearch</Type>
+        <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_Format#]</Caption>
+        <ComboDefinition>Combo_OEXP_TrainingCatalogFormat</ComboDefinition>
+        <ConnectedColumnDefinition>course.[Format]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsMultiSelect>false</IsMultiSelect>
+      </Control>
+      <!-- T-AC14: IsActive filter, three-state (All/Active/Inactive). Grounded on
+           round-0017's BoolSearch grammar (OwnedOnly), but with IsIndeterminateAllowed
+           = true and Operator "=" so the cleared (indeterminate) state applies no
+           filter condition at all, rather than always matching like OwnedOnly's ">=". -->
+      <Control>
+        <Name>FilterIsActive</Name>
+        <Type>BoolSearch</Type>
+        <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_IsActive#]</Caption>
+        <ConnectedColumnDefinition>course.[IsActive]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsIndeterminateAllowed>true</IsIndeterminateAllowed>
+      </Control>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewCourse</Name>
+        <Caption>[#OEXP_TrainingCatalog_DisplayDefinition.CourseList_New#]</Caption>
+        <Screen>Screen_OEXP_TrainingCatalogCourseEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_TrainingCatalogCourse</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>Title</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_TrainingCatalogCourseEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

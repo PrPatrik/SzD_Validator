@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+    <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes#]</Caption>
+    <DataDefinition>DataDefinitionOEXP_RecipeBoxRecipe</DataDefinition>
+    <ViewType>Table</ViewType>
+    <OutFilterColumn>RecipeID</OutFilterColumn>
+    <UniqueIDColumn>RecipeID</UniqueIDColumn>
+    <OrderBy direction="Asc">Title</OrderBy>
+    <Columns>
+        <Column name="RecipeID">
+            <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_RecipeID#]</Caption>
+            <Visible type="Constant" return="boolean" default="false">false</Visible>
+            <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+        </Column>
+        <Column name="Title">
+            <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_Title#]</Caption>
+            <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+        </Column>
+        <Column name="CategoryLabel">
+            <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_Category#]</Caption>
+            <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+        </Column>
+        <Column name="PrepMinutes">
+            <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_PrepMinutes#]</Caption>
+            <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+        </Column>
+        <Column name="CookMinutes">
+            <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_CookMinutes#]</Caption>
+            <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+        </Column>
+        <Column name="TotalMinutes">
+            <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_TotalMinutes#]</Caption>
+            <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+        </Column>
+        <Column name="Servings">
+            <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_Servings#]</Caption>
+            <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+        </Column>
+    </Columns>
+    <ControlPanel>
+        <Controls>
+            <Control>
+                <Name>Filter_Category</Name>
+                <Type>ComboSearch</Type>
+                <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_CategoryFilter#]</Caption>
+                <ComboDefinition>ComboDefinitionOEXP_RecipeBoxCategory</ComboDefinition>
+                <ConnectedColumnDefinition>[r].[Category]</ConnectedColumnDefinition>
+                <Operator>=</Operator>
+                <IsMultiSelect>false</IsMultiSelect>
+            </Control>
+            <Control>
+                <Name>New_Recipe</Name>
+                <Type>NewObjectButton</Type>
+                <Caption>[#OEXP_RecipeBox_DisplayDefinition.Recipes_New#]</Caption>
+                <Screen>ScreenOEXP_RecipeBoxRecipeEdit</Screen>
+                <ReferencedMinorMenu>MMOEXP_RecipeBox</ReferencedMinorMenu>
+                <BusinessObject>BusinessObjectOEXP_RecipeBoxRecipe</BusinessObject>
+            </Control>
+        </Controls>
+    </ControlPanel>
+    <Links>
+        <Link>
+            <ColumnName>Title</ColumnName>
+            <Type>Exists</Type>
+            <Screen>ScreenOEXP_RecipeBoxRecipeEdit</Screen>
+            <ReferencedMinorMenu>MMOEXP_RecipeBox</ReferencedMinorMenu>
+        </Link>
+    </Links>
+</DisplayDefinition>

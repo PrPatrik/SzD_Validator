@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_ParcelPoint_BusinessObject.Parcel#]</Caption>
+  <Guid>ad7d6ab0-fca5-4839-a3f0-0daaf265c418</Guid>
+  <DataTable>OEXP_ParcelPointParcel</DataTable>
+  <UniqueIDColumn>ParcelID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="ParcelID" />
+    <Field name="TrackingNumber" />
+    <Field name="RecipientName" />
+    <Field name="ReceivedOn" />
+    <Field name="WeightGrams" />
+    <Field name="WeightGramsInput" />
+    <Field name="Notes" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_ParcelPoint_BusinessObject.Parcel_Invalid#]"><![CDATA[
+DECLARE @WeightGramsRaw NVARCHAR(MAX) = N'[##Field.WeightGramsInput##]'
+DECLARE @WeightGrams INT
+IF DATALENGTH(@WeightGramsRaw) BETWEEN 2 AND 128
+    AND @WeightGramsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@WeightGramsRaw) = 2 * LEN(@WeightGramsRaw)
+    SET @WeightGrams = TRY_CONVERT(INT, @WeightGramsRaw)
+DECLARE @TrackingNumber NVARCHAR(MAX) = N'[##Field.TrackingNumber##]'
+DECLARE @RecipientName NVARCHAR(MAX) = N'[##Field.RecipientName##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@TrackingNumber)), N'') IS NULL OR DATALENGTH(@TrackingNumber) > 80
+    SET @Message = N'[#OEXP_ParcelPoint_BusinessObject.RequiredTrackingNumber#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@RecipientName)), N'') IS NULL OR DATALENGTH(@RecipientName) > 200
+    SET @Message = N'[#OEXP_ParcelPoint_BusinessObject.RequiredRecipientName#]'
+ELSE IF TRY_CONVERT(DATE, NULLIF(N'[##Field.ReceivedOn##]', N'')) IS NULL
+    SET @Message = N'[#OEXP_ParcelPoint_BusinessObject.RequiredReceivedOn#]'
+ELSE IF @WeightGrams IS NULL OR @WeightGrams NOT BETWEEN 1 AND 50000
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.WeightGrams##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.WeightGrams##]', N'')) <> @WeightGrams
+    SET @Message = N'[#OEXP_ParcelPoint_BusinessObject.InvalidWeightGrams#]'
+ELSE IF DATALENGTH(N'[##Field.Notes##]') > 1000
+    SET @Message = N'[#OEXP_ParcelPoint_BusinessObject.InvalidNotes#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

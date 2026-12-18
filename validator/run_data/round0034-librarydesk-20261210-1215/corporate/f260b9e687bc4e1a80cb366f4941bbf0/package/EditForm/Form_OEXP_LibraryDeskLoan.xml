@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_LibraryDesk_EditForm.Loan_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_LibraryDeskLoan</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_LibraryDeskLoanEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_BookID">
+      <Rules>
+        <!-- T-AC5: book selection is mandatory; '0' guards the lookup's empty-FK state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.BookID##]' == '' || '[##Field.BookID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_BookID</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Loan_Book#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC5: real QueryTextBox lookup against OEXP_LibraryDeskBook, grounded verbatim on
+               round-0003's proven live QueryTextBox grammar; the lookup DataDefinition is
+               restricted to Status='Available' books (T-AC7/T-AC8 defense in depth, the
+               engine-enforced gate being the BO's OnValidate above) -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_BookID</Name>
+          <BindingName>BookID</BindingName>
+          <Screen>Screen_OEXP_LibraryDeskBookQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_LibraryDeskBookQTB</DataDefinition>
+          <KeyColumnDefinition>book.BookID</KeyColumnDefinition>
+          <ValueColumn>Title</ValueColumn>
+          <Width>280</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ReaderName">
+      <Rules>
+        <!-- T-AC5: reject empty or whitespace-only reader name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ReaderName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ReaderName</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Loan_ReaderName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ReaderName</Name>
+          <BindingName>ReaderName</BindingName>
+          <MaxLength>100</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LoanedOn">
+      <Rules>
+        <!-- T-AC4: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.LoanedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_LoanedOn</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Loan_LoanedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_LoanedOn</Name>
+          <BindingName>LoanedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DueOn">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.DueOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_DueOn</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Loan_DueOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_DueOn</Name>
+          <BindingName>DueOn</BindingName>
+          <!-- T-AC6: cross-field date-order check. Grounded verbatim on round-0002's real corpus
+               ValidateRule grammar: type="SQL" return="string", the returned string itself IS
+               the shown message (empty = valid) -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @LoanedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.LoanedOn##]', N''))
+DECLARE @DueOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.DueOn##]', N''))
+SELECT CASE WHEN @LoanedOn IS NOT NULL AND @DueOn IS NOT NULL AND @DueOn < @LoanedOn
+    THEN N'[#OEXP_LibraryDesk_BusinessObject.InvalidDueOn#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ReturnedOn">
+      <!-- Spec: ReturnedOn is read-only on this form; only the Visszavetel/Return action
+           (BusinessObject_OEXP_LibraryDeskReturn's trigger) ever writes it -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ReturnedOn</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Loan_ReturnedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ReturnedOn</Name>
+          <BindingName>ReturnedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LoanID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_LoanID</Name>
+          <BindingName>LoanID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Loan_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Loan_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

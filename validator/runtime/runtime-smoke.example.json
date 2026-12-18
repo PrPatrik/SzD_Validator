@@ -1,0 +1,27 @@
+{
+  "format_version": "1",
+  "id": "SMOKE-001",
+  "criterion_id": "AC-001",
+  "target_id": "isolated-sandbox",
+  "specification": {
+    "id": "SPEC-001",
+    "version": "1",
+    "file": "specification.md",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "screen": {
+    "path": "MM_Test/Screen_Test",
+    "ready_selector": "#replace-with-unique-screen-marker"
+  },
+  "record": {
+    "schema_name": "dbo",
+    "table": "TestEntity",
+    "key_column": "Id",
+    "record_id": 1,
+    "expected": {
+      "Name": {"type": "string", "value": "Expected name"},
+      "Amount": {"type": "decimal", "value": "12.50"},
+      "Active": {"type": "boolean", "value": "true"}
+    }
+  }
+}

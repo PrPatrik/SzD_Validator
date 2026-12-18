@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_TripPlanner_BusinessObject',N'OEXP_TripPlanner_Component',N'OEXP_TripPlanner_DisplayDefinition',N'OEXP_TripPlanner_EditForm',N'OEXP_TripPlanner_Enum',N'OEXP_TripPlanner_MM',N'OEXP_TripPlanner_Screen');

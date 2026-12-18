@@ -1,0 +1,199 @@
+{
+  "target": "betanulo-new-test",
+  "lock": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock",
+  "locked": false,
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_AudioWorkshopEpisode.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_AudioWorkshopSegment.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_AudioWorkshopEpisode.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_AudioWorkshopSegmentType.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AudioWorkshopEpisodeEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AudioWorkshopEpisodeList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AudioWorkshopRundownEpisode.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AudioWorkshopRundownSegment.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AudioWorkshopSegmentEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AudioWorkshopSegmentList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AudioWorkshopEpisodeEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AudioWorkshopEpisodeList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AudioWorkshopRundownEpisode.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AudioWorkshopRundownSegment.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AudioWorkshopSegmentEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AudioWorkshopSegmentList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_AudioWorkshopEpisodeList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_AudioWorkshopRundownEpisode.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_AudioWorkshopRundownSegment.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_AudioWorkshopSegmentList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_AudioWorkshopEpisode.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_AudioWorkshopSegment.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_AudioWorkshop.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_AudioWorkshop.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_AudioWorkshopEpisodeEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_AudioWorkshopEpisodeList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_AudioWorkshopRundown.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_AudioWorkshopSegmentEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_AudioWorkshopSegmentList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    }
+  ],
+  "sql_attempts": 3,
+  "sql_restored": [
+    2,
+    1,
+    0
+  ],
+  "sql_restore_order": [],
+  "scripts": [
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-0.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-1.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-2.sql"
+  ],
+  "sql_uncertain": false,
+  "recovery_required": false,
+  "recovery_reason": null,
+  "run_id": "04538e8d8399405b87f65efe01eb7157",
+  "manifest_sha256": "d2fcf8f3d754a6615f0f4fc3009198223790f90719001464888600ff011c7af8",
+  "release_pending": true
+}

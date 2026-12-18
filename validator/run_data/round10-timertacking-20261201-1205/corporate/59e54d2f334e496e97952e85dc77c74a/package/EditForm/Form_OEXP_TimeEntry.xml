@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+    <Caption>[#OEXP_EditForm.TimeEntry_Caption#]</Caption>
+    <BusinessObject>BusinessObject_OEXP_TimeEntry</BusinessObject>
+    <DataDefinition>DataDefinition_OEXP_TimeEntry</DataDefinition>
+    <ControlGroups>
+        <ControlGroup name="CG_EmployeeLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Employee</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Employee#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Employee">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+                <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>QueryTextBox</Type>
+                    <Name>QueryTextBox_Employee</Name>
+                    <BindingName>EmployeeID</BindingName>
+                    <Screen>Screen_OEXP_Employee</Screen>
+                    <DataDefinition>DataDefinition_OEXP_Employee</DataDefinition>
+                    <KeyColumnDefinition>[e].[EmployeeID]</KeyColumnDefinition>
+                    <ValueColumn>Name</ValueColumn>
+                    <DefaultValue type="SQL" return="int" default=""><![CDATA[
+SELECT [EmployeeID] FROM [dbo].[OEXP_Employee]
+WHERE [UserID] = [##Session.UserID##] AND [Deleted] = 0
+                    ]]></DefaultValue>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_WeekLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_WeekStartDate</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Week#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Week">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+                <Readonly type="Simple" return="boolean" default="true">'[##Field.Status##]' != 'Piszkozat'</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Date</Type>
+                    <Name>Date_WeekStartDate</Name>
+                    <BindingName>WeekStartDate</BindingName>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_HoursLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_TotalHours</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Hours#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Hours">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+                <Readonly type="Simple" return="boolean" default="true">'[##Field.Status##]' != 'Piszkozat'</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_TotalHours</Name>
+                    <BindingName>TotalHours</BindingName>
+                    <Precision type="Constant" return="int" default="2">2</Precision>
+                    <IsMultiline>false</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_NoteLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Note</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Note#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Note">
+            <Rules>
+                <Readonly type="Simple" return="boolean" default="true">'[##Field.Status##]' != 'Piszkozat'</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Note</Name>
+                    <BindingName>Note</BindingName>
+                    <IsMultiline useHTMLEditor="None">true</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_RejectionLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_RejectionNote</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Rejection#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Rejection">
+            <Rules>
+                <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_RejectionNote</Name>
+                    <BindingName>RejectionNote</BindingName>
+                    <IsMultiline useHTMLEditor="None">true</IsMultiline>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_StatusLabel">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Status</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Status#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Status">
+            <Rules>
+                <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>ComboBox</Type>
+                    <Name>ComboBox_Status</Name>
+                    <BindingName>Status</BindingName>
+                    <ComboDefinition>ComboDefinition_OEXP_TimeEntryStatus</ComboDefinition>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Save">
+            <Rules>
+                <Visible type="Simple" return="boolean" default="false">'[##Field.Status##]' == 'Piszkozat'</Visible>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>SaveButton</Type>
+                    <Name>Save</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Save#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Close">
+            <Controls>
+                <Control>
+                    <Type>CancelButton</Type>
+                    <Name>Cancel</Name>
+                    <Caption>[#OEXP_EditForm.TimeEntry_Cancel#]</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+    </ControlGroups>
+</Form>

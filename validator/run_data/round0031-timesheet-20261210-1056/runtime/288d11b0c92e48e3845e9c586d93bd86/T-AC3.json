@@ -1,0 +1,32 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 5,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_85adfbb2|p",
+        "HourBudget": 100,
+        "HourBudgetInput": "100",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "HourBudget",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "HourBudget",
+      "record_id": 5,
+      "committed_unchanged": true
+    }
+  ]
+}

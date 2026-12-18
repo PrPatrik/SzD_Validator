@@ -1,0 +1,329 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_MeterReading_EditForm.Read_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_MeterReadingRead</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_MeterReadingReadEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_PreviousValueInput">
+      <Rules>
+        <!-- T-AC3: '0' is a non-empty string, so PreviousValue=0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PreviousValueInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PreviousValueInput</Name>
+          <Caption>[#OEXP_MeterReading_EditForm.Read_PreviousValue#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PreviousValueInput</Name>
+          <BindingName>PreviousValueInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC6: digits only, 0..99999999, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PreviousValueInput##]'
+DECLARE @PreviousValue INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PreviousValue = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @PreviousValue IS NULL OR @PreviousValue NOT BETWEEN 0 AND 99999999
+    THEN N'[#OEXP_MeterReading_BusinessObject.InvalidPreviousValue#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CurrentValueInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CurrentValueInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CurrentValueInput</Name>
+          <Caption>[#OEXP_MeterReading_EditForm.Read_CurrentValue#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CurrentValueInput</Name>
+          <BindingName>CurrentValueInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC6/T-AC9-T-AC12: digits only, 0..99999999, and >= PreviousValue -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @CurrentRaw NVARCHAR(MAX) = N'[##Field.CurrentValueInput##]'
+DECLARE @CurrentValue INT
+IF DATALENGTH(@CurrentRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CurrentRaw) = 2 * LEN(@CurrentRaw)
+    AND @CurrentRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @CurrentValue = TRY_CONVERT(INT, @CurrentRaw)
+DECLARE @PreviousRaw NVARCHAR(MAX) = N'[##Field.PreviousValueInput##]'
+DECLARE @PreviousValue INT
+IF DATALENGTH(@PreviousRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PreviousRaw) = 2 * LEN(@PreviousRaw)
+    AND @PreviousRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PreviousValue = TRY_CONVERT(INT, @PreviousRaw)
+SELECT CASE
+    WHEN @CurrentValue IS NULL OR @CurrentValue NOT BETWEEN 0 AND 99999999
+        THEN N'[#OEXP_MeterReading_BusinessObject.InvalidCurrentValue#]'
+    WHEN @PreviousValue IS NOT NULL AND @CurrentValue < @PreviousValue
+        THEN N'[#OEXP_MeterReading_BusinessObject.InvalidOrder#]'
+    ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_UnitPriceInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.UnitPriceInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_UnitPriceInput</Name>
+          <Caption>[#OEXP_MeterReading_EditForm.Read_UnitPrice#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_UnitPriceInput</Name>
+          <BindingName>UnitPriceInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC7: 0..99999.9999, at most 4 decimals, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,4)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 4)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,4), @Normalized)
+SELECT CASE WHEN @UnitPrice IS NULL OR @UnitPrice NOT BETWEEN 0 AND 99999.9999
+    THEN N'[#OEXP_MeterReading_BusinessObject.InvalidUnitPrice#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PreviousValue">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PreviousValue</Name>
+          <BindingName>PreviousValue</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PreviousValueInput##]'
+DECLARE @PreviousValue INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PreviousValue = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @PreviousValue BETWEEN 0 AND 99999999 THEN @PreviousValue END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CurrentValue">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CurrentValue</Name>
+          <BindingName>CurrentValue</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.CurrentValueInput##]'
+DECLARE @CurrentValue INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @CurrentValue = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @CurrentValue BETWEEN 0 AND 99999999 THEN @CurrentValue END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_UnitPrice">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_UnitPrice</Name>
+          <BindingName>UnitPrice</BindingName>
+          <Precision>4</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,4)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 4)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,4), @Normalized)
+SELECT CASE WHEN @UnitPrice BETWEEN 0 AND 99999.9999 THEN @UnitPrice END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Consumption">
+      <!-- Derived value: visible, read-only; the server-saved value is the oracle, per spec -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Consumption</Name>
+          <Caption>[#OEXP_MeterReading_EditForm.Read_Consumption#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Consumption</Name>
+          <BindingName>Consumption</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @PreviousRaw NVARCHAR(MAX) = N'[##Field.PreviousValueInput##]'
+DECLARE @PreviousValue INT
+IF DATALENGTH(@PreviousRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PreviousRaw) = 2 * LEN(@PreviousRaw)
+    AND @PreviousRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PreviousValue = TRY_CONVERT(INT, @PreviousRaw)
+DECLARE @CurrentRaw NVARCHAR(MAX) = N'[##Field.CurrentValueInput##]'
+DECLARE @CurrentValue INT
+IF DATALENGTH(@CurrentRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CurrentRaw) = 2 * LEN(@CurrentRaw)
+    AND @CurrentRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @CurrentValue = TRY_CONVERT(INT, @CurrentRaw)
+SELECT CASE WHEN @PreviousValue IS NOT NULL AND @CurrentValue IS NOT NULL AND @CurrentValue >= @PreviousValue
+    THEN @CurrentValue - @PreviousValue END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Cost">
+      <!-- Derived value: visible, read-only; the server-saved value is the oracle, per spec -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Cost</Name>
+          <Caption>[#OEXP_MeterReading_EditForm.Read_Cost#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Cost</Name>
+          <BindingName>Cost</BindingName>
+          <Precision>4</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @PreviousRaw NVARCHAR(MAX) = N'[##Field.PreviousValueInput##]'
+DECLARE @PreviousValue INT
+IF DATALENGTH(@PreviousRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PreviousRaw) = 2 * LEN(@PreviousRaw)
+    AND @PreviousRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PreviousValue = TRY_CONVERT(INT, @PreviousRaw)
+DECLARE @CurrentRaw NVARCHAR(MAX) = N'[##Field.CurrentValueInput##]'
+DECLARE @CurrentValue INT
+IF DATALENGTH(@CurrentRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CurrentRaw) = 2 * LEN(@CurrentRaw)
+    AND @CurrentRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @CurrentValue = TRY_CONVERT(INT, @CurrentRaw)
+DECLARE @Consumption INT = CASE WHEN @PreviousValue IS NOT NULL AND @CurrentValue IS NOT NULL AND @CurrentValue >= @PreviousValue
+    THEN @CurrentValue - @PreviousValue END
+DECLARE @UnitPriceRaw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @UnitPriceNormalized NVARCHAR(MAX) = REPLACE(@UnitPriceRaw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,4)
+IF @UnitPriceRaw IS NOT NULL
+    AND DATALENGTH(@UnitPriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@UnitPriceRaw) = 2 * LEN(@UnitPriceRaw)
+    AND @UnitPriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@UnitPriceNormalized) - LEN(REPLACE(@UnitPriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @UnitPriceNormalized) = 0
+        OR LEN(@UnitPriceNormalized) - CHARINDEX(N'.', @UnitPriceNormalized) BETWEEN 1 AND 4)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,4), @UnitPriceNormalized)
+SELECT CASE WHEN @Consumption IS NOT NULL AND @UnitPrice IS NOT NULL
+    THEN CONVERT(DECIMAL(18,4), ROUND(@Consumption * @UnitPrice, 4)) END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ReadID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ReadID</Name>
+          <BindingName>ReadID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_MeterReading_EditForm.Read_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_MeterReading_EditForm.Read_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

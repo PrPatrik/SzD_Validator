@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Intro">[#OEXP_AudioWorkshop_Enum.Intro#]</Value>
+      <Value key="Discussion">[#OEXP_AudioWorkshop_Enum.Discussion#]</Value>
+      <Value key="Music">[#OEXP_AudioWorkshop_Enum.Music#]</Value>
+      <Value key="Outro">[#OEXP_AudioWorkshop_Enum.Outro#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

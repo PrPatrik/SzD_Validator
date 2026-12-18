@@ -1,0 +1,24 @@
+{
+  "id": "T-AC11",
+  "criterion_id": "T-AC11",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 32,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_9a89da21|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_9a89da21|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    }
+  ]
+}

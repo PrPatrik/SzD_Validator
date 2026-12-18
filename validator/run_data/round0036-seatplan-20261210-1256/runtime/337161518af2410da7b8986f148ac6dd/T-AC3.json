@@ -1,0 +1,33 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 5,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_0e9a97e0|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Seats",
+      "record_id": 5,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Seats",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

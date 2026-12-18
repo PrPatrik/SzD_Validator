@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect><![CDATA[
+    FROM OEXP_LibraryDeskLoan loan WITH(NOLOCK)
+    INNER JOIN OEXP_LibraryDeskBook book WITH(NOLOCK) ON book.BookID = loan.BookID AND book.Deleted=0
+    WHERE loan.Deleted=0 AND loan.ReturnedOn IS NULL AND 1=1
+	]]></SqlSelect>
+  <Columns>
+    <Column name="LoanID">
+      <Definition>loan.LoanID</Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="LoanLabel">
+      <Definition>loan.ReaderName + N' - ' + book.Title</Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

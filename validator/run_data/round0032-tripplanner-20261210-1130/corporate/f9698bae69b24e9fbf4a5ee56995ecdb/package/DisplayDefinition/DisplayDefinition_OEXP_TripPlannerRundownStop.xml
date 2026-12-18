@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownStop_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TripPlannerRundownStop</DataDefinition>
+  <UniqueIDColumn>StopID</UniqueIDColumn>
+  <OutFilterColumn>StopID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">Position</By>
+    <By direction="Asc">StopID</By>
+  </Order>
+  <Columns>
+    <Column name="Position">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownStop_Position#]</Caption>
+    </Column>
+    <Column name="PlaceName">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownStop_PlaceName#]</Caption>
+    </Column>
+    <Column name="Nights">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownStop_Nights#]</Caption>
+    </Column>
+    <Column name="Cost">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownStop_Cost#]</Caption>
+    </Column>
+    <Column name="TransportLabel">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownStop_Transport#]</Caption>
+    </Column>
+    <Column name="StopID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="TripID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- Grounded verbatim on round-0018's hidden master-context filter pattern -->
+      <Control>
+        <Type>TextSearch</Type>
+        <Name>FilterTripContext</Name>
+        <Caption>[#OEXP_TripPlanner_DisplayDefinition.RundownStop_FilterTripContext#]</Caption>
+        <ConnectedColumnDefinition>stop.[TripID]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <DefaultValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_TripPlannerRundownTrip_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></DefaultValue>
+        <ComputedValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_TripPlannerRundownTrip_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></ComputedValue>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

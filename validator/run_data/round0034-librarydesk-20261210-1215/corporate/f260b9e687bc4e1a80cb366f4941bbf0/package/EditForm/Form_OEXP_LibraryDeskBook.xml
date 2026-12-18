@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_LibraryDesk_EditForm.Book_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_LibraryDeskBook</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_LibraryDeskBookEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_Title">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only title -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Title##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Title</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Book_Title#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Title</Name>
+          <BindingName>Title</BindingName>
+          <MaxLength>200</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Author">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only author -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Author##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Author</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Book_Author#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Author</Name>
+          <BindingName>Author</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Status">
+      <!-- T-AC13: Status is visible but not editable on the form; only the Loan/Return
+           triggers change it -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Status</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Book_Status#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Status</Name>
+          <BindingName>Status</BindingName>
+          <ComboDefinition>Combo_OEXP_LibraryDeskStatus</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_BookID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_BookID</Name>
+          <BindingName>BookID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Book_Save#]</Caption>
+        </Control>
+        <!-- T-AC14/T-AC15: real, clickable DeleteButton; the engine-enforced protection is the
+             BusinessObject's <Rights><Delete> rule (see BusinessObject_OEXP_LibraryDeskBook.xml
+             for the grounding caveat on its live effectiveness) -->
+        <Control>
+          <Type>DeleteButton</Type>
+          <Name>Del</Name>
+          <Caption>[#EditFormPanel.DeleteButton#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Book_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

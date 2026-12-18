@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T-AC1",
+    "status": "PASS",
+    "message": "Observed UI behavior with committed SQL readback."
+  },
+  {
+    "id": "T-AC2",
+    "status": "PASS",
+    "message": "Observed UI behavior with committed SQL readback."
+  },
+  {
+    "id": "T-AC3",
+    "status": "PASS",
+    "message": "Observed UI behavior with committed SQL readback."
+  },
+  {
+    "id": "T-AC4",
+    "status": "BLOCKED",
+    "message": "Complete UI acceptance not established."
+  },
+  {
+    "id": "T-AC5",
+    "status": "BLOCKED",
+    "message": "Complete UI acceptance not established."
+  },
+  {
+    "id": "T-AC6",
+    "status": "BLOCKED",
+    "message": "Complete UI acceptance not established."
+  },
+  {
+    "id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Complete UI acceptance not established."
+  },
+  {
+    "id": "T-AC8",
+    "status": "FAIL",
+    "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+  },
+  {
+    "id": "T-AC9",
+    "status": "BLOCKED",
+    "message": "Complete UI acceptance not established."
+  },
+  {
+    "id": "T-AC10",
+    "status": "FAIL",
+    "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+  },
+  {
+    "id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "SQL guard/query passed; corresponding full UI acceptance remains unverified."
+  },
+  {
+    "id": "T-AC12",
+    "status": "FAIL",
+    "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+  },
+  {
+    "id": "T-AC13",
+    "status": "FAIL",
+    "message": "Candidate SQL workflow path failed; inspect sql-integration.json. UI acceptance is separate."
+  },
+  {
+    "id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "SQL guard/query passed; corresponding full UI acceptance remains unverified."
+  },
+  {
+    "id": "ID-AC1",
+    "status": "BLOCKED",
+    "message": "Complete UI acceptance not established."
+  },
+  {
+    "id": "ID-AC2",
+    "status": "BLOCKED",
+    "message": "SQL guard/query passed; corresponding full UI acceptance remains unverified."
+  }
+]

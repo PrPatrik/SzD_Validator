@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <ParentBusinessObject />
+    <Caption>Asset category</Caption>
+    <DataTable>OEXP_AssetCategory</DataTable>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <Fields>
+        <Field name="Id" />
+        <Field name="Name" />
+        <Field name="ColorCode" />
+        <Field name="CreatedAt" />
+        <Field name="UpdatedAt" />
+        <Field name="Deleted">
+            <DefaultValue type="Constant" return="int" default="">0</DefaultValue>
+        </Field>
+    </Fields>
+</BusinessObject>

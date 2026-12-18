@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_MeterReading_DisplayDefinition.ReadList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_MeterReadingReadList</DataDefinition>
+  <UniqueIDColumn>ReadID</UniqueIDColumn>
+  <OutFilterColumn>ReadID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">ReadID</By>
+  </Order>
+  <Columns>
+    <Column name="PreviousValue">
+      <Caption>[#OEXP_MeterReading_DisplayDefinition.ReadList_PreviousValue#]</Caption>
+    </Column>
+    <Column name="CurrentValue">
+      <Caption>[#OEXP_MeterReading_DisplayDefinition.ReadList_CurrentValue#]</Caption>
+    </Column>
+    <Column name="UnitPrice">
+      <Caption>[#OEXP_MeterReading_DisplayDefinition.ReadList_UnitPrice#]</Caption>
+    </Column>
+    <Column name="Consumption">
+      <Caption>[#OEXP_MeterReading_DisplayDefinition.ReadList_Consumption#]</Caption>
+    </Column>
+    <Column name="Cost">
+      <Caption>[#OEXP_MeterReading_DisplayDefinition.ReadList_Cost#]</Caption>
+    </Column>
+    <Column name="ReadID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="PreviousValue">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewRead</Name>
+        <Caption>[#OEXP_MeterReading_DisplayDefinition.ReadList_New#]</Caption>
+        <Screen>Screen_OEXP_MeterReadingReadEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_MeterReadingRead</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>PreviousValue</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_MeterReadingReadEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

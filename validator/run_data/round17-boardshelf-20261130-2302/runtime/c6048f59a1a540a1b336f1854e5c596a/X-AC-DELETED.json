@@ -1,0 +1,25 @@
+{
+  "id": "X-AC-DELETED",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "game",
+      "sql_record": {
+        "GameID": 36,
+        "Name": "s4_d8692ac8964a402ca476454d69546c50_f59bb6c5|game",
+        "Category": "Family",
+        "MinPlayers": 2,
+        "MinPlayersInput": "2",
+        "MaxPlayers": 4,
+        "MaxPlayersInput": "4",
+        "DurationMinutes": 30,
+        "DurationMinutesInput": "30",
+        "Owned": false,
+        "Notes": null,
+        "Deleted": 0
+      }
+    }
+  ]
+}

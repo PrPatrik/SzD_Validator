@@ -1,0 +1,13 @@
+{
+  "id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "MinPlayers",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

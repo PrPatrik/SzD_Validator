@@ -1,0 +1,89 @@
+{
+  "target": "betanulo-new-test",
+  "lock": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock",
+  "locked": false,
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObjectOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/ComboDefinitionOEXP_RecipeBoxCategory.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/ComponentOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/ComponentOEXP_RecipeBoxRecipeEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinitionOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinitionOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/FormOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MMOEXP_RecipeBox.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/ProfileOEXP_RecipeBox.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/ScreenOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/ScreenOEXP_RecipeBoxRecipeEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    }
+  ],
+  "sql_attempts": 2,
+  "sql_restored": [
+    1,
+    0
+  ],
+  "sql_restore_order": [],
+  "scripts": [
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-0.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-1.sql"
+  ],
+  "sql_uncertain": false,
+  "recovery_required": false,
+  "recovery_reason": null,
+  "run_id": "a528d614b6b142cba2abd714c9282460",
+  "manifest_sha256": "8466623295292ad03ab331df0df57cd68632a8be39f48d8d07ea25214c09c1d2",
+  "release_pending": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "T-AC15",
+  "criterion_id": "T-AC15",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "Liters",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 48,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "27000.00",
+        "TotalPriceInput": "27000.00",
+        "UnitPrice": "600.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Liters",
+      "record_id": 48,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "TotalPrice",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 50,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "27000.00",
+        "TotalPriceInput": "27000.00",
+        "UnitPrice": "600.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "TotalPrice",
+      "record_id": 50,
+      "committed_unchanged": true
+    }
+  ]
+}

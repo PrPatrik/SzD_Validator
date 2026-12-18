@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <ParentBusinessObject />
+    <Caption>Asset category</Caption>
+    <Guid>91cdfd1c-097e-421e-8ac3-264088be4c76</Guid>
+    <DataTable>OEXP_AssetCategory</DataTable>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <Fields>
+        <Field name="Id" />
+        <Field name="Name" />
+        <Field name="ColorCode" />
+        <Field name="CreatedAt" />
+        <Field name="UpdatedAt" />
+    </Fields>
+</BusinessObject>

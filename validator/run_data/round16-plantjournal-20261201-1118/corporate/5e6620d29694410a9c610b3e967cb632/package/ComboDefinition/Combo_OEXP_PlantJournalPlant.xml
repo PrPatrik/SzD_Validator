@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+<SourceType>Database</SourceType><Source><Database>
+<SelectionString><![CDATA[
+SELECT plant.[PlantID] AS [ID],
+    plant.[Name] + CASE WHEN NULLIF(plant.[Location], N'') IS NULL THEN N'' ELSE N' (' + plant.[Location] + N')' END AS [Value]
+FROM [dbo].[OEXP_PlantJournalPlant] AS plant
+WHERE plant.[Deleted] = 0 AND 1=1
+ORDER BY plant.[Name], plant.[Location], plant.[PlantID]
+]]></SelectionString>
+<KeyColumn>ID</KeyColumn><ValueColumn>Value</ValueColumn><KeyColumnDefinition>plant.[PlantID]</KeyColumnDefinition>
+</Database></Source>
+</ComboDefinition>

@@ -1,0 +1,107 @@
+{
+  "id": "T-AC16",
+  "criterion_id": "T-AC16",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['ItemCode', 'ItemName', 'MinStock', 'CurrentStock', 'NeedsReorder'], observed ['ItemCode', 'ItemName', 'MinStock', 'CurrentStock', 'NeedsReorder', 'ItemID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 17,
+        "ItemCode": "def9531d252a",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_85c94c81|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": 0,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "independent_sql_oracle",
+      "row": {
+        "CurrentStock": 0,
+        "NeedsReorder": true
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "ItemCode",
+        "ItemName",
+        "MinStock",
+        "CurrentStock",
+        "NeedsReorder"
+      ],
+      "observed": [
+        "ItemCode",
+        "ItemName",
+        "MinStock",
+        "CurrentStock",
+        "NeedsReorder",
+        "ItemID"
+      ],
+      "defined": [
+        "ItemCode",
+        "ItemName",
+        "MinStock",
+        "CurrentStock",
+        "NeedsReorder",
+        "ItemID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "ItemCode",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ItemName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "MinStock",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "CurrentStock",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "NeedsReorder",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ItemID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

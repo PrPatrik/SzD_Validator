@@ -1,0 +1,1080 @@
+[
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 0.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 0.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 0.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 0.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 0.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 0.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_TripPlannerTripList",
+    "rows": [
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": 0.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 0.0,
+        "TripID": 6
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": 50000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 50000.0,
+        "TripID": 1
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": 100000.0,
+        "StopCount": 3,
+        "TotalNights": 6,
+        "TotalCost": 80000.5,
+        "RemainingBudget": 19999.5,
+        "TripID": 2
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": 10000.0,
+        "StopCount": 1,
+        "TotalNights": 3,
+        "TotalCost": 12000.0,
+        "RemainingBudget": -2000.0,
+        "TripID": 3
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 5
+      },
+      {
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_e043faaf|t",
+        "Budget": 100000.0,
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": 0.0,
+        "RemainingBudget": 100000.0,
+        "TripID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  }
+]

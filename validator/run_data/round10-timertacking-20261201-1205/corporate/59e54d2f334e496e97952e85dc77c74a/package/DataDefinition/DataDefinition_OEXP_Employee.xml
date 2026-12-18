@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+    <SqlSelect><![CDATA[
+FROM [dbo].[OEXP_Employee] AS [e]
+LEFT JOIN [dbo].[OEXP_Employee] AS [manager] ON [manager].[EmployeeID] = [e].[ManagerID]
+WHERE [e].[Deleted] = 0 AND 1=1
+    ]]></SqlSelect>
+    <Columns>
+        <Column name="EmployeeID">
+            <Definition>[e].[EmployeeID]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+            <OutFilter>
+                <Alias>OEXP_Employee_ID</Alias>
+                <Type>Out</Type>
+            </OutFilter>
+        </Column>
+        <Column name="UserID">
+            <Definition>[e].[UserID]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+        </Column>
+        <Column name="Name">
+            <Definition>[e].[Name]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+        </Column>
+        <Column name="Email">
+            <Definition>[e].[Email]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+        </Column>
+        <Column name="Department">
+            <Definition>[e].[Department]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+        </Column>
+        <Column name="ManagerID">
+            <Definition>[e].[ManagerID]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+        </Column>
+        <Column name="ManagerName">
+            <Definition>[manager].[Name] AS [ManagerName]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+        </Column>
+        <Column name="WeeklyTargetHours">
+            <Definition>[e].[WeeklyTargetHours]</Definition>
+            <IdColumn>EmployeeID</IdColumn>
+        </Column>
+    </Columns>
+    <InFilters>
+        <InFilter>
+            <Alias>OEXP_Employee_ID</Alias>
+            <ConnectedColumnDefinition>[e].[EmployeeID]</ConnectedColumnDefinition>
+        </InFilter>
+    </InFilters>
+</DataDefinition>

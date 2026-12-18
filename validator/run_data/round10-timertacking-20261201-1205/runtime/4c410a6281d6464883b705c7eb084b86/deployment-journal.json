@@ -1,0 +1,169 @@
+{
+  "target": "betanulo-new-test",
+  "lock": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock",
+  "locked": false,
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/ComboDefinition_OEXP_TimeEntryStatus.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_ApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_EmployeeEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_WeeklyTimesheet.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TimeEntryApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TimeEntryApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_ApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_EmployeeEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_WeeklyTimesheet.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    }
+  ],
+  "sql_attempts": 7,
+  "sql_restored": [
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "sql_restore_order": [],
+  "scripts": [
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-0.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-1.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-2.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-3.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-4.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-5.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-6.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-0.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-1.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-2.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-3.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-4.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-5.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-6.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-7.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-8.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/workflow-9.sql"
+  ],
+  "sql_uncertain": false,
+  "recovery_required": false,
+  "recovery_reason": null,
+  "run_id": "ee582321d056477b990e12359a31e9e4",
+  "manifest_sha256": "62269709819b07f5322e975e37f95bbae424b1294ec71dd8c01cacd94dc25e75",
+  "release_pending": true
+}

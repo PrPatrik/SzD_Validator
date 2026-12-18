@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "phase": "approved_operator_draft_recovery",
+  "restore": "PASS",
+  "cases": [],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "full_acceptance": false,
+  "approved_run_id": "5fc10131cdf946a988cd182b99d149ff",
+  "approved_evidence_sha256": "5a1990c8995f572df6467dcbbaa39e4f5c450e27af9e9c5ee16876d16850623a",
+  "package_hash": "20dd9ce38f4d516acceda9698be89474165fff488266728a3e38628885c9652e",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "operator_provenance": "SQL audit and pre-write snapshot; not native acceptance or response identity",
+  "operator_statement_sha256": "ba9ba40b5b2a26261c7f5eae2cc53faafa4e1c5c6f05a443c10fbab31e44222b",
+  "operator_cleanup": {
+    "removed_draft": 1,
+    "remaining_return_rows": 0
+  },
+  "other_business_tables_unchanged": true,
+  "fixture_cleanup_verified": true,
+  "deployment_performed": true,
+  "lock_retained": false,
+  "business_writes_attempted": true,
+  "protected_inputs_and_original_business_report_unchanged": true,
+  "sql_uncertain": false,
+  "recovery_required": false,
+  "sql_restored": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "xml_restored_count": 36
+}

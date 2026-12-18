@@ -1,0 +1,29 @@
+{
+  "id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "plant",
+      "sql_record": {
+        "PlantID": 4,
+        "Name": "s4_72d9fb68ac574deda81a1fb99d6c080f_fd9dc9e8|plant",
+        "Variety": null,
+        "Location": "Nappali",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "plant",
+      "sql_record": {
+        "PlantID": 4,
+        "Name": "s4_72d9fb68ac574deda81a1fb99d6c080f_fd9dc9e8|plant",
+        "Variety": null,
+        "Location": "Konyha",
+        "Deleted": 0
+      }
+    }
+  ]
+}

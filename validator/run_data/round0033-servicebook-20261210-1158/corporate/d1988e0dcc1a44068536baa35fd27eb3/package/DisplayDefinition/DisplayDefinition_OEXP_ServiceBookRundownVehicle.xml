@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_ServiceBookRundownVehicle</DataDefinition>
+  <UniqueIDColumn>VehicleID</UniqueIDColumn>
+  <OutFilterColumn>VehicleID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">Plate</By>
+    <By direction="Asc">VehicleID</By>
+  </Order>
+  <Columns>
+    <Column name="Plate">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_Plate#]</Caption>
+    </Column>
+    <Column name="Model">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_Model#]</Caption>
+    </Column>
+    <Column name="ManufactureYear">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_ManufactureYear#]</Caption>
+    </Column>
+    <Column name="OdometerKm">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_OdometerKm#]</Caption>
+    </Column>
+    <Column name="ServiceCount">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_ServiceCount#]</Caption>
+    </Column>
+    <Column name="TotalServiceCost">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_TotalServiceCost#]</Caption>
+    </Column>
+    <Column name="LastServiceOn">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_LastServiceOn#]</Caption>
+    </Column>
+    <Column name="MaxServiceKm">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RundownVehicle_MaxServiceKm#]</Caption>
+    </Column>
+    <Column name="VehicleID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls></Controls>
+  </ControlPanel>
+</DisplayDefinition>

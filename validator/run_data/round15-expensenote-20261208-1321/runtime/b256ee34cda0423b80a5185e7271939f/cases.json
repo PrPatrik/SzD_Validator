@@ -1,0 +1,137 @@
+[
+  {
+    "id": "T-AC1",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC2",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC3",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC4",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC5",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC6",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC7",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC8",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC9",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC10",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC11",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC12",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC13",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC14",
+    "status": "FAIL",
+    "message": "Acceptance assertion failed."
+  },
+  {
+    "id": "T-AC15",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC16",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC17",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC18",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC19",
+    "status": "FAIL",
+    "message": "Acceptance assertion failed."
+  },
+  {
+    "id": "T-AC20",
+    "status": "BLOCKED",
+    "message": "Native binding or prerequisite fixture is unavailable."
+  },
+  {
+    "id": "T-AC21",
+    "status": "BLOCKED",
+    "message": "Native binding or prerequisite fixture is unavailable."
+  },
+  {
+    "id": "T-AC22",
+    "status": "BLOCKED",
+    "message": "Native binding or prerequisite fixture is unavailable."
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "X-AC-DELETED",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "X-AC-FORMAT",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "X-AC-NET-EDIT",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "X-AC-DATES",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  }
+]

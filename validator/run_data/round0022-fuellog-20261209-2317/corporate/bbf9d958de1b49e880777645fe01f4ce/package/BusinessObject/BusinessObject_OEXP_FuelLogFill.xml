@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_FuelLog_BusinessObject.Fill#]</Caption>
+  <Guid>2725b574-bd9c-4f2a-841b-f07f7355378e</Guid>
+  <DataTable>OEXP_FuelLogFill</DataTable>
+  <UniqueIDColumn>FillID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="FillID" />
+    <Field name="FilledOn">
+      <!-- T-AC2: new records default to today -->
+      <DefaultValue type="Constant" return="datetime">[##Special.Date##]</DefaultValue>
+    </Field>
+    <Field name="OdometerKm" />
+    <Field name="OdometerKmInput" />
+    <Field name="Liters" />
+    <Field name="LitersInput" />
+    <Field name="TotalPrice" />
+    <Field name="TotalPriceInput" />
+    <Field name="UnitPrice" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_FuelLog_BusinessObject.Fill_Invalid#]"><![CDATA[
+DECLARE @FilledOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.FilledOn##]', N''))
+DECLARE @OdometerRaw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @OdometerKm INT
+IF DATALENGTH(@OdometerRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@OdometerRaw) = 2 * LEN(@OdometerRaw)
+    AND @OdometerRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @OdometerKm = TRY_CONVERT(INT, @OdometerRaw)
+DECLARE @LitersRaw NVARCHAR(MAX) = N'[##Field.LitersInput##]'
+DECLARE @LitersNormalized NVARCHAR(MAX) = REPLACE(@LitersRaw, N',', N'.')
+DECLARE @Liters DECIMAL(7,2)
+IF @LitersRaw IS NOT NULL
+    AND DATALENGTH(@LitersRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@LitersRaw) = 2 * LEN(@LitersRaw)
+    AND @LitersNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@LitersNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@LitersNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@LitersNormalized) - LEN(REPLACE(@LitersNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @LitersNormalized) = 0
+        OR LEN(@LitersNormalized) - CHARINDEX(N'.', @LitersNormalized) BETWEEN 1 AND 2)
+    SET @Liters = TRY_CONVERT(DECIMAL(7,2), @LitersNormalized)
+DECLARE @TotalPriceRaw NVARCHAR(MAX) = N'[##Field.TotalPriceInput##]'
+DECLARE @TotalPriceNormalized NVARCHAR(MAX) = REPLACE(@TotalPriceRaw, N',', N'.')
+DECLARE @TotalPrice DECIMAL(9,2)
+IF @TotalPriceRaw IS NOT NULL
+    AND DATALENGTH(@TotalPriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@TotalPriceRaw) = 2 * LEN(@TotalPriceRaw)
+    AND @TotalPriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@TotalPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@TotalPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@TotalPriceNormalized) - LEN(REPLACE(@TotalPriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @TotalPriceNormalized) = 0
+        OR LEN(@TotalPriceNormalized) - CHARINDEX(N'.', @TotalPriceNormalized) BETWEEN 1 AND 2)
+    SET @TotalPrice = TRY_CONVERT(DECIMAL(9,2), @TotalPriceNormalized)
+DECLARE @ExpectedUnitPrice DECIMAL(12,4) = CASE WHEN @Liters > 0
+    THEN ROUND(@TotalPrice / @Liters, 4) END
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @FilledOn IS NULL
+    SET @Message = N'[#OEXP_FuelLog_BusinessObject.RequiredFilledOn#]'
+ELSE IF @OdometerKm IS NULL OR @OdometerKm NOT BETWEEN 0 AND 2000000
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.OdometerKm##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.OdometerKm##]', N'')) <> @OdometerKm
+    SET @Message = N'[#OEXP_FuelLog_BusinessObject.InvalidOdometerKm#]'
+ELSE IF @Liters IS NULL OR @Liters NOT BETWEEN 0.01 AND 999.99
+    SET @Message = N'[#OEXP_FuelLog_BusinessObject.InvalidLiters#]'
+ELSE IF @TotalPrice IS NULL OR @TotalPrice NOT BETWEEN 0.01 AND 9999999.99
+    SET @Message = N'[#OEXP_FuelLog_BusinessObject.InvalidTotalPrice#]'
+ELSE IF @ExpectedUnitPrice IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.UnitPrice##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.UnitPrice##]', N'')) <> @ExpectedUnitPrice
+    SET @Message = N'[#OEXP_FuelLog_BusinessObject.InvalidUnitPrice#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

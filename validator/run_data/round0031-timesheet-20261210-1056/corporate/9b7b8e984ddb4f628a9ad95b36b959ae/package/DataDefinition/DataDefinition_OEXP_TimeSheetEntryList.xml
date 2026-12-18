@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TimeSheetEntry] AS entry
+INNER JOIN [dbo].[OEXP_TimeSheetProject] AS project
+    ON project.[ProjectID] = entry.[ProjectID]
+    AND project.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS activityLabel
+    ON activityLabel.[TableName] = N'OEXP_TimeSheet_Enum'
+    AND activityLabel.[FieldName] = entry.[Activity]
+    AND activityLabel.[Lang] = N'[##Session.Language##]'
+    AND activityLabel.[Deleted] = 0
+WHERE entry.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ProjectName">
+      <Definition><![CDATA[
+project.[ProjectName]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="WorkedOn">
+      <Definition><![CDATA[
+entry.[WorkedOn]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Hours">
+      <Definition><![CDATA[
+entry.[Hours]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="ActivityLabel">
+      <Definition><![CDATA[
+ISNULL(activityLabel.[Label], entry.[Activity]) AS [ActivityLabel]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="EntryID">
+      <Definition><![CDATA[
+entry.[EntryID]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TimeSheetEntry_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

@@ -1,0 +1,38 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "ERROR",
+  "message": "Execution stopped at wait_for_requests: _RemoteCommandTimeout",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "trip",
+      "sql_record": {
+        "TripID": 6,
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": "100000.00",
+        "BudgetInput": "100000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Budget",
+      "record_id": 6,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "update",
+      "entity": "trip",
+      "sql_record": {
+        "TripID": 6,
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_33849c9b|t",
+        "Budget": "0.00",
+        "BudgetInput": "0.00",
+        "Deleted": 0
+      }
+    }
+  ]
+}

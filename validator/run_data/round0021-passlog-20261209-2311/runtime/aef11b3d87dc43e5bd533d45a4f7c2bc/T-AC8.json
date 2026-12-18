@@ -1,0 +1,99 @@
+{
+  "id": "T-AC8",
+  "criterion_id": "T-AC8",
+  "status": "BLOCKED",
+  "message": "Localized native caption is unavailable.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 16,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_f875a81e|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "0.00",
+        "PriceInput": "0",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 16,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_f875a81e|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "1.00",
+        "PriceInput": "1",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 16,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_f875a81e|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "0.00",
+        "PriceInput": "0",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 17,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_f90a1009|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "9999999.99",
+        "PriceInput": "9999999.99",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 17,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_f90a1009|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "1.00",
+        "PriceInput": "1",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 17,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_f90a1009|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "9999999.99",
+        "PriceInput": "9999999.99",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    }
+  ]
+}

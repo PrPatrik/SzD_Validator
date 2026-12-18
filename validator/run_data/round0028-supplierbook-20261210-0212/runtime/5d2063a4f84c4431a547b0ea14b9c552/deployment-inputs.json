@@ -1,0 +1,84 @@
+{
+  "format_version": "1",
+  "run_id": "a2498676357145498f48e3b52c5ff10c",
+  "package_hash": "da90f51ce7d0262ff18b2b083b4fbcabcf3e8cb1ae87b2772e5694d614e114f8",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "51e7a2186f682563f782292f51792be1039de78e55080111dea2bc1d05fff89a",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "493fbff43881878a19089785cd20eabcb9a6770080ed11a02dac25e09441f00e"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "354e975f24417ef510843ef7c4dfbad54e86638b97c1e55b8348c037f85348fd",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "b7b938a70a3c6d576cd1dd3cd6df5c8047967d5ecb99c7bd58c47b4fe66d0b38"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_SupplierBookSupplier.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_SupplierBookStatus.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SupplierBookSupplierEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_SupplierBookSupplierList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SupplierBookSupplierEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_SupplierBookSupplierList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_SupplierBookSupplierList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_SupplierBookSupplier.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_SupplierBook.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_SupplierBook.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SupplierBookSupplierEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_SupplierBookSupplierList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "23a92b8b723f0bbcf6d9127479cb0d2180deb2ef34e72d839b0ce644ba17d65b"
+}

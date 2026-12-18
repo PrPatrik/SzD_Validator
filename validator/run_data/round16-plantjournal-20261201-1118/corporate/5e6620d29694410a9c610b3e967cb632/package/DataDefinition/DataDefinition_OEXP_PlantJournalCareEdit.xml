@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+<SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PlantJournalCare] AS entry
+WHERE entry.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+<Columns>
+<Column name="CareID">
+<Definition><![CDATA[
+entry.[CareID]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+<OutFilter><Alias>OEXP_PlantJournalCare_ID</Alias><Type>Out</Type></OutFilter>
+</Column>
+<Column name="PlantID">
+<Definition><![CDATA[
+entry.[PlantID]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="CareDate">
+<Definition><![CDATA[
+entry.[CareDate]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="Activity">
+<Definition><![CDATA[
+entry.[Activity]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="WaterMl">
+<Definition><![CDATA[
+entry.[WaterMl]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="WaterMlInput">
+<Definition><![CDATA[
+entry.[WaterMlInput]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="Notes">
+<Definition><![CDATA[
+entry.[Notes]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="Created">
+<Definition><![CDATA[
+entry.[Created]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="CreatedByID">
+<Definition><![CDATA[
+entry.[CreatedByID]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="LastModified">
+<Definition><![CDATA[
+entry.[LastModified]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="LastModifiedByID">
+<Definition><![CDATA[
+entry.[LastModifiedByID]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="Deleted">
+<Definition><![CDATA[
+entry.[Deleted]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+</Columns>
+<InFilters><InFilter><Alias>OEXP_PlantJournalCare_ID</Alias><ConnectedColumnDefinition><![CDATA[
+entry.[CareID]
+]]></ConnectedColumnDefinition></InFilter></InFilters>
+</DataDefinition>

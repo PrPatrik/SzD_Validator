@@ -1,0 +1,193 @@
+{
+  "target": "betanulo-new-test",
+  "lock": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock",
+  "locked": false,
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_PlantJournalCare.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_PlantJournalPlant.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_PlantJournalActivity.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_PlantJournalPlant.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PlantJournalCareEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PlantJournalCareList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PlantJournalOverviewCare.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PlantJournalOverviewPlant.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PlantJournalPlantEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PlantJournalPlantList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PlantJournalCareEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PlantJournalCareList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PlantJournalOverviewCare.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PlantJournalOverviewPlant.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PlantJournalPlantEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PlantJournalPlantList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_PlantJournalCareList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_PlantJournalOverviewCare.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_PlantJournalOverviewPlant.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_PlantJournalPlantList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_PlantJournalCare.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_PlantJournalPlant.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_PlantJournal.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_PlantJournalCareEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_PlantJournalCareList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_PlantJournalOverview.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_PlantJournalPlantEdit.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_PlantJournalPlantList.xml",
+      "backup": null,
+      "original_sha256": null,
+      "restored": true
+    }
+  ],
+  "sql_attempts": 3,
+  "sql_restored": [
+    2,
+    1,
+    0
+  ],
+  "sql_restore_order": [],
+  "scripts": [
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-0.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-1.sql",
+    "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/.oriana-codegen-lock/apply-2.sql"
+  ],
+  "sql_uncertain": false,
+  "recovery_required": false,
+  "recovery_reason": null,
+  "run_id": "28d85a4be20c4afdb699e5a63cbab504",
+  "manifest_sha256": "a816b8d5073a7c332f93c56b7b2c52926d80c49788fdd9d1b5a992d7f1d6e2ee",
+  "release_pending": true
+}

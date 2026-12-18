@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TimeSheet_DisplayDefinition.EntryList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TimeSheetEntryList</DataDefinition>
+  <UniqueIDColumn>EntryID</UniqueIDColumn>
+  <OutFilterColumn>EntryID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">WorkedOn</By>
+    <By direction="Asc">EntryID</By>
+  </Order>
+  <Columns>
+    <Column name="ProjectName">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.EntryList_ProjectName#]</Caption>
+    </Column>
+    <Column name="WorkedOn">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.EntryList_WorkedOn#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="Hours">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.EntryList_Hours#]</Caption>
+    </Column>
+    <Column name="ActivityLabel">
+      <Caption>[#OEXP_TimeSheet_DisplayDefinition.EntryList_Activity#]</Caption>
+    </Column>
+    <Column name="EntryID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="WorkedOn">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewEntry</Name>
+        <Caption>[#OEXP_TimeSheet_DisplayDefinition.EntryList_New#]</Caption>
+        <Screen>Screen_OEXP_TimeSheetEntryEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_TimeSheetEntry</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>WorkedOn</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_TimeSheetEntryEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

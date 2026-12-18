@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect><![CDATA[
+    FROM OEXP_SeatPlanEvent event WITH(NOLOCK)
+    WHERE event.Deleted=0 AND 1=1
+	]]></SqlSelect>
+  <Columns>
+    <Column name="EventID">
+      <Definition>event.EventID</Definition>
+      <IdColumn>EventID</IdColumn>
+    </Column>
+    <Column name="EventName">
+      <Definition>event.EventName</Definition>
+      <IdColumn>EventID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

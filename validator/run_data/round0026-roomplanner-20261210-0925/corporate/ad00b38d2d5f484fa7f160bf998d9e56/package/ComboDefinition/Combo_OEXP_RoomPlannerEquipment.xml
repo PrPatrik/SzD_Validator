@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="None">[#OEXP_RoomPlanner_Enum.None#]</Value>
+      <Value key="Projector">[#OEXP_RoomPlanner_Enum.Projector#]</Value>
+      <Value key="VideoConference">[#OEXP_RoomPlanner_Enum.VideoConference#]</Value>
+      <Value key="Both">[#OEXP_RoomPlanner_Enum.Both#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

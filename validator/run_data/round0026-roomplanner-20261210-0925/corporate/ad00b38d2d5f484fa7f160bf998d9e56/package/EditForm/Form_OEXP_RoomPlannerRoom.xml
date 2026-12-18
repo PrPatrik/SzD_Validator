@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_RoomPlanner_EditForm.Room_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_RoomPlannerRoom</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_RoomPlannerRoomEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_RoomName">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.RoomName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_RoomName</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_RoomName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_RoomName</Name>
+          <BindingName>RoomName</BindingName>
+          <MaxLength>80</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_FloorInput">
+      <Rules>
+        <!-- T-AC4: '0' is a non-empty string, so Floor=0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.FloorInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_FloorInput</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_Floor#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_FloorInput</Name>
+          <BindingName>FloorInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC5: optional leading minus, digits only, -2..30, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.FloorInput##]'
+DECLARE @Floor INT
+DECLARE @Digits NVARCHAR(MAX) = CASE WHEN LEFT(@Raw, 1) = N'-' THEN SUBSTRING(@Raw, 2, 4000) ELSE @Raw END
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND DATALENGTH(@Digits) >= 2
+    AND @Digits COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Floor = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Floor IS NULL OR @Floor NOT BETWEEN -2 AND 30
+    THEN N'[#OEXP_RoomPlanner_BusinessObject.InvalidFloor#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CapacityInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CapacityInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CapacityInput</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_Capacity#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CapacityInput</Name>
+          <BindingName>CapacityInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC7: digits only, 1..500, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.CapacityInput##]'
+DECLARE @Capacity INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Capacity = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Capacity IS NULL OR @Capacity NOT BETWEEN 1 AND 500
+    THEN N'[#OEXP_RoomPlanner_BusinessObject.InvalidCapacity#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Equipment">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Equipment##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Equipment</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_Equipment#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Equipment</Name>
+          <BindingName>Equipment</BindingName>
+          <ComboDefinition>Combo_OEXP_RoomPlannerEquipment</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_IsAccessible">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_IsAccessible</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_IsAccessible#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC2/T-AC11: bound straight to the field; BO Field.DefaultValue supplies
+               true on new records -->
+          <Type>CheckBox</Type>
+          <Name>CheckBox_IsAccessible</Name>
+          <BindingName>IsAccessible</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Status">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Status##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Status</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_Status#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Status</Name>
+          <BindingName>Status</BindingName>
+          <ComboDefinition>Combo_OEXP_RoomPlannerStatus</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Floor">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Floor</Name>
+          <BindingName>Floor</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.FloorInput##]'
+DECLARE @Floor INT
+DECLARE @Digits NVARCHAR(MAX) = CASE WHEN LEFT(@Raw, 1) = N'-' THEN SUBSTRING(@Raw, 2, 4000) ELSE @Raw END
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND DATALENGTH(@Digits) >= 2
+    AND @Digits COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Floor = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Floor BETWEEN -2 AND 30 THEN @Floor END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Capacity">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Capacity</Name>
+          <BindingName>Capacity</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.CapacityInput##]'
+DECLARE @Capacity INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Capacity = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Capacity BETWEEN 1 AND 500 THEN @Capacity END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_RoomID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_RoomID</Name>
+          <BindingName>RoomID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_RoomPlanner_EditForm.Room_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

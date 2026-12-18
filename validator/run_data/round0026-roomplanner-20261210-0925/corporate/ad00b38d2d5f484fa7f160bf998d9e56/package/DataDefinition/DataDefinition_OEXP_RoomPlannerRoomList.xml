@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_RoomPlannerRoom] AS room
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS equipmentLabel
+    ON equipmentLabel.[TableName] = N'OEXP_RoomPlanner_Enum'
+    AND equipmentLabel.[FieldName] = room.[Equipment]
+    AND equipmentLabel.[Lang] = N'[##Session.Language##]'
+    AND equipmentLabel.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS statusLabel
+    ON statusLabel.[TableName] = N'OEXP_RoomPlanner_Enum'
+    AND statusLabel.[FieldName] = room.[Status]
+    AND statusLabel.[Lang] = N'[##Session.Language##]'
+    AND statusLabel.[Deleted] = 0
+WHERE room.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="RoomName">
+      <Definition><![CDATA[
+room.[RoomName]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Floor">
+      <Definition><![CDATA[
+room.[Floor]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Capacity">
+      <Definition><![CDATA[
+room.[Capacity]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Equipment">
+      <Definition><![CDATA[
+room.[Equipment]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="EquipmentLabel">
+      <Definition><![CDATA[
+ISNULL(equipmentLabel.[Label], room.[Equipment]) AS [EquipmentLabel]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="IsAccessible">
+      <Definition><![CDATA[
+room.[IsAccessible]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+room.[Status]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="StatusLabel">
+      <Definition><![CDATA[
+ISNULL(statusLabel.[Label], room.[Status]) AS [StatusLabel]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="RoomID">
+      <Definition><![CDATA[
+room.[RoomID]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_RoomPlannerRoom_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

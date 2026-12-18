@@ -1,0 +1,63 @@
+{
+  "id": "T-AC8",
+  "criterion_id": "T-AC8",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "course",
+      "id": 21,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "course",
+      "id": 22,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "course",
+      "id": 23,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 5,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 6,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 7,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 8,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 9,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Position",
+      "record_id": 9,
+      "committed_unchanged": true
+    }
+  ]
+}

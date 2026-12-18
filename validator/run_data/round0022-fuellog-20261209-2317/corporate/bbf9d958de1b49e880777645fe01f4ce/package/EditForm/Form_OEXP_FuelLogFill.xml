@@ -1,0 +1,320 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_FuelLog_EditForm.Fill_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_FuelLogFill</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_FuelLogFillEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_FilledOn">
+      <Rules>
+        <!-- T-AC2: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.FilledOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_FilledOn</Name>
+          <Caption>[#OEXP_FuelLog_EditForm.Fill_FilledOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_FilledOn</Name>
+          <BindingName>FilledOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_OdometerKmInput">
+      <Rules>
+        <!-- T-AC4: '0' is a non-empty string, so OdometerKm=0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.OdometerKmInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_OdometerKmInput</Name>
+          <Caption>[#OEXP_FuelLog_EditForm.Fill_OdometerKm#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OdometerKmInput</Name>
+          <BindingName>OdometerKmInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC5: digits only, 0..2000000, no silent rounding. Round-grounded SQL-string
+               ValidateRule grammar (round-0002, real corpus): the returned string IS the
+               shown message (empty = valid). -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @OdometerKm INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @OdometerKm = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @OdometerKm IS NULL OR @OdometerKm NOT BETWEEN 0 AND 2000000
+    THEN N'[#OEXP_FuelLog_BusinessObject.InvalidOdometerKm#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LitersInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.LitersInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_LitersInput</Name>
+          <Caption>[#OEXP_FuelLog_EditForm.Fill_Liters#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_LitersInput</Name>
+          <BindingName>LitersInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC7/T-AC10: 0.01..999.99, max 2 decimals; 0 and negative rejected here too,
+               so no division by zero ever reaches a save -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.LitersInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Liters DECIMAL(7,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Liters = TRY_CONVERT(DECIMAL(7,2), @Normalized)
+SELECT CASE WHEN @Liters IS NULL OR @Liters NOT BETWEEN 0.01 AND 999.99
+    THEN N'[#OEXP_FuelLog_BusinessObject.InvalidLiters#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_TotalPriceInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.TotalPriceInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_TotalPriceInput</Name>
+          <Caption>[#OEXP_FuelLog_EditForm.Fill_TotalPrice#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TotalPriceInput</Name>
+          <BindingName>TotalPriceInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.TotalPriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @TotalPrice DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @TotalPrice = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @TotalPrice IS NULL OR @TotalPrice NOT BETWEEN 0.01 AND 9999999.99
+    THEN N'[#OEXP_FuelLog_BusinessObject.InvalidTotalPrice#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_OdometerKm">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OdometerKm</Name>
+          <BindingName>OdometerKm</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @OdometerKm INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @OdometerKm = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @OdometerKm BETWEEN 0 AND 2000000 THEN @OdometerKm END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Liters">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Liters</Name>
+          <BindingName>Liters</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.LitersInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Liters DECIMAL(7,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Liters = TRY_CONVERT(DECIMAL(7,2), @Normalized)
+SELECT CASE WHEN @Liters BETWEEN 0.01 AND 999.99 THEN @Liters END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_TotalPrice">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TotalPrice</Name>
+          <BindingName>TotalPrice</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.TotalPriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @TotalPrice DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @TotalPrice = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @TotalPrice BETWEEN 0.01 AND 9999999.99 THEN @TotalPrice END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_UnitPrice">
+      <!-- Derived value: visible, read-only; the server-saved value is the oracle, per spec.
+           T-AC10: guarded with "Liters > 0" so a zero/invalid Liters never divides by zero
+           during live recompute, before the ValidateRule above has rejected the save. -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_UnitPrice</Name>
+          <Caption>[#OEXP_FuelLog_EditForm.Fill_UnitPrice#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_UnitPrice</Name>
+          <BindingName>UnitPrice</BindingName>
+          <Precision>4</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @LitersRaw NVARCHAR(MAX) = N'[##Field.LitersInput##]'
+DECLARE @LitersNormalized NVARCHAR(MAX) = REPLACE(@LitersRaw, N',', N'.')
+DECLARE @Liters DECIMAL(7,2)
+IF @LitersRaw IS NOT NULL
+    AND DATALENGTH(@LitersRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@LitersRaw) = 2 * LEN(@LitersRaw)
+    AND @LitersNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@LitersNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@LitersNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@LitersNormalized) - LEN(REPLACE(@LitersNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @LitersNormalized) = 0
+        OR LEN(@LitersNormalized) - CHARINDEX(N'.', @LitersNormalized) BETWEEN 1 AND 2)
+    SET @Liters = TRY_CONVERT(DECIMAL(7,2), @LitersNormalized)
+DECLARE @TotalPriceRaw NVARCHAR(MAX) = N'[##Field.TotalPriceInput##]'
+DECLARE @TotalPriceNormalized NVARCHAR(MAX) = REPLACE(@TotalPriceRaw, N',', N'.')
+DECLARE @TotalPrice DECIMAL(9,2)
+IF @TotalPriceRaw IS NOT NULL
+    AND DATALENGTH(@TotalPriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@TotalPriceRaw) = 2 * LEN(@TotalPriceRaw)
+    AND @TotalPriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@TotalPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@TotalPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@TotalPriceNormalized) - LEN(REPLACE(@TotalPriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @TotalPriceNormalized) = 0
+        OR LEN(@TotalPriceNormalized) - CHARINDEX(N'.', @TotalPriceNormalized) BETWEEN 1 AND 2)
+    SET @TotalPrice = TRY_CONVERT(DECIMAL(9,2), @TotalPriceNormalized)
+SELECT CASE WHEN @Liters > 0 AND @TotalPrice IS NOT NULL
+    THEN ROUND(@TotalPrice / @Liters, 4) END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_FillID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_FillID</Name>
+          <BindingName>FillID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_FuelLog_EditForm.Fill_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_FuelLog_EditForm.Fill_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

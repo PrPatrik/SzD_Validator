@@ -1,0 +1,8 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "BLOCKED",
+  "message": "Native BoolSearch tri-state cycle is unavailable.",
+  "executed": true,
+  "observations": []
+}

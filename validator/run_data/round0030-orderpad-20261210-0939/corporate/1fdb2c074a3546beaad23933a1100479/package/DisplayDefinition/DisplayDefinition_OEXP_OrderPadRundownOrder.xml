@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownOrder_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_OrderPadRundownOrder</DataDefinition>
+  <UniqueIDColumn>OrderID</UniqueIDColumn>
+  <OutFilterColumn>OrderID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">OrderNumber</By>
+    <By direction="Asc">OrderID</By>
+  </Order>
+  <Columns>
+    <Column name="OrderNumber">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownOrder_OrderNumber#]</Caption>
+    </Column>
+    <Column name="CustomerName">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownOrder_CustomerName#]</Caption>
+    </Column>
+    <Column name="Status">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownOrder_Status#]</Caption>
+    </Column>
+    <Column name="LineCount">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownOrder_LineCount#]</Caption>
+    </Column>
+    <Column name="OrderTotal">
+      <Caption>[#OEXP_OrderPad_DisplayDefinition.RundownOrder_OrderTotal#]</Caption>
+    </Column>
+    <Column name="OrderID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls></Controls>
+  </ControlPanel>
+</DisplayDefinition>

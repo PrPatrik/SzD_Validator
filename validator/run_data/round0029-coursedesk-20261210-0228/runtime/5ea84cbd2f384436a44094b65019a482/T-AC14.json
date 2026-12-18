@@ -1,0 +1,57 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "BLOCKED",
+  "message": "Localized native caption is unavailable.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 15,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Position",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Position",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Position",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Position",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Position",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 16,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Title",
+      "record_id": 16,
+      "committed_unchanged": true
+    }
+  ]
+}

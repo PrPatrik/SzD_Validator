@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_CourseDeskLesson] AS lesson
+INNER JOIN [dbo].[OEXP_CourseDeskCourse] AS course
+    ON course.[CourseID] = lesson.[CourseID]
+    AND course.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS typeLabel
+    ON typeLabel.[TableName] = N'OEXP_CourseDesk_Enum'
+    AND typeLabel.[FieldName] = lesson.[LessonType]
+    AND typeLabel.[Lang] = N'[##Session.Language##]'
+    AND typeLabel.[Deleted] = 0
+WHERE lesson.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="Position">
+      <Definition><![CDATA[
+lesson.[Position]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[
+lesson.[Title]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="LessonTypeLabel">
+      <Definition><![CDATA[
+ISNULL(typeLabel.[Label], lesson.[LessonType]) AS [LessonTypeLabel]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="DurationMinutes">
+      <Definition><![CDATA[
+lesson.[DurationMinutes]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="LessonID">
+      <Definition><![CDATA[
+lesson.[LessonID]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_CourseDeskLesson_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="CourseID">
+      <Definition><![CDATA[
+lesson.[CourseID]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_CourseDeskRundownCourse_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[lesson.[CourseID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

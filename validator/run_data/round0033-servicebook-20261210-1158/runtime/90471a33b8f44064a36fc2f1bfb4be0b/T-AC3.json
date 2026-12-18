@@ -1,0 +1,36 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 8,
+        "Plate": "3ee371b434a6",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_aa4bbebf|v",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ManufactureYear",
+      "record_id": 8,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "ManufactureYear",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

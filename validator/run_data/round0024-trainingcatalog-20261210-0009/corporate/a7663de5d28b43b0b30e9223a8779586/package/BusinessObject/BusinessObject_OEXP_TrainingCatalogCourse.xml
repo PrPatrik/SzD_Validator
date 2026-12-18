@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_TrainingCatalog_BusinessObject.Course#]</Caption>
+  <Guid>bd889598-2080-4738-b0e3-8b83d8c68482</Guid>
+  <DataTable>OEXP_TrainingCatalogCourse</DataTable>
+  <UniqueIDColumn>CourseID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="CourseID" />
+    <Field name="Title" />
+    <Field name="Level" />
+    <Field name="Format" />
+    <Field name="DurationMinutes" />
+    <Field name="DurationMinutesInput" />
+    <Field name="Price">
+      <!-- T-AC2: new records default to 0.00 -->
+      <DefaultValue type="Constant" return="decimal" default="0">0</DefaultValue>
+    </Field>
+    <Field name="PriceInput">
+      <DefaultValue type="Constant" return="string" default="0">0</DefaultValue>
+    </Field>
+    <Field name="IsActive">
+      <!-- T-AC2: new records default to active -->
+      <DefaultValue type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_TrainingCatalog_BusinessObject.Course_Invalid#]"><![CDATA[
+DECLARE @Title NVARCHAR(MAX) = N'[##Field.Title##]'
+DECLARE @DurationRaw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@DurationRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@DurationRaw) = 2 * LEN(@DurationRaw)
+    AND @DurationRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @DurationRaw)
+DECLARE @PriceRaw NVARCHAR(MAX) = N'[##Field.PriceInput##]'
+DECLARE @PriceNormalized NVARCHAR(MAX) = REPLACE(@PriceRaw, N',', N'.')
+DECLARE @Price DECIMAL(9,2)
+IF @PriceRaw IS NOT NULL
+    AND DATALENGTH(@PriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PriceRaw) = 2 * LEN(@PriceRaw)
+    AND @PriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@PriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@PriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@PriceNormalized) - LEN(REPLACE(@PriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @PriceNormalized) = 0
+        OR LEN(@PriceNormalized) - CHARINDEX(N'.', @PriceNormalized) BETWEEN 1 AND 2)
+    SET @Price = TRY_CONVERT(DECIMAL(9,2), @PriceNormalized)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@Title)), N'') IS NULL OR DATALENGTH(@Title) > 300
+    SET @Message = N'[#OEXP_TrainingCatalog_BusinessObject.RequiredTitle#]'
+ELSE IF N'[##Field.Level##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Beginner', N'Advanced', N'Expert')
+    OR DATALENGTH(N'[##Field.Level##]') <> 2 * LEN(N'[##Field.Level##]')
+    SET @Message = N'[#OEXP_TrainingCatalog_BusinessObject.InvalidLevel#]'
+ELSE IF N'[##Field.Format##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'InPerson', N'Online', N'Blended')
+    OR DATALENGTH(N'[##Field.Format##]') <> 2 * LEN(N'[##Field.Format##]')
+    SET @Message = N'[#OEXP_TrainingCatalog_BusinessObject.InvalidFormat#]'
+ELSE IF @DurationMinutes IS NULL OR @DurationMinutes NOT BETWEEN 15 AND 2400
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationMinutes##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationMinutes##]', N'')) <> @DurationMinutes
+    SET @Message = N'[#OEXP_TrainingCatalog_BusinessObject.InvalidDurationMinutes#]'
+ELSE IF @Price IS NULL OR @Price NOT BETWEEN 0.00 AND 9999999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Price##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Price##]', N',', N'.')) <> @Price
+    SET @Message = N'[#OEXP_TrainingCatalog_BusinessObject.InvalidPrice#]'
+ELSE IF LOWER(N'[##Field.IsActive##]') COLLATE Latin1_General_100_BIN2 NOT IN (N'false', N'true', N'0', N'1')
+    OR DATALENGTH(N'[##Field.IsActive##]') <> 2 * LEN(N'[##Field.IsActive##]')
+    SET @Message = N'[#OEXP_TrainingCatalog_BusinessObject.InvalidIsActive#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

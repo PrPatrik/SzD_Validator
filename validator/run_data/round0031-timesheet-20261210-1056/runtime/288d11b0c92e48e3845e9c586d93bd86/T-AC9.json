@@ -1,0 +1,21 @@
+{
+  "id": "T-AC9",
+  "criterion_id": "T-AC9",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_ProjectID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 11,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 11,
+      "committed_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_cf95d286fc0c4a0b80b798221faa3ca6_",
+  "label_sha256": "C73DCFAA76868C1439F70F0EEE1926B057BC5F608B68F63F881CC53A5CCE511B",
+  "run_id": "12e267739564461ba9195f23aed517c2",
+  "business_journal_format": "shared",
+  "writes_attempted": true,
+  "write_operations": [
+    {
+      "id": 1,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        1
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 2,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 3,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        2
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 4,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        3
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 5,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 6,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        4
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 7,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 8,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        5
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 9,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        6
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 10,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        7
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 11,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 12,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        8
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 13,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 14,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 15,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        9
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 16,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 17,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        10
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 18,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        11
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 19,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 20,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        12
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 21,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 22,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 23,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        13
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 24,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 25,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 26,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        14
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 27,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 28,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        15
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 29,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "state": "resolved",
+      "response_ids": [
+        16
+      ],
+      "http_status": 200
+    }
+  ],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_RoomPlannerRoom]": null
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_RoomPlannerRoom]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_RoomPlannerRoom",
+      "key": "RoomID",
+      "business_object": "BusinessObject_OEXP_RoomPlannerRoom",
+      "marker_columns": [
+        "RoomName",
+        "FloorInput",
+        "CapacityInput",
+        "Equipment",
+        "Status"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ]
+}

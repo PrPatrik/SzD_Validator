@@ -1,0 +1,135 @@
+[
+  {
+    "id": "T-AC1",
+    "criterion_id": "T-AC1",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC2",
+    "criterion_id": "T-AC2",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC3",
+    "criterion_id": "T-AC3",
+    "status": "BLOCKED",
+    "message": "Localized native caption is unavailable.",
+    "executed": true
+  },
+  {
+    "id": "T-AC4",
+    "criterion_id": "T-AC4",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC5",
+    "criterion_id": "T-AC5",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC6",
+    "criterion_id": "T-AC6",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC7",
+    "criterion_id": "T-AC7",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC8",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "Localized native caption is unavailable.",
+    "executed": true
+  },
+  {
+    "id": "T-AC9",
+    "criterion_id": "T-AC9",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC10",
+    "criterion_id": "T-AC10",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC11",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "Localized native caption is unavailable.",
+    "executed": true
+  },
+  {
+    "id": "T-AC12",
+    "criterion_id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "Localized native caption is unavailable.",
+    "executed": true
+  },
+  {
+    "id": "T-AC13",
+    "criterion_id": "T-AC13",
+    "status": "BLOCKED",
+    "message": "Localized native caption is unavailable.",
+    "executed": true
+  },
+  {
+    "id": "T-AC14",
+    "criterion_id": "T-AC14",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC15",
+    "criterion_id": "T-AC15",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC16",
+    "criterion_id": "T-AC16",
+    "status": "FAIL",
+    "message": "Visible columns differ from the specification.",
+    "executed": true
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "criterion_id": "X-AC-LOCALIZATION",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "X-AC-DELETED",
+    "criterion_id": "X-AC-DELETED",
+    "status": "FAIL",
+    "message": "Visible columns differ from the specification.",
+    "executed": true
+  },
+  {
+    "id": "X-AC-READONLY",
+    "criterion_id": "X-AC-READONLY",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  }
+]

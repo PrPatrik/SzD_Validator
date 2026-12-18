@@ -1,0 +1,51 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "Price",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 14,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_31be221f|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Price",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 15,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_88556b92|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    }
+  ]
+}

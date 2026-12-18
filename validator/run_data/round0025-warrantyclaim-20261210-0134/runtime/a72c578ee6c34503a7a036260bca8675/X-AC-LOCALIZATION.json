@@ -1,0 +1,8 @@
+{
+  "id": "X-AC-LOCALIZATION",
+  "criterion_id": "X-AC-LOCALIZATION",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": []
+}

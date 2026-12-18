@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+  <Caption>[#OEXP_AudioWorkshop_Screen.Rundown#]</Caption>
+  <Splits>
+    <Split id="1" orientation="Vertical" splitterDistance="45%">
+      <Component1 type="Component" id="1">Component_OEXP_AudioWorkshopRundownEpisode</Component1>
+      <Component2 type="Component" id="2">Component_OEXP_AudioWorkshopRundownSegment</Component2>
+    </Split>
+  </Splits>
+  <Connections>
+    <Connection fromComponent="1" toComponent="2" isButtonVisible="true" />
+  </Connections>
+</Screen>

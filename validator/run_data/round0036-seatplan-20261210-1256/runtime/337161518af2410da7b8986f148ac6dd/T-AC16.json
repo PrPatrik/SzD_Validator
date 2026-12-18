@@ -1,0 +1,67 @@
+{
+  "id": "T-AC16",
+  "criterion_id": "T-AC16",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 30,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_6353349d|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 26,
+        "EventID": 30,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_f6e99a9c|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Status",
+      "record_id": 26,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "update",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 26,
+        "EventID": 30,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_f6e99a9c|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 26,
+        "EventID": 30,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_f6e99a9c|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Cancelled",
+        "Deleted": 0
+      }
+    }
+  ]
+}

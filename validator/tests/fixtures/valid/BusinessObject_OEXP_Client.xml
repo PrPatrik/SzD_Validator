@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <DataTable>OEXP_Client</DataTable>
+  <UniqueIDColumn>ClientID</UniqueIDColumn>
+  <Fields><Field name="ClientID" /></Fields>
+</BusinessObject>

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_MeterReading_BusinessObject.Read#]</Caption>
+  <Guid>a470a5ff-c803-4f57-9244-84d92b4f78fa</Guid>
+  <DataTable>OEXP_MeterReadingRead</DataTable>
+  <UniqueIDColumn>ReadID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="ReadID" />
+    <Field name="PreviousValue" />
+    <Field name="PreviousValueInput" />
+    <Field name="CurrentValue" />
+    <Field name="CurrentValueInput" />
+    <Field name="UnitPrice">
+      <!-- T-AC2: new records default to 0 -->
+      <DefaultValue type="Constant" return="decimal" default="0">0</DefaultValue>
+    </Field>
+    <Field name="UnitPriceInput">
+      <DefaultValue type="Constant" return="string" default="0">0</DefaultValue>
+    </Field>
+    <Field name="Consumption" />
+    <Field name="Cost" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_MeterReading_BusinessObject.Read_Invalid#]"><![CDATA[
+DECLARE @PreviousRaw NVARCHAR(MAX) = N'[##Field.PreviousValueInput##]'
+DECLARE @PreviousValue INT
+IF DATALENGTH(@PreviousRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PreviousRaw) = 2 * LEN(@PreviousRaw)
+    AND @PreviousRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PreviousValue = TRY_CONVERT(INT, @PreviousRaw)
+DECLARE @CurrentRaw NVARCHAR(MAX) = N'[##Field.CurrentValueInput##]'
+DECLARE @CurrentValue INT
+IF DATALENGTH(@CurrentRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CurrentRaw) = 2 * LEN(@CurrentRaw)
+    AND @CurrentRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @CurrentValue = TRY_CONVERT(INT, @CurrentRaw)
+DECLARE @UnitPriceRaw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @UnitPriceNormalized NVARCHAR(MAX) = REPLACE(@UnitPriceRaw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,4)
+IF @UnitPriceRaw IS NOT NULL
+    AND DATALENGTH(@UnitPriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@UnitPriceRaw) = 2 * LEN(@UnitPriceRaw)
+    AND @UnitPriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@UnitPriceNormalized) - LEN(REPLACE(@UnitPriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @UnitPriceNormalized) = 0
+        OR LEN(@UnitPriceNormalized) - CHARINDEX(N'.', @UnitPriceNormalized) BETWEEN 1 AND 4)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,4), @UnitPriceNormalized)
+DECLARE @ExpectedConsumption INT = CASE WHEN @PreviousValue IS NOT NULL AND @CurrentValue IS NOT NULL
+    THEN @CurrentValue - @PreviousValue END
+DECLARE @ExpectedCost DECIMAL(18,4) = CASE WHEN @ExpectedConsumption IS NOT NULL AND @UnitPrice IS NOT NULL
+    THEN CONVERT(DECIMAL(18,4), ROUND(@ExpectedConsumption * @UnitPrice, 4)) END
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @PreviousValue IS NULL OR @PreviousValue NOT BETWEEN 0 AND 99999999
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.PreviousValue##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.PreviousValue##]', N'')) <> @PreviousValue
+    SET @Message = N'[#OEXP_MeterReading_BusinessObject.InvalidPreviousValue#]'
+ELSE IF @CurrentValue IS NULL OR @CurrentValue NOT BETWEEN 0 AND 99999999
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.CurrentValue##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.CurrentValue##]', N'')) <> @CurrentValue
+    SET @Message = N'[#OEXP_MeterReading_BusinessObject.InvalidCurrentValue#]'
+ELSE IF @CurrentValue < @PreviousValue
+    SET @Message = N'[#OEXP_MeterReading_BusinessObject.InvalidOrder#]'
+ELSE IF @UnitPrice IS NULL OR @UnitPrice NOT BETWEEN 0 AND 99999.9999
+    SET @Message = N'[#OEXP_MeterReading_BusinessObject.InvalidUnitPrice#]'
+ELSE IF TRY_CONVERT(INT, NULLIF(N'[##Field.Consumption##]', N'')) IS NULL
+    OR TRY_CONVERT(INT, NULLIF(N'[##Field.Consumption##]', N'')) <> @ExpectedConsumption
+    SET @Message = N'[#OEXP_MeterReading_BusinessObject.InvalidConsumption#]'
+ELSE IF TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Cost##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Cost##]', N'')) <> @ExpectedCost
+    SET @Message = N'[#OEXP_MeterReading_BusinessObject.InvalidCost#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

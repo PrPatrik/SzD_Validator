@@ -1,0 +1,41 @@
+{
+  "id": "T-AC14",
+  "status": "FAIL",
+  "message": "Acceptance assertion failed.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 14,
+        "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_16bbf024|expense",
+        "ExpenseDate": "2027-01-15",
+        "Category": "Travel",
+        "NetAmount": "1.50",
+        "NetAmountInput": "1.50",
+        "VatRate": 27,
+        "VatAmount": "0.41",
+        "GrossAmount": "1.91",
+        "Notes": null,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 14,
+        "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_16bbf024|expense",
+        "ExpenseDate": "2027-01-15",
+        "Category": "Travel",
+        "NetAmount": "1.50",
+        "NetAmountInput": "1.50",
+        "VatRate": 0,
+        "VatAmount": "0.00",
+        "GrossAmount": "1.50",
+        "Notes": null,
+        "Deleted": 0
+      }
+    }
+  ]
+}

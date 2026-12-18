@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+    <Tabs>
+        <Tab id="employeeEditTab" important="true">
+            <Caption>[#OEXP_Component.EmployeeEdit#]</Caption>
+            <ResourceName>Form_OEXP_Employee</ResourceName>
+        </Tab>
+    </Tabs>
+</Component>

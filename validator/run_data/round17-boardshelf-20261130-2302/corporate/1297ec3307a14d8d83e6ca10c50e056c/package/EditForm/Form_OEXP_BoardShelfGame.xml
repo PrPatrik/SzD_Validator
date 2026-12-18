@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+<Caption>[#OEXP_BoardShelf_UI.Game#]</Caption>
+<BusinessObject>BusinessObject_OEXP_BoardShelfGame</BusinessObject>
+<DataDefinition>DataDefinition_OEXP_BoardShelfGameEdit</DataDefinition>
+<ControlGroups>
+<ControlGroup name="CG_Name">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Name##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_Name</Name><Caption>[#OEXP_BoardShelf_Field.Name#]</Caption></Control>
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_Name</Name>
+<BindingName>Name</BindingName>
+<MaxLength>200</MaxLength>
+
+
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_Category">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Category##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_Category</Name><Caption>[#OEXP_BoardShelf_Field.Category#]</Caption></Control>
+<Control>
+<Type>ComboBox</Type>
+<Name>ComboBox_Category</Name>
+<BindingName>Category</BindingName>
+
+
+<ComboDefinition>Combo_OEXP_BoardShelfCategory</ComboDefinition>
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_MinPlayersInput">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.MinPlayersInput##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_MinPlayersInput</Name><Caption>[#OEXP_BoardShelf_Field.MinPlayers#]</Caption></Control>
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_MinPlayersInput</Name>
+<BindingName>MinPlayersInput</BindingName>
+<MaxLength>64</MaxLength>
+
+
+
+<ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_BoardShelf_Validation.InvalidMinPlayers#]"><![CDATA[
+/^[0-9]+$/.test('[##Field.MinPlayersInput##]') && Number('[##Field.MinPlayersInput##]') >= 1 && Number('[##Field.MinPlayersInput##]') <= 20
+]]></ValidateRule>
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_MaxPlayersInput">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.MaxPlayersInput##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_MaxPlayersInput</Name><Caption>[#OEXP_BoardShelf_Field.MaxPlayers#]</Caption></Control>
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_MaxPlayersInput</Name>
+<BindingName>MaxPlayersInput</BindingName>
+<MaxLength>64</MaxLength>
+
+
+
+<ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_BoardShelf_Validation.InvalidMaxPlayers#]"><![CDATA[
+/^[0-9]+$/.test('[##Field.MaxPlayersInput##]') && Number('[##Field.MaxPlayersInput##]') >= 1 && Number('[##Field.MaxPlayersInput##]') <= 20
+]]></ValidateRule>
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_DurationMinutesInput">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.DurationMinutesInput##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_DurationMinutesInput</Name><Caption>[#OEXP_BoardShelf_Field.DurationMinutes#]</Caption></Control>
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_DurationMinutesInput</Name>
+<BindingName>DurationMinutesInput</BindingName>
+<MaxLength>64</MaxLength>
+
+
+
+<ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_BoardShelf_Validation.InvalidDurationMinutes#]"><![CDATA[
+/^[0-9]+$/.test('[##Field.DurationMinutesInput##]') && Number('[##Field.DurationMinutesInput##]') >= 1 && Number('[##Field.DurationMinutesInput##]') <= 600
+]]></ValidateRule>
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_Owned">
+
+<Controls>
+<Control><Type>Label</Type><Name>Label_Owned</Name><Caption>[#OEXP_BoardShelf_Field.Owned#]</Caption></Control>
+<Control>
+<Type>CheckBox</Type>
+<Name>CheckBox_Owned</Name>
+<BindingName>Owned</BindingName>
+
+
+
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_Notes">
+
+<Controls>
+<Control><Type>Label</Type><Name>Label_Notes</Name><Caption>[#OEXP_BoardShelf_Field.Notes#]</Caption></Control>
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_Notes</Name>
+<BindingName>Notes</BindingName>
+<MaxLength>1000</MaxLength>
+<IsMultiline>true</IsMultiline>
+
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_MinPlayers">
+<Rules><Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible><Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly></Rules>
+<Controls>
+
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_MinPlayers</Name>
+<BindingName>MinPlayers</BindingName>
+
+
+
+<ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @MinPlayersRaw NVARCHAR(MAX) = N'[##Field.MinPlayersInput##]'
+DECLARE @MinPlayers INT
+IF DATALENGTH(@MinPlayersRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@MinPlayersRaw) = 2 * LEN(@MinPlayersRaw)
+    AND @MinPlayersRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MinPlayers = TRY_CONVERT(INT, @MinPlayersRaw)
+SELECT CASE WHEN @MinPlayers BETWEEN 1 AND 20 THEN @MinPlayers END
+]]></ComputedValue><Recomputing>Always</Recomputing>
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_MaxPlayers">
+<Rules><Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible><Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly></Rules>
+<Controls>
+
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_MaxPlayers</Name>
+<BindingName>MaxPlayers</BindingName>
+
+
+
+<ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @MaxPlayersRaw NVARCHAR(MAX) = N'[##Field.MaxPlayersInput##]'
+DECLARE @MaxPlayers INT
+IF DATALENGTH(@MaxPlayersRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@MaxPlayersRaw) = 2 * LEN(@MaxPlayersRaw)
+    AND @MaxPlayersRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MaxPlayers = TRY_CONVERT(INT, @MaxPlayersRaw)
+SELECT CASE WHEN @MaxPlayers BETWEEN 1 AND 20 THEN @MaxPlayers END
+]]></ComputedValue><Recomputing>Always</Recomputing>
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_DurationMinutes">
+<Rules><Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible><Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly></Rules>
+<Controls>
+
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_DurationMinutes</Name>
+<BindingName>DurationMinutes</BindingName>
+
+
+
+<ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @DurationMinutesRaw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@DurationMinutesRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@DurationMinutesRaw) = 2 * LEN(@DurationMinutesRaw)
+    AND @DurationMinutesRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @DurationMinutesRaw)
+SELECT CASE WHEN @DurationMinutes BETWEEN 1 AND 600 THEN @DurationMinutes END
+]]></ComputedValue><Recomputing>Always</Recomputing>
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_GameID">
+<Rules><Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible><Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly></Rules>
+<Controls>
+
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_GameID</Name>
+<BindingName>GameID</BindingName>
+
+
+
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="ButtonGroup"><Controls>
+<Control><Type>SaveButton</Type><Name>SaveButton</Name><Caption>[#OEXP_BoardShelf_UI.Save#]</Caption></Control>
+<Control><Type>CancelButton</Type><Name>CancelButton</Name><Caption>[#OEXP_BoardShelf_UI.Cancel#]</Caption></Control>
+</Controls></ControlGroup>
+</ControlGroups>
+<ControlGroupOrders><ControlGroupOrder isAutomatic="true" /></ControlGroupOrders>
+</Form>

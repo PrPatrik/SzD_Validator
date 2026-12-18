@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_PlantJournal_UI',N'OEXP_PlantJournal_Field',N'OEXP_PlantJournal_Validation',N'OEXP_PlantJournal_Enum');

@@ -1,0 +1,25 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 1,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_d3323558|d",
+        "Amount": "1.25",
+        "AmountInput": "1.25",
+        "Currency": "USD",
+        "Purpose": "Other",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": true,
+        "AmountHuf": "462.50",
+        "Deleted": 0
+      }
+    }
+  ]
+}

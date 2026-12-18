@@ -1,0 +1,42 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_330dd7292bf4464180a1f779aa4c033a_",
+  "label_sha256": "09AF2DB80FC1EC1DBD38BD48A5DDB2FD383C6129423F3949A4F0EE4A17E9C785",
+  "run_id": "a528d614b6b142cba2abd714c9282460",
+  "business_journal_format": "shared",
+  "writes_attempted": true,
+  "write_operations": [
+    {
+      "id": 1,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObjectOEXP_RecipeBoxRecipe",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 422
+    }
+  ],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_RecipeBoxRecipe]": null
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_RecipeBoxRecipe]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_RecipeBoxRecipe",
+      "key": "RecipeID",
+      "business_object": "BusinessObjectOEXP_RecipeBoxRecipe",
+      "marker_columns": [
+        "Title",
+        "Category",
+        "Instructions",
+        "Notes"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    }
+  ]
+}

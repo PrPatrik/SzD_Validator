@@ -1,0 +1,10 @@
+{
+  "database_name": "New",
+  "metadata_visible": 1,
+  "can_create_table": 1,
+  "can_alter_schema": 1,
+  "can_reference_user": 1,
+  "objects": [],
+  "labels": [],
+  "triggers": []
+}

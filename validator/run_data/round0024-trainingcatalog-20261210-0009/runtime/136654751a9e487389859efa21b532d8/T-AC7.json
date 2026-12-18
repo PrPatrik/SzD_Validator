@@ -1,0 +1,273 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 13,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_0db535a9|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 15,
+        "DurationMinutesInput": "15",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 13,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_0db535a9|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 13,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_0db535a9|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 15,
+        "DurationMinutesInput": "15",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 14,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_f4c4e4b3|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 2400,
+        "DurationMinutesInput": "2400",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 14,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_f4c4e4b3|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 14,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_f4c4e4b3|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 2400,
+        "DurationMinutesInput": "2400",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 16,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_0763617c|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 16,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 18,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_4f0e5553|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 18,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 20,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_dbaec0f7|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 20,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 22,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_0317da7a|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 22,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 24,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_d6fbe1df|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 24,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 26,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_836f8c04|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 26,
+      "committed_unchanged": true
+    }
+  ]
+}

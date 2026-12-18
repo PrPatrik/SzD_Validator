@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- T-AC14/T-AC15/T-AC17: the Trigger below is grounded VERBATIM on round-0005's
+     BusinessObject_OEXP_LeaveApproval_HRFinalization.xml — sourceObjectType="_ManagerApproval".
+     Both Approved and Rejected decisions converge to this same single terminal step (no
+     Condition-gated branch into a second target BO, unlike round-0006's RejectionNotice
+     example), matching the spec's own "a HR Rejected döntés is Closed-ra visz" requirement.
+     Same live-effectiveness caveat as the ManagerApproval BO applies. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <ParentBusinessObject />
+  <Caption>[#OEXP_LeaveFlow_BusinessObject.HRFinalization#]</Caption>
+  <DataTable>OEXP_LeaveFlowRequest_HRFinalization</DataTable>
+  <UniqueIDColumn>HRFinalizationID</UniqueIDColumn>
+  <Fields>
+    <Field name="HRFinalizationID" />
+    <Field name="HeadID" />
+    <Field name="HRDecision" />
+    <Field name="HRComment" />
+    <Field name="Done" />
+  </Fields>
+  <Triggers>
+    <Trigger action="Create" sourceBusinessObject="_OEXP_LeaveFlowRequest" sourceObjectType="_ManagerApproval" event="Done" />
+  </Triggers>
+  <Methods>
+    <!-- T-AC11-T-AC13: reject an unset HRDecision or empty/whitespace-only HRComment so Done is
+         never computed true and the request cannot silently close -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_LeaveFlow_BusinessObject.HRFinalization_Invalid#]"><![CDATA[
+DECLARE @HRDecision NVARCHAR(MAX) = N'[##Field.HRDecision##]'
+DECLARE @HRComment NVARCHAR(MAX) = N'[##Field.HRComment##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @HRDecision COLLATE Latin1_General_100_BIN2 NOT IN (N'Approved', N'Rejected')
+    OR DATALENGTH(@HRDecision) <> 2 * LEN(@HRDecision)
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.InvalidHRDecision#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@HRComment)), N'') IS NULL OR DATALENGTH(@HRComment) > 600
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.RequiredHRComment#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- T-AC7-T-AC9/T-AC15: the Created/RunSQL self-referencing Trigger below is grounded VERBATIM
+     on the live-confirmed baseline/BusinessObject_OEXP_Coin.xml exemplar (round-0008
+     01b-grounding.md): sourceObjectType is deliberately OMITTED, and a trivial always-true
+     <Condition> is present (round-0007's post-hoc fix note: a Trigger with no Condition never
+     dispatched live even though schema-valid). Per that grounding, this BusinessObject must also
+     be wrapped as Step[0] of its OWN Workflow.xml (WorkflowOEXPStockGuardMovement.1.xml); live
+     firing additionally requires a matching entry in the platform's SHARED Workflows.xml
+     registry (<ObjectType>OEXPStockGuardMovement</ObjectType>, matching the
+     "Workflow<ObjectType>.1.xml" filename per round-0007's root-cause fix) — that file is global
+     platform state outside this generation run's scope (no deployment authorized), so this
+     Trigger's schema validity is established here, but its LIVE effectiveness remains unverified
+     pending deployment + L1b. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_StockGuard_BusinessObject.Movement#]</Caption>
+  <Guid>8e2c6a94-3d71-4b8e-ac5f-2d9b7e4a1c63</Guid>
+  <DataTable>OEXP_StockGuardMovement</DataTable>
+  <UniqueIDColumn>MovementID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="MovementID" />
+    <Field name="ItemID" />
+    <Field name="Direction" />
+    <Field name="Quantity" />
+    <Field name="QuantityInput" />
+    <Field name="MovedOn">
+      <!-- T-AC14: new movements default to today; grounded verbatim on the real corpus
+           baseline/BusinessObjectProject.xml OrderDate field (type="Constant" return="datetime",
+           [##Special.Date##] token) -->
+      <DefaultValue type="Constant" return="datetime">[##Special.Date##]</DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Triggers>
+    <Trigger action="RunSQL" sourceBusinessObject="_OEXP_StockGuardMovement" event="Created">
+      <Condition type="SQL" return="boolean" default="false"><![CDATA[
+SELECT 'true'
+]]></Condition>
+      <SQL><![CDATA[
+DECLARE @ItemID INT = CAST('[##Field.ItemID##]' AS INT)
+DECLARE @Direction NVARCHAR(3) = N'[##Field.Direction##]'
+DECLARE @Quantity INT = CAST('[##Field.Quantity##]' AS INT)
+UPDATE [dbo].[OEXP_StockGuardItem]
+SET [CurrentStock] = [CurrentStock] + CASE WHEN @Direction = N'In' THEN @Quantity ELSE -@Quantity END
+WHERE [ItemID] = @ItemID
+    AND [Deleted] = 0
+]]></SQL>
+      <ForeignKey>MovementID</ForeignKey>
+    </Trigger>
+  </Triggers>
+  <Methods>
+    <!-- T-AC10/T-AC12/T-AC13: OnValidate runs BEFORE Create/Save and BEFORE the Trigger above, so
+         an out-of-range quantity or a stock-depleting Out movement is rejected and no row/trigger
+         side effect ever happens, grounded on the spec's own suggested
+         "CASE WHEN Direction=N'Out' AND (SELECT CurrentStock ...) < Quantity" grammar
+         (round-0009 ValidateRule EXISTS-style grounding) -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_StockGuard_BusinessObject.Movement_Invalid#]"><![CDATA[
+DECLARE @ItemID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.ItemID##]', N''))
+DECLARE @Direction NVARCHAR(MAX) = N'[##Field.Direction##]'
+DECLARE @QuantityRaw NVARCHAR(MAX) = N'[##Field.QuantityInput##]'
+DECLARE @Quantity INT
+IF DATALENGTH(@QuantityRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@QuantityRaw) = 2 * LEN(@QuantityRaw)
+    AND @QuantityRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Quantity = TRY_CONVERT(INT, @QuantityRaw)
+DECLARE @MovedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.MovedOn##]', N''))
+DECLARE @CurrentStock INT =
+(
+    SELECT item.[CurrentStock]
+    FROM [dbo].[OEXP_StockGuardItem] AS item
+    WHERE item.[ItemID] = @ItemID
+        AND item.[Deleted] = 0
+)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @ItemID IS NULL OR @CurrentStock IS NULL
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.InvalidItem#]'
+ELSE IF @Direction COLLATE Latin1_General_100_BIN2 NOT IN (N'In', N'Out')
+    OR DATALENGTH(@Direction) <> 2 * LEN(@Direction)
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.InvalidDirection#]'
+ELSE IF @Quantity IS NULL OR @Quantity NOT BETWEEN 1 AND 99999
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Quantity##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Quantity##]', N'')) <> @Quantity
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.InvalidQuantity#]'
+ELSE IF @MovedOn IS NULL
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.RequiredMovedOn#]'
+ELSE IF @Direction = N'Out' AND @CurrentStock < @Quantity
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.InsufficientStock#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

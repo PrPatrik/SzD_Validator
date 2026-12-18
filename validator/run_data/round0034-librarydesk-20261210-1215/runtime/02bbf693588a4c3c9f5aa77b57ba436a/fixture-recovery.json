@@ -1,0 +1,143 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_adb4f98f5c674c2584148015e59edd21_",
+  "label_sha256": "2C0A529D410BD096DD0EFC46FE1BD216200ED7B87E842A138F4E9F03021C9A78",
+  "run_id": "5fc10131cdf946a988cd182b99d149ff",
+  "business_journal_format": "shared",
+  "writes_attempted": true,
+  "write_operations": [
+    {
+      "id": 1,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_LibraryDeskBook",
+      "state": "resolved",
+      "response_ids": [
+        1
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 2,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_LibraryDeskBook",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 3,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_LibraryDeskLoan",
+      "state": "resolved",
+      "response_ids": [
+        1
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 4,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_LibraryDeskLoan",
+      "state": "resolved",
+      "response_ids": [
+        2
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 5,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_LibraryDeskLoan",
+      "state": "resolved",
+      "response_ids": [
+        6
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 6,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_LibraryDeskLoan",
+      "state": "resolved",
+      "response_ids": [
+        7
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 7,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_LibraryDeskReturn",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 422
+    }
+  ],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_LibraryDeskBook]": null,
+    "[dbo].[OEXP_LibraryDeskLoan]": null,
+    "[dbo].[OEXP_LibraryDeskReturn]": null
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_LibraryDeskBook]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_LibraryDeskLoan]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_LibraryDeskReturn]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_LibraryDeskReturn",
+      "key": "ReturnID",
+      "business_object": "BusinessObject_OEXP_LibraryDeskReturn",
+      "marker_columns": [],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_LibraryDeskLoan",
+      "key": "LoanID",
+      "business_object": "BusinessObject_OEXP_LibraryDeskLoan",
+      "marker_columns": [
+        "ReaderName"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "table": "OEXP_LibraryDeskBook",
+      "key": "BookID",
+      "business_object": "BusinessObject_OEXP_LibraryDeskBook",
+      "marker_columns": [
+        "Title",
+        "Author",
+        "Status"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "T-AC6",
+  "criterion_id": "T-AC6",
+  "status": "BLOCKED",
+  "message": "Localized native caption is unavailable.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 11,
+        "PreviousValue": 0,
+        "PreviousValueInput": "0",
+        "CurrentValue": 99999999,
+        "CurrentValueInput": "99999999",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 99999999,
+        "Cost": "1249999987.5000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 11,
+        "PreviousValue": 1,
+        "PreviousValueInput": "1",
+        "CurrentValue": 99999999,
+        "CurrentValueInput": "99999999",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 99999998,
+        "Cost": "1249999975.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 11,
+        "PreviousValue": 0,
+        "PreviousValueInput": "0",
+        "CurrentValue": 99999999,
+        "CurrentValueInput": "99999999",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 99999999,
+        "Cost": "1249999987.5000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 12,
+        "PreviousValue": 99999999,
+        "PreviousValueInput": "99999999",
+        "CurrentValue": 99999999,
+        "CurrentValueInput": "99999999",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 0,
+        "Cost": "0.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 12,
+        "PreviousValue": 1,
+        "PreviousValueInput": "1",
+        "CurrentValue": 99999999,
+        "CurrentValueInput": "99999999",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 99999998,
+        "Cost": "1249999975.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 12,
+        "PreviousValue": 99999999,
+        "PreviousValueInput": "99999999",
+        "CurrentValue": 99999999,
+        "CurrentValueInput": "99999999",
+        "UnitPrice": "12.5000",
+        "UnitPriceInput": "12.5000",
+        "Consumption": 0,
+        "Cost": "0.0000",
+        "Deleted": 0
+      }
+    }
+  ]
+}

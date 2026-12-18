@@ -1,0 +1,51 @@
+{
+  "id": "T-AC6",
+  "criterion_id": "T-AC6",
+  "status": "BLOCKED",
+  "message": "Native split master/detail roles are absent or ambiguous.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "order",
+      "id": 17,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "order",
+      "id": 18,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "order",
+      "id": 19,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 1,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 2,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 3,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 4,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    }
+  ]
+}

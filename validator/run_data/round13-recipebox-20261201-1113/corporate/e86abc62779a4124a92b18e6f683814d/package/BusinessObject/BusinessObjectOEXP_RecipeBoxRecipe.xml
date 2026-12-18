@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <Caption>[#OEXP_RecipeBox_BusinessObject.Recipe#]</Caption>
+    <Guid>2b7619a2-7f6d-4c28-9c31-5f84b92fc013</Guid>
+    <DataTable>OEXP_RecipeBoxRecipe</DataTable>
+    <UniqueIDColumn>RecipeID</UniqueIDColumn>
+    <FillAuditFields>true</FillAuditFields>
+    <Fields>
+        <Field name="RecipeID" />
+        <Field name="Title" />
+        <Field name="Category" />
+        <Field name="PrepMinutes" />
+        <Field name="CookMinutes" />
+        <Field name="TotalMinutes" />
+        <Field name="Servings">
+            <DefaultValue type="Constant" return="int" default="2">2</DefaultValue>
+        </Field>
+        <Field name="Instructions" />
+        <Field name="Notes" />
+        <Field name="Created" />
+        <Field name="CreatedByID" />
+        <Field name="LastModified" />
+        <Field name="LastModifiedByID" />
+    </Fields>
+    <Methods>
+        <OnValidate type="SQL" return="string" default="[#OEXP_RecipeBox_BusinessObject.ValidationFailed#]"><![CDATA[
+            DECLARE @PrepMinutes INT = TRY_CONVERT(INT, NULLIF(N'[##Field.PrepMinutes##]', N''))
+            DECLARE @CookMinutes INT = TRY_CONVERT(INT, NULLIF(N'[##Field.CookMinutes##]', N''))
+            DECLARE @Servings INT = TRY_CONVERT(INT, NULLIF(N'[##Field.Servings##]', N''))
+            DECLARE @TotalMinutes INT = TRY_CONVERT(INT, NULLIF(N'[##Field.TotalMinutes##]', N''))
+
+            SELECT CASE
+                WHEN LEN(LTRIM(RTRIM(N'[##Field.Title##]'))) = 0
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.TitleRequired#]'
+                WHEN LEN(N'[##Field.Title##]') > 200
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.TitleTooLong#]'
+                WHEN N'[##Field.Category##]' NOT IN (N'Soup', N'MainCourse', N'Dessert')
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.CategoryRequired#]'
+                WHEN @PrepMinutes IS NULL OR @PrepMinutes < 0 OR @PrepMinutes > 1440
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.PrepMinutesRange#]'
+                WHEN @CookMinutes IS NULL OR @CookMinutes < 0 OR @CookMinutes > 1440
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.CookMinutesRange#]'
+                WHEN @Servings IS NULL OR @Servings < 1 OR @Servings > 100
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.ServingsRange#]'
+                WHEN LEN(LTRIM(RTRIM(N'[##Field.Instructions##]'))) = 0
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.InstructionsRequired#]'
+                WHEN LEN(N'[##Field.Instructions##]') > 2000
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.InstructionsTooLong#]'
+                WHEN LEN(N'[##Field.Notes##]') > 500
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.NotesTooLong#]'
+                WHEN @TotalMinutes IS NULL OR @TotalMinutes <> @PrepMinutes + @CookMinutes
+                    THEN N'[#OEXP_RecipeBox_BusinessObject.TotalMinutesMismatch#]'
+                ELSE N''
+            END
+        ]]></OnValidate>
+    </Methods>
+</BusinessObject>

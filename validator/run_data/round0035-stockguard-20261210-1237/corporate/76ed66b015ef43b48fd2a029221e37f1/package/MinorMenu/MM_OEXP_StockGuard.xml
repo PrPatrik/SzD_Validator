@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_StockGuardItemList</ResourceName>
+      <Caption>[#OEXP_StockGuard_MM.ItemList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_StockGuardMovementList</ResourceName>
+      <Caption>[#OEXP_StockGuard_MM.MovementList#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

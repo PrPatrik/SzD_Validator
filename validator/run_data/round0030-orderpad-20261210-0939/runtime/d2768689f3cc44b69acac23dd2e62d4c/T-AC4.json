@@ -1,0 +1,32 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 7,
+        "OrderNumber": "O59f97b4177e74819b755",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_4144e742|o",
+        "Status": "Draft",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "CustomerName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "CustomerName",
+      "record_id": 7,
+      "committed_unchanged": true
+    }
+  ]
+}

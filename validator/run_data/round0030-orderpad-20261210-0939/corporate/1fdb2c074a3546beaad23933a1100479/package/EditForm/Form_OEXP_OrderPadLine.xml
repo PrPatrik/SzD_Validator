@@ -1,0 +1,266 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_OrderPad_EditForm.Line_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_OrderPadLine</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_OrderPadLineEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_OrderID">
+      <Rules>
+        <!-- T-AC7: Order selection is mandatory; '0' guards the lookup's empty-FK state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.OrderID##]' == '' || '[##Field.OrderID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_OrderID</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Line_Order#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC7: real QueryTextBox lookup against OEXP_OrderPadOrder, grounded
+               verbatim on round-0003's proven live QueryTextBox grammar -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_OrderID</Name>
+          <BindingName>OrderID</BindingName>
+          <Screen>Screen_OEXP_OrderPadOrderQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_OrderPadOrderQTB</DataDefinition>
+          <KeyColumnDefinition>ord.OrderID</KeyColumnDefinition>
+          <ValueColumn>OrderNumber</ValueColumn>
+          <Width>250</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ProductName">
+      <Rules>
+        <!-- T-AC8: reject empty or whitespace-only product name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ProductName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ProductName</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Line_ProductName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ProductName</Name>
+          <BindingName>ProductName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_QuantityInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.QuantityInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_QuantityInput</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Line_Quantity#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_QuantityInput</Name>
+          <BindingName>QuantityInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC10: digits only, 1..9999, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.QuantityInput##]'
+DECLARE @Quantity INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Quantity = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Quantity IS NULL OR @Quantity NOT BETWEEN 1 AND 9999
+    THEN N'[#OEXP_OrderPad_BusinessObject.InvalidQuantity#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_UnitPriceInput">
+      <Rules>
+        <!-- T-AC11: '0.00' is a non-empty string, so UnitPrice=0.00 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.UnitPriceInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_UnitPriceInput</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Line_UnitPrice#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_UnitPriceInput</Name>
+          <BindingName>UnitPriceInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC12: digits with at most one '.'/',' and at most 2 decimals, 0.00..9999999.99 -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @UnitPrice IS NULL OR @UnitPrice NOT BETWEEN 0.00 AND 9999999.99
+    THEN N'[#OEXP_OrderPad_BusinessObject.InvalidUnitPrice#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Quantity">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Quantity</Name>
+          <BindingName>Quantity</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.QuantityInput##]'
+DECLARE @Quantity INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Quantity = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Quantity BETWEEN 1 AND 9999 THEN @Quantity END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_UnitPrice">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_UnitPrice</Name>
+          <BindingName>UnitPrice</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @UnitPrice BETWEEN 0.00 AND 9999999.99 THEN @UnitPrice END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LineTotal">
+      <!-- Derived value: visible, read-only; the server-saved value is the oracle, per spec -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_LineTotal</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Line_LineTotal#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_LineTotal</Name>
+          <BindingName>LineTotal</BindingName>
+          <Precision>2</Precision>
+          <!-- T-AC13/T-AC14: Quantity x UnitPrice, round-0002-grounded single-record
+               ComputedValue -->
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @QuantityRaw NVARCHAR(MAX) = N'[##Field.QuantityInput##]'
+DECLARE @Quantity INT
+IF DATALENGTH(@QuantityRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@QuantityRaw) = 2 * LEN(@QuantityRaw)
+    AND @QuantityRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Quantity = TRY_CONVERT(INT, @QuantityRaw)
+DECLARE @UnitPriceRaw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @UnitPriceNormalized NVARCHAR(MAX) = REPLACE(@UnitPriceRaw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,2)
+IF @UnitPriceRaw IS NOT NULL
+    AND DATALENGTH(@UnitPriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@UnitPriceRaw) = 2 * LEN(@UnitPriceRaw)
+    AND @UnitPriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@UnitPriceNormalized) - LEN(REPLACE(@UnitPriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @UnitPriceNormalized) = 0
+        OR LEN(@UnitPriceNormalized) - CHARINDEX(N'.', @UnitPriceNormalized) BETWEEN 1 AND 2)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,2), @UnitPriceNormalized)
+SELECT CASE WHEN @Quantity IS NOT NULL AND @UnitPrice IS NOT NULL
+    THEN CONVERT(DECIMAL(18,2), ROUND(CONVERT(DECIMAL(28,2), @Quantity) * @UnitPrice, 2)) END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LineID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_LineID</Name>
+          <BindingName>LineID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Line_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Line_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

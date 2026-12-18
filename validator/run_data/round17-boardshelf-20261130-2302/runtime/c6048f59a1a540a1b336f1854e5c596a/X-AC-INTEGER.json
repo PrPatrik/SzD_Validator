@@ -1,0 +1,43 @@
+{
+  "id": "X-AC-INTEGER",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "MinPlayers",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MinPlayers",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MaxPlayers",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MaxPlayers",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DurationMinutes",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

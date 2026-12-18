@@ -1,0 +1,41 @@
+{
+  "id": "T-AC11",
+  "criterion_id": "T-AC11",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 43,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_12763ace|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": false,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 43,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_12763ace|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    }
+  ]
+}

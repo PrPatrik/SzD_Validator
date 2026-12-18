@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>Database</SourceType>
+  <Source>
+    <Database>
+      <SelectionString><![CDATA[
+SELECT episode.[EpisodeID] AS [ID],
+    episode.[Title] + N' | ' + CONVERT(NVARCHAR(10), episode.[RecordingDate], 23)
+        + N' | #' + CONVERT(NVARCHAR(20), episode.[EpisodeID]) AS [Value]
+FROM [dbo].[OEXP_AudioWorkshopEpisode] AS episode
+WHERE episode.[Deleted] = 0 AND 1=1
+ORDER BY episode.[RecordingDate], episode.[EpisodeID]
+]]></SelectionString>
+      <KeyColumnDefinition>episode.[EpisodeID]</KeyColumnDefinition>
+      <KeyColumn>ID</KeyColumn>
+      <ValueColumn>Value</ValueColumn>
+    </Database>
+  </Source>
+</ComboDefinition>

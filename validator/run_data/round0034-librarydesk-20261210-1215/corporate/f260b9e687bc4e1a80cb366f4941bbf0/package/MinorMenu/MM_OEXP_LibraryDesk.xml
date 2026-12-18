@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_LibraryDeskBookList</ResourceName>
+      <Caption>[#OEXP_LibraryDesk_MM.BookList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_LibraryDeskLoanList</ResourceName>
+      <Caption>[#OEXP_LibraryDesk_MM.LoanList#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

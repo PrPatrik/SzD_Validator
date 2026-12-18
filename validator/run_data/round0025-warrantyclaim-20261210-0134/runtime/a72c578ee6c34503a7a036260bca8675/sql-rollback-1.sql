@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_WarrantyClaim_BusinessObject',N'OEXP_WarrantyClaim_Component',N'OEXP_WarrantyClaim_DisplayDefinition',N'OEXP_WarrantyClaim_EditForm',N'OEXP_WarrantyClaim_Enum',N'OEXP_WarrantyClaim_MM',N'OEXP_WarrantyClaim_Screen');

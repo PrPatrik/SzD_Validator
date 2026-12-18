@@ -1,0 +1,89 @@
+{
+  "format_version": "1",
+  "run_id": "a54663d65c0b439bb90d75b8c71d8f6d",
+  "package_hash": "2323b678988eecdadf52de61dfba7cda2ad16b16181d6bba778fb0a4cb038b5c",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "3a49f9e73a4b9ec59665bf7a46a6598d432f92f5b42fcc55c635dca33c4c5002",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "c49c92fe5460bca2af9d0fa15e65572dd24d1224c6f7aa46e5546d60067ba51f"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "26e1e03e41050b51dfefa0c44872cb3fd04a7206cfe6488cc779d887fffc810f",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "1659b3fca5a547a4949f7a64a9ac513cc1aba698d1b435b64a34ba6d3f26f8fe"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_DonationDriveDonation.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_DonationDriveCurrency.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_DonationDrivePurpose.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_DonationDriveDonationEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_DonationDriveDonationList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_DonationDriveDonationEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_DonationDriveDonationList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_DonationDriveDonationList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_DonationDriveDonation.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_DonationDrive.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_DonationDrive.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_DonationDriveDonationEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_DonationDriveDonationList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "8f40775035b075bf377857794c541c412d9c63b19ee9fdc432ac4f88baff5344"
+}

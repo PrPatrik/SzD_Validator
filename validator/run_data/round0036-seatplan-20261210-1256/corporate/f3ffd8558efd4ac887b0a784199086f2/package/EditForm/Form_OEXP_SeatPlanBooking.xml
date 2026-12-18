@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_SeatPlan_EditForm.Booking_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_SeatPlanBooking</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_SeatPlanBookingEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_EventID">
+      <Rules>
+        <!-- T-AC6: event selection is mandatory; '0' guards the lookup's empty-FK state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.EventID##]' == '' || '[##Field.EventID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_EventID</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Booking_Event#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC6: real QueryTextBox lookup against OEXP_SeatPlanEvent, grounded verbatim on
+               round-0003's proven live QueryTextBox grammar -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_EventID</Name>
+          <BindingName>EventID</BindingName>
+          <Screen>Screen_OEXP_SeatPlanEventQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_SeatPlanEventQTB</DataDefinition>
+          <KeyColumnDefinition>event.EventID</KeyColumnDefinition>
+          <ValueColumn>EventName</ValueColumn>
+          <Width>280</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_GuestName">
+      <Rules>
+        <!-- T-AC7: reject empty or whitespace-only guest name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.GuestName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_GuestName</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Booking_GuestName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_GuestName</Name>
+          <BindingName>GuestName</BindingName>
+          <MaxLength>100</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_SeatNumberInput">
+      <Rules>
+        <!-- T-AC8: reject empty SeatNumber -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.SeatNumberInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_SeatNumberInput</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Booking_SeatNumber#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SeatNumberInput</Name>
+          <BindingName>SeatNumberInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC9/T-AC10: digits only, >= 1, no silent rounding. The upper bound depends on the
+               selected event's own Seats value, so the full range check (and the one-active-
+               booking-per-seat rule) is enforced only in the BO OnValidate, which has both
+               EventID and SeatNumber together. -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.SeatNumberInput##]'
+DECLARE @SeatNumber INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @SeatNumber = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @SeatNumber IS NULL OR @SeatNumber < 1
+    THEN N'[#OEXP_SeatPlan_BusinessObject.InvalidSeatNumber#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_SeatNumber">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SeatNumber</Name>
+          <BindingName>SeatNumber</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.SeatNumberInput##]'
+DECLARE @SeatNumber INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @SeatNumber = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @SeatNumber >= 1 THEN @SeatNumber END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Status">
+      <Rules>
+        <!-- T-AC16: no default-value gap in practice (BO default already supplies Reserved), but
+             required nonetheless so an explicitly blanked Status is rejected -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Status##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Status</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Booking_Status#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Status</Name>
+          <BindingName>Status</BindingName>
+          <ComboDefinition>Combo_OEXP_SeatPlanStatus</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_BookingID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_BookingID</Name>
+          <BindingName>BookingID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Booking_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_SeatPlan_EditForm.Booking_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

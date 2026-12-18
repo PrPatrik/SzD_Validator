@@ -1,0 +1,118 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "BLOCKED",
+  "message": "Split native master/detail roles are absent or ambiguous.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 29,
+        "Plate": "67c7c8023d80",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_A",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 30,
+        "Plate": "2eb879a7987f",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_B",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 31,
+        "Plate": "9fc5dd8a6f1d",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_C",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 1,
+        "VehicleID": 30,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 60000,
+        "OdometerKmInput": "60000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 2,
+        "VehicleID": 30,
+        "ServicedOn": "2026-09-15",
+        "WorkType": "Brakes",
+        "OdometerKm": 75000,
+        "OdometerKmInput": "75000",
+        "Cost": "18000.50",
+        "CostInput": "18000.50",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 3,
+        "VehicleID": 30,
+        "ServicedOn": "2026-06-10",
+        "WorkType": "General",
+        "OdometerKm": 68000,
+        "OdometerKmInput": "68000",
+        "Cost": "0.00",
+        "CostInput": "0.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 4,
+        "VehicleID": 31,
+        "ServicedOn": "2026-01-05",
+        "WorkType": "Tires",
+        "OdometerKm": 140000,
+        "OdometerKmInput": "140000",
+        "Cost": "9000.00",
+        "CostInput": "9000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

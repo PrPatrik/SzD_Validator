@@ -1,0 +1,29 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 2,
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": null,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ItemCode",
+      "record_id": 2,
+      "committed_unchanged": true
+    }
+  ]
+}

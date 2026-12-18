@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Head/Step workflow chain, grounded VERBATIM on round-0005's non-branching 3-step
+     BusinessObject_OEXP_LeaveApproval_Head.xml (the closer precedent: round-0037's HR
+     "Rejected" decision converges to the same Closed terminal step as "Approved", so no
+     Condition-gated branching Trigger is needed, unlike round-0006's branching variant).
+     Per that grounding: no Guid, no FillAuditFields, no Deleted/audit columns — Head/Step chain
+     BusinessObjects in the corpus carry ONLY the bare listed Fields; this BO deliberately
+     mirrors that exact shape rather than this repo's usual flat/master-detail convention. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <ParentBusinessObject />
+  <Caption>[#OEXP_LeaveFlow_BusinessObject.Head#]</Caption>
+  <DataTable>OEXP_LeaveFlowRequest_Head</DataTable>
+  <UniqueIDColumn>HeadID</UniqueIDColumn>
+  <Fields>
+    <Field name="HeadID" />
+    <Field name="EmployeeName" />
+    <Field name="FromDate" />
+    <Field name="ToDate" />
+    <Field name="Reason" />
+    <Field name="Done" />
+  </Fields>
+  <Methods>
+    <!-- T-AC2-T-AC6: submission-step field validation. Not shown in the round-0005/0006
+         grounding exemplars (which omit Methods entirely), but reuses the already-proven
+         OnValidate type="SQL" return="string" grammar from every flat-entity round. -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_LeaveFlow_BusinessObject.Head_Invalid#]"><![CDATA[
+DECLARE @EmployeeName NVARCHAR(MAX) = N'[##Field.EmployeeName##]'
+DECLARE @FromDate DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.FromDate##]', N''))
+DECLARE @ToDate DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ToDate##]', N''))
+DECLARE @Reason NVARCHAR(MAX) = N'[##Field.Reason##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@EmployeeName)), N'') IS NULL OR DATALENGTH(@EmployeeName) > 200
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.RequiredEmployeeName#]'
+ELSE IF @FromDate IS NULL
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.RequiredFromDate#]'
+ELSE IF @ToDate IS NULL
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.RequiredToDate#]'
+ELSE IF @ToDate < @FromDate
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.InvalidToDate#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@Reason)), N'') IS NULL OR DATALENGTH(@Reason) > 600
+    SET @Message = N'[#OEXP_LeaveFlow_BusinessObject.RequiredReason#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

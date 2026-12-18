@@ -1,0 +1,15 @@
+{
+  "id": "X-AC-READONLY",
+  "criterion_id": "X-AC-READONLY",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 41,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    }
+  ]
+}

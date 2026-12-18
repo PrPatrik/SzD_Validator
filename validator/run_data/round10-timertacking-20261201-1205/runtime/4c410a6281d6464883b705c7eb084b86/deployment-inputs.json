@@ -1,0 +1,159 @@
+{
+  "format_version": "1",
+  "run_id": "ee582321d056477b990e12359a31e9e4",
+  "package_hash": "063dda37d6aca0e581d57da572f332337bc859a89130bd29f1511c33960ccc8b",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "0a006c6a2cb2c9da557059af55cc8710f6593e7ad6e448dc45b097fe1758d14d",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "760936e0c0694e7b0172be96643f48a42ddeaeeda2db994cc77b6ff2b76d6a86"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "1f095fd317821c1e96c9a540ecb39f36d7f65837fd5b97a996e524e360320305",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "1fccb6870efff7edef304a689ac5c43abfc7ef1cc210f8891c871367116ce69b"
+    },
+    {
+      "forward": "sql-forward-2.sql",
+      "forward_sha256": "e15999cd916ebe2efcd875030b2eec327352ad6f82716bf60c415e626ca01ce3",
+      "rollback": "sql-rollback-2.sql",
+      "rollback_sha256": "2173338e78790e0e389b061de070d188f35ae5ea53c2bd3d19a20658303f9dbf"
+    },
+    {
+      "forward": "sql-forward-3.sql",
+      "forward_sha256": "7ebd05f0a879286e1c5c2bfecf2558c102c04831aa3d5cf71a8bff80dc9d7ce8",
+      "rollback": "sql-rollback-3.sql",
+      "rollback_sha256": "f3d7031907a35b9e31db3fe7a88856e7723942b140e180db98374d5d79b97728"
+    },
+    {
+      "forward": "sql-forward-4.sql",
+      "forward_sha256": "40640b8965b4b4606820de96492037989ae2612304c4be85dab50bc0511f754e",
+      "rollback": "sql-rollback-4.sql",
+      "rollback_sha256": "8e39d19ba6b9115f771a384efdaef747b115027b4bbd940b6be9c47c7ec640c8"
+    },
+    {
+      "forward": "sql-forward-5.sql",
+      "forward_sha256": "bea837d2de1c31709659252d613a4e621bc959ceb5a1631e95bb008218b36d37",
+      "rollback": "sql-rollback-5.sql",
+      "rollback_sha256": "3848af09ee9660715cf0604f064826a73ebe85202c25026d7b26154f7957ce09"
+    },
+    {
+      "forward": "sql-forward-6.sql",
+      "forward_sha256": "6a81bf7d621af918c5a308ecbe3e1177cb44b0f6e02d50261deaba45aff38e81",
+      "rollback": "sql-rollback-6.sql",
+      "rollback_sha256": "2aefed1f4ff755fe1212b990ec8e14af77fed746b46ad88e75d10a3cdce88f07"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/ComboDefinition_OEXP_TimeEntryStatus.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_ApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_EmployeeEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_WeeklyTimesheet.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_TimeEntryApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_TimeEntryApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_ApprovalQueue.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_Employee.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_EmployeeEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_TimeEntry.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_WeeklyTimesheet.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "fd0afcdf0a7f9ea3fe66c28884a34f48830944b2c6b8d689485fa93a4664ff65"
+}

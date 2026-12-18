@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_OrderPadLine] AS line
+INNER JOIN [dbo].[OEXP_OrderPadOrder] AS ord
+    ON ord.[OrderID] = line.[OrderID]
+    AND ord.[Deleted] = 0
+WHERE line.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="OrderNumber">
+      <Definition><![CDATA[
+ord.[OrderNumber]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="ProductName">
+      <Definition><![CDATA[
+line.[ProductName]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="Quantity">
+      <Definition><![CDATA[
+line.[Quantity]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="UnitPrice">
+      <Definition><![CDATA[
+line.[UnitPrice]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="LineTotal">
+      <Definition><![CDATA[
+line.[LineTotal]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+    </Column>
+    <Column name="LineID">
+      <Definition><![CDATA[
+line.[LineID]
+]]></Definition>
+      <IdColumn>LineID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_OrderPadLine_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

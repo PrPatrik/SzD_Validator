@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_RoomPlanner_BusinessObject.Room#]</Caption>
+  <Guid>7aa2b6a9-5162-47df-9c98-1347c7f0710a</Guid>
+  <DataTable>OEXP_RoomPlannerRoom</DataTable>
+  <UniqueIDColumn>RoomID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="RoomID" />
+    <Field name="RoomName" />
+    <Field name="Floor" />
+    <Field name="FloorInput" />
+    <Field name="Capacity" />
+    <Field name="CapacityInput" />
+    <Field name="Equipment" />
+    <Field name="IsAccessible">
+      <!-- T-AC2: new records default to accessible -->
+      <DefaultValue type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></DefaultValue>
+    </Field>
+    <Field name="Status">
+      <!-- T-AC2: new records default to Free -->
+      <DefaultValue type="Constant" return="string" default="">Free</DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_RoomPlanner_BusinessObject.Room_Invalid#]"><![CDATA[
+DECLARE @RoomName NVARCHAR(MAX) = N'[##Field.RoomName##]'
+DECLARE @FloorRaw NVARCHAR(MAX) = N'[##Field.FloorInput##]'
+DECLARE @Floor INT
+DECLARE @FloorDigits NVARCHAR(MAX) = CASE WHEN LEFT(@FloorRaw, 1) = N'-' THEN SUBSTRING(@FloorRaw, 2, 4000) ELSE @FloorRaw END
+IF DATALENGTH(@FloorRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@FloorRaw) = 2 * LEN(@FloorRaw)
+    AND DATALENGTH(@FloorDigits) >= 2
+    AND @FloorDigits COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Floor = TRY_CONVERT(INT, @FloorRaw)
+DECLARE @CapacityRaw NVARCHAR(MAX) = N'[##Field.CapacityInput##]'
+DECLARE @Capacity INT
+IF DATALENGTH(@CapacityRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CapacityRaw) = 2 * LEN(@CapacityRaw)
+    AND @CapacityRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Capacity = TRY_CONVERT(INT, @CapacityRaw)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@RoomName)), N'') IS NULL OR DATALENGTH(@RoomName) > 160
+    SET @Message = N'[#OEXP_RoomPlanner_BusinessObject.RequiredRoomName#]'
+ELSE IF @Floor IS NULL OR @Floor NOT BETWEEN -2 AND 30
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Floor##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Floor##]', N'')) <> @Floor
+    SET @Message = N'[#OEXP_RoomPlanner_BusinessObject.InvalidFloor#]'
+ELSE IF @Capacity IS NULL OR @Capacity NOT BETWEEN 1 AND 500
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Capacity##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Capacity##]', N'')) <> @Capacity
+    SET @Message = N'[#OEXP_RoomPlanner_BusinessObject.InvalidCapacity#]'
+ELSE IF N'[##Field.Equipment##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'None', N'Projector', N'VideoConference', N'Both')
+    OR DATALENGTH(N'[##Field.Equipment##]') <> 2 * LEN(N'[##Field.Equipment##]')
+    SET @Message = N'[#OEXP_RoomPlanner_BusinessObject.InvalidEquipment#]'
+ELSE IF LOWER(N'[##Field.IsAccessible##]') COLLATE Latin1_General_100_BIN2 NOT IN (N'false', N'true', N'0', N'1')
+    OR DATALENGTH(N'[##Field.IsAccessible##]') <> 2 * LEN(N'[##Field.IsAccessible##]')
+    SET @Message = N'[#OEXP_RoomPlanner_BusinessObject.InvalidIsAccessible#]'
+ELSE IF N'[##Field.Status##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Free', N'Occupied', N'Maintenance')
+    OR DATALENGTH(N'[##Field.Status##]') <> 2 * LEN(N'[##Field.Status##]')
+    SET @Message = N'[#OEXP_RoomPlanner_BusinessObject.InvalidStatus#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

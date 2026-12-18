@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <ParentBusinessObject />
+    <Caption>[#OEXP_BusinessObject.TimeEntry#]</Caption>
+    <Guid>98c1b3bd-4d3c-4aab-9818-b6b8af651e10</Guid>
+    <DataTable>OEXP_TimeEntry</DataTable>
+    <UniqueIDColumn>TimeEntryID</UniqueIDColumn>
+    <FillAuditFields>true</FillAuditFields>
+    <Fields>
+        <Field name="TimeEntryID" />
+        <Field name="EmployeeID">
+            <DefaultValue type="SQL" return="int" default=""><![CDATA[
+SELECT [EmployeeID] FROM [dbo].[OEXP_Employee]
+WHERE [UserID] = [##Session.UserID##] AND [Deleted] = 0
+            ]]></DefaultValue>
+        </Field>
+        <Field name="WeekStartDate" />
+        <Field name="TotalHours" />
+        <Field name="Note" />
+        <Field name="RejectionNote" />
+        <Field name="Status">
+            <DefaultValue type="Constant" return="string" default="Piszkozat">Piszkozat</DefaultValue>
+        </Field>
+        <Field name="Created" />
+        <Field name="CreatedByID" />
+        <Field name="LastModified" />
+        <Field name="LastModifiedByID" />
+    </Fields>
+    <Rights>
+        <Delete type="Constant" return="boolean" default="false">false</Delete>
+        <Modify type="SQL" return="boolean" default="false"><![CDATA[
+SELECT CASE WHEN EXISTS
+(
+    SELECT 1 FROM [dbo].[OEXP_TimeEntry] AS [t]
+    INNER JOIN [dbo].[OEXP_Employee] AS [e] ON [e].[EmployeeID] = [t].[EmployeeID]
+    WHERE [t].[TimeEntryID] = TRY_CONVERT(INT, N'[##Field.TimeEntryID##]')
+        AND [t].[Status] = N'Piszkozat' AND [t].[Deleted] = 0
+        AND [e].[Deleted] = 0 AND [e].[UserID] = [##Session.UserID##]
+) THEN 1 ELSE 0 END
+        ]]></Modify>
+    </Rights>
+    <Methods>
+        <OnValidate type="SQL" return="string" default=""><![CDATA[
+DECLARE @TimeEntryID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.TimeEntryID##]', N''))
+DECLARE @EmployeeID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.EmployeeID##]', N''))
+DECLARE @Invalid BIT = 0
+IF TRY_CONVERT(DATETIME, NULLIF(N'[##Field.WeekStartDate##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(5, 2), NULLIF(N'[##Field.TotalHours##]', N'')) IS NULL
+    SET @Invalid = 1
+IF NOT EXISTS (SELECT 1 FROM [dbo].[OEXP_Employee] WHERE [EmployeeID] = @EmployeeID AND [UserID] = [##Session.UserID##] AND [Deleted] = 0)
+    SET @Invalid = 1
+IF N'[##Field.Status##]' <> N'Piszkozat'
+    SET @Invalid = 1
+IF @TimeEntryID IS NOT NULL AND EXISTS
+    (SELECT 1 FROM [dbo].[OEXP_TimeEntry] WHERE [TimeEntryID] = @TimeEntryID AND ([Status] <> N'Piszkozat' OR [EmployeeID] <> @EmployeeID OR [Deleted] = 1))
+    SET @Invalid = 1
+SELECT CASE WHEN @Invalid = 1 THEN
+    COALESCE((SELECT [Label] FROM [dbo].[FSYS_LabelLookup] WHERE [TableName] = N'OEXP_Message' AND [FieldName] = N'TimeEntryLocked' AND [Lang] = N'[##Session.Language##]' AND [Deleted] = 0 AND [LookupID] = 0 AND [Department] = 0), N'[#OEXP_Message.TimeEntryLocked#]')
+    ELSE N'' END
+        ]]></OnValidate>
+    </Methods>
+</BusinessObject>

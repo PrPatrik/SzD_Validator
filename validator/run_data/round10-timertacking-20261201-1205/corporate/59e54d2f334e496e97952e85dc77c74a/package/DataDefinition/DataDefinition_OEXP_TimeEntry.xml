@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+    <SqlSelect><![CDATA[
+FROM [dbo].[OEXP_TimeEntry] AS [t]
+INNER JOIN [dbo].[OEXP_Employee] AS [e] ON [e].[EmployeeID] = [t].[EmployeeID]
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS [statusLabel]
+    ON [statusLabel].[TableName] = N'OEXP_Status'
+    AND [statusLabel].[FieldName] = CASE [t].[Status] WHEN N'Piszkozat' THEN N'Draft' WHEN N'Beküldve' THEN N'Submitted' WHEN N'Jóváhagyva' THEN N'Approved' WHEN N'Elutasítva' THEN N'Rejected' END
+    AND [statusLabel].[Lang] = N'[##Session.Language##]' AND [statusLabel].[Deleted] = 0
+    AND [statusLabel].[LookupID] = 0 AND [statusLabel].[Department] = 0
+WHERE [t].[Deleted] = 0 AND [e].[Deleted] = 0
+    AND [e].[UserID] = [##Session.UserID##] AND 1=1
+    ]]></SqlSelect>
+    <Columns>
+        <Column name="TimeEntryID">
+            <Definition>[t].[TimeEntryID]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+            <OutFilter>
+                <Alias>OEXP_TimeEntry_ID</Alias>
+                <Type>Out</Type>
+            </OutFilter>
+        </Column>
+        <Column name="EmployeeID">
+            <Definition>[t].[EmployeeID]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+        <Column name="EmployeeName">
+            <Definition>[e].[Name] AS [EmployeeName]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+        <Column name="WeekStartDate">
+            <Definition>[t].[WeekStartDate]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+        <Column name="TotalHours">
+            <Definition>[t].[TotalHours]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+        <Column name="Note">
+            <Definition>[t].[Note]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+        <Column name="RejectionNote">
+            <Definition>[t].[RejectionNote]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+        <Column name="Status">
+            <Definition>[t].[Status]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+        <Column name="StatusLabel">
+            <Definition>COALESCE([statusLabel].[Label], [t].[Status]) AS [StatusLabel]</Definition>
+            <IdColumn>TimeEntryID</IdColumn>
+        </Column>
+    </Columns>
+    <InFilters>
+        <InFilter>
+            <Alias>OEXP_TimeEntry_ID</Alias>
+            <ConnectedColumnDefinition>[t].[TimeEntryID]</ConnectedColumnDefinition>
+        </InFilter>
+    </InFilters>
+</DataDefinition>

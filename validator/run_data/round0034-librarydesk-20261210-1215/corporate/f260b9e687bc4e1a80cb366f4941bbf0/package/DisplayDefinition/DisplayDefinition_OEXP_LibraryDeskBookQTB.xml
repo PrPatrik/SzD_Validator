@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_LibraryDesk_DisplayDefinition.BookQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_LibraryDeskBookQTB</DataDefinition>
+  <UniqueIDColumn>BookID</UniqueIDColumn>
+  <OutFilterColumn>BookID</OutFilterColumn>
+  <OrderBy direction="Asc">Title</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="BookID">
+      <Caption>[#OEXP_LibraryDesk_DisplayDefinition.BookQTB_BookID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="Title">
+      <Caption>[#OEXP_LibraryDesk_DisplayDefinition.BookQTB_Title#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>250</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

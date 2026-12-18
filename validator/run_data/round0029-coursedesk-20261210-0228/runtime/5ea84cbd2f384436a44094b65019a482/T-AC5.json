@@ -1,0 +1,129 @@
+{
+  "id": "T-AC5",
+  "criterion_id": "T-AC5",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 10,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_6f663921|c",
+        "CourseCode": "C4a62faf21d39",
+        "MaxParticipants": 30,
+        "MaxParticipantsInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 11,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_27e5a673|c",
+        "CourseCode": "Cfd8a1f0aafe7",
+        "MaxParticipants": 1,
+        "MaxParticipantsInput": "1",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 10,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_6f663921|c",
+        "CourseCode": "C4a62faf21d39",
+        "MaxParticipants": 1,
+        "MaxParticipantsInput": "1",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 12,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_4f72f5a1|c",
+        "CourseCode": "Cf8412c81fbe4",
+        "MaxParticipants": 500,
+        "MaxParticipantsInput": "500",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 10,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_6f663921|c",
+        "CourseCode": "C4a62faf21d39",
+        "MaxParticipants": 500,
+        "MaxParticipantsInput": "500",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 13,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_fe7a1f8b|c",
+        "CourseCode": "C626b1a9060d3",
+        "MaxParticipants": 30,
+        "MaxParticipantsInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "MaxParticipants",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MaxParticipants",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MaxParticipants",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MaxParticipants",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MaxParticipants",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MaxParticipants",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MaxParticipants",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MaxParticipants",
+      "record_id": 13,
+      "committed_unchanged": true
+    }
+  ]
+}

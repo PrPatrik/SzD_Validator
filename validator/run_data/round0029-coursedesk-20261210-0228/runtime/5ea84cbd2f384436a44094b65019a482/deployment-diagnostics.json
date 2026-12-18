@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "restore",
+    "operation": "reconcile_business_writes",
+    "attempt": 1,
+    "exception_type": "_RemoteCommandTimeout",
+    "message": "Operation timed out; its remote outcome may be uncertain.",
+    "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying.",
+    "sql_errors": [],
+    "remote_phase": "sql_connect",
+    "stdout_bytes": 34,
+    "stderr_bytes": 0
+  },
+  {
+    "phase": "restore",
+    "operation": "restore_deployment",
+    "attempt": 1,
+    "exception_type": "_RemoteCommandTimeout",
+    "message": "Operation timed out; its remote outcome may be uncertain.",
+    "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying.",
+    "sql_errors": [],
+    "remote_phase": "sql_connect",
+    "stdout_bytes": 34,
+    "stderr_bytes": 0
+  }
+]

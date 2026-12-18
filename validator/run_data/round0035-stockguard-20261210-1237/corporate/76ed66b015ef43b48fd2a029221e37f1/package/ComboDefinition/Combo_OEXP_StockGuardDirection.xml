@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="In">[#OEXP_StockGuard_Enum.In#]</Value>
+      <Value key="Out">[#OEXP_StockGuard_Enum.Out#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

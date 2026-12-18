@@ -1,0 +1,304 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at wait_for_requests (_RemoteCommandTimeout); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_EXECUTION_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "runtime: business_acceptance; _RemoteCommandTimeout; remote_phase=command_start; stdout_bytes=0; stderr_bytes=0. Operation timed out; its remote outcome may be uncertain.",
+      "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_APPLICATION_ERROR",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "KeepAlive; HTTP 422; reference=261210114232.7852",
+      "suggested_fix": "Inspect the application operation and identified SQL binding; do not change rollback safety rules."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_APPLICATION_LOG_LOOKUP",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "KeepAlive: server log resolution=unrecognized; original API failure is retained.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_APPLICATION_ERROR",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "GetNewObjectCount; HTTP 422; reference=261210114232.2662",
+      "suggested_fix": "Inspect the application operation and identified SQL binding; do not change rollback safety rules."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_APPLICATION_LOG_LOOKUP",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "GetNewObjectCount: server log resolution=unrecognized; original API failure is retained.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261210113158.9583",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 768334.0551999863,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round32.py",
+    "test_sha256": "114f46f614a08f5d7070fb00fdf63c6de3f322c9f9839a4539d0a6d0e85f67a9",
+    "package_hash": "0f37553f0c967ccb1498be57874db0297f657dacfe764fc6f6894ff1eb4b118a",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0032-tripplanner-20261210-1130\\runtime\\5604e26c7edc4aebbefe849fab38730c",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0032-tripplanner-20261210-1130\\runtime\\5604e26c7edc4aebbefe849fab38730c\\report.json",
+    "restore": "PASS",
+    "checks": {
+      "baseline_restored": "PASS",
+      "fixture_cleanup": "PASS",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "PASS",
+        "criterion_id": "T-AC1",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC2",
+        "status": "FAIL",
+        "criterion_id": "T-AC2",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC3",
+        "status": "ERROR",
+        "criterion_id": "T-AC3",
+        "message": "Execution stopped at wait_for_requests: _RemoteCommandTimeout"
+      },
+      {
+        "id": "T-AC4",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC4",
+        "message": "Budget csak a 0.00–9999999.99 közötti, legfeljebb két tizedesjegyű értéket fogadja el; külön eset: 0, 9999999.99, −0.01, 10000000, 1.005."
+      },
+      {
+        "id": "T-AC5",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC5",
+        "message": "A csak olvasható Utazások–Megállók képernyőn (Screen `Split`, két Component, Connection; a master `OutFilter` és a detail `InFilter` közös aliasszal, round-0004/0018 minta) egy utazás kijelölésekor a rács csak az utazás megállóit mutatja; kijelölés nélkül nincs részletlista. Új utazásnál üres."
+      },
+      {
+        "id": "T-AC6",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC6",
+        "message": "Érvényes megálló felvétele a megálló saját űrlapján, az utazás lookupon át kiválasztva menthető; a TripID a kiválasztott utazásra mutat (SQL-lel ellenőrizve)."
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC7",
+        "message": "Position csak az 1–99 közötti egész értéket fogadja el; külön eset: 1, 99, 0, 100, −1; üres esetén a mentés elutasításra kerül."
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "Üres vagy csak szóközt tartalmazó PlaceName esetén a megálló mentése elutasításra kerül."
+      },
+      {
+        "id": "T-AC9",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC9",
+        "message": "Nights csak a 0–60 közötti egész értéket fogadja el; külön eset: 0, 60, −1, 61, 1,5; üres esetén a mentés elutasításra kerül. A 0 (átutazó megálló) menthető."
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "Cost csak a 0.00–9999999.99 közötti, legfeljebb két tizedesjegyű értéket fogadja el; külön eset: 0, 9999999.99, −0.01, 10000000, 1.005; üres esetén a mentés elutasításra kerül."
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "Üres Transport esetén a megálló mentése elutasításra kerül; a legördülő pontosan a négy értéket kínálja, mindegyik menthető, a kód helyesen tárolódik."
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC12",
+        "message": "Meglévő megálló módosításakor is érvényesek a szabályok; elutasításkor a tárolt értékek nem változnak."
+      },
+      {
+        "id": "T-AC13",
+        "status": "FAIL",
+        "criterion_id": "T-AC13",
+        "message": "Visible columns differ from the specification: expected ['TripName', 'Budget', 'StopCount', 'TotalNights', 'TotalCost', 'RemainingBudget'], observed ['TripName', 'Budget', 'StopCount', 'TotalNights', 'TotalCost', 'RemainingBudget', 'TripID']."
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC14",
+        "message": "Három megálló (2 éj / 30000.00; 0 éj / 5000.50; 4 éj / 45000.00) mellett 100000.00 kereten StopCount = 3, TotalNights = 6, TotalCost = 80000.50, RemainingBudget = 19999.50."
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC15",
+        "message": "Megálló hozzáadása, módosítása után mind a négy érték újraszámolódik; másik utazás megállói nem számítanak bele."
+      },
+      {
+        "id": "T-AC16",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC16",
+        "message": "Túllépés: 10000.00 kereten 12000.00 költségű megálló után RemainingBudget = −2000.00."
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC17",
+        "message": "A megállók listája Position szerint növekvő sorrendben jelenik meg."
+      },
+      {
+        "id": "T-AC18",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC18",
+        "message": "Az utazáslista megnyílik a megadott oszlopokkal (TripName, Budget, StopCount, TotalNights, TotalCost, RemainingBudget; TripID rejtett), HU és EN felirattal."
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Every referenced HU and EN translation exists."
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "runtime",
+        "operation": "business_acceptance",
+        "attempt": 1,
+        "exception_type": "_RemoteCommandTimeout",
+        "message": "Operation timed out; its remote outcome may be uncertain.",
+        "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying.",
+        "sql_errors": [],
+        "remote_phase": "command_start",
+        "stdout_bytes": 0,
+        "stderr_bytes": 0
+      }
+    ],
+    "lock_retained": false,
+    "application_diagnostics": [
+      {
+        "operation": "KeepAlive",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261210114232.7852",
+        "lookup_status": "unrecognized"
+      },
+      {
+        "operation": "GetNewObjectCount",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261210114232.2662",
+        "lookup_status": "unrecognized"
+      },
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261210113158.9583",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

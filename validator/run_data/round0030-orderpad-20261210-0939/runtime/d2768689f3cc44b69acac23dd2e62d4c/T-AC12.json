@@ -1,0 +1,63 @@
+{
+  "id": "T-AC12",
+  "criterion_id": "T-AC12",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 13,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "update",
+      "entity": "line",
+      "sql_record": {
+        "LineID": 13,
+        "OrderID": 20,
+        "ProductName": "s4_3c86858639444c308860c5c3d2a592df_6b132627",
+        "Quantity": 1,
+        "QuantityInput": "1",
+        "UnitPrice": "0.00",
+        "UnitPriceInput": "0",
+        "LineTotal": "0.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "line",
+      "sql_record": {
+        "LineID": 13,
+        "OrderID": 20,
+        "ProductName": "s4_3c86858639444c308860c5c3d2a592df_6b132627",
+        "Quantity": 1,
+        "QuantityInput": "1",
+        "UnitPrice": "9999999.99",
+        "UnitPriceInput": "9999999.99",
+        "LineTotal": "9999999.99",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "UnitPrice",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "UnitPrice",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "UnitPrice",
+      "record_id": 13,
+      "committed_unchanged": true
+    }
+  ]
+}

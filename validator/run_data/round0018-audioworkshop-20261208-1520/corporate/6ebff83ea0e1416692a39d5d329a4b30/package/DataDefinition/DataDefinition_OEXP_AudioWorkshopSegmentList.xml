@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_AudioWorkshopSegment] AS segment
+INNER JOIN [dbo].[OEXP_AudioWorkshopEpisode] AS episode
+    ON episode.[EpisodeID] = segment.[EpisodeID]
+    AND episode.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS typeLabel
+    ON typeLabel.[TableName] = N'OEXP_AudioWorkshop_Enum'
+    AND typeLabel.[FieldName] = segment.[SegmentType]
+    AND typeLabel.[Lang] = N'[##Session.Language##]'
+    AND typeLabel.[Deleted] = 0
+WHERE segment.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="EpisodeTitle">
+      <Definition><![CDATA[
+episode.[Title] AS [EpisodeTitle]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="RecordingDate">
+      <Definition><![CDATA[
+episode.[RecordingDate]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[
+segment.[Title]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="Position">
+      <Definition><![CDATA[
+segment.[Position]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="SegmentTypeLabel">
+      <Definition><![CDATA[
+ISNULL(typeLabel.[Label], segment.[SegmentType]) AS [SegmentTypeLabel]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="DurationSeconds">
+      <Definition><![CDATA[
+segment.[DurationSeconds]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="SegmentID">
+      <Definition><![CDATA[
+segment.[SegmentID]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_AudioWorkshopSegment_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="EpisodeID">
+      <Definition><![CDATA[
+segment.[EpisodeID]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

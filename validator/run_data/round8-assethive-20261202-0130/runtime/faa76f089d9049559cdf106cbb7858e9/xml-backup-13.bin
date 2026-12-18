@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+    <Caption>Eszközkategóriák</Caption>
+    <DataDefinition>DataDefinition_OEXP_AssetCategory</DataDefinition>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <UniqueBusinessObject>BusinessObject_OEXP_AssetCategory</UniqueBusinessObject>
+    <OutFilterColumn>Id</OutFilterColumn>
+    <ViewType>Table</ViewType>
+    <ToolbarOptions>
+        <IsCardGroupLayoutChangeEnabled>false</IsCardGroupLayoutChangeEnabled>
+    </ToolbarOptions>
+    <TableViewOptions>
+        <IsSimpleFilterEnabled>true</IsSimpleFilterEnabled>
+        <IsEditToolVisible>true</IsEditToolVisible>
+    </TableViewOptions>
+    <Columns>
+        <Column name="Id">
+            <Visible type="Constant" return="boolean" default="false">false</Visible>
+        </Column>
+        <Column name="Name">
+            <Caption>Név</Caption>
+            <InplaceEditControl>
+                <Type>TextBox</Type>
+                <Required type="Simple" return="boolean" default="false">'[##Field.Name##]' == ''</Required>
+            </InplaceEditControl>
+        </Column>
+        <Column name="ColorCode">
+            <Caption>Színkód</Caption>
+            <InplaceEditControl>
+                <Type>TextBox</Type>
+            </InplaceEditControl>
+        </Column>
+    </Columns>
+</DisplayDefinition>

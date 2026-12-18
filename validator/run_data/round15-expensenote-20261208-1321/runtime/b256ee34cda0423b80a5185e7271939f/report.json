@@ -1,0 +1,164 @@
+{
+  "status": "FAIL",
+  "full_acceptance": false,
+  "restore": "PASS",
+  "deployment_performed": true,
+  "business_writes_attempted": true,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC2",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC3",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC4",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC5",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC6",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC7",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC8",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC9",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC10",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC11",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC12",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC13",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC14",
+      "status": "FAIL",
+      "message": "Acceptance assertion failed."
+    },
+    {
+      "id": "T-AC15",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC16",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC17",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC18",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC19",
+      "status": "FAIL",
+      "message": "Acceptance assertion failed."
+    },
+    {
+      "id": "T-AC20",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable."
+    },
+    {
+      "id": "T-AC21",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable."
+    },
+    {
+      "id": "T-AC22",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable."
+    },
+    {
+      "id": "X-AC-LOCALIZATION",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "X-AC-DELETED",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "X-AC-FORMAT",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "X-AC-NET-EDIT",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "X-AC-DATES",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    }
+  ],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "lock_retained": false,
+  "application_diagnostics": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261208132205.2299",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

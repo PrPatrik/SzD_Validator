@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_TimeSheetProjectList</ResourceName>
+      <Caption>[#OEXP_TimeSheet_MM.ProjectList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_TimeSheetEntryList</ResourceName>
+      <Caption>[#OEXP_TimeSheet_MM.EntryList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_TimeSheetRundown</ResourceName>
+      <Caption>[#OEXP_TimeSheet_MM.Rundown#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

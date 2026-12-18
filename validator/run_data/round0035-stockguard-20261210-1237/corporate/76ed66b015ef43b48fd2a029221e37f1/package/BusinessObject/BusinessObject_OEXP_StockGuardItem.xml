@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_StockGuard_BusinessObject.Item#]</Caption>
+  <Guid>3b7d9e21-6a48-4f1c-9b2d-8e4a6c1f3d57</Guid>
+  <DataTable>OEXP_StockGuardItem</DataTable>
+  <UniqueIDColumn>ItemID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="ItemID" />
+    <Field name="ItemCode" />
+    <Field name="ItemName" />
+    <Field name="MinStock" />
+    <Field name="MinStockInput" />
+    <Field name="CurrentStock">
+      <!-- T-AC1/T-AC6: new items start at 0; only the Movement trigger changes this afterwards -->
+      <DefaultValue type="Constant" return="int" default="0">0</DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <!-- T-AC17: delete protection for an item with movements.
+       GROUNDING CAVEAT: identical to round-0034's BusinessObject_OEXP_LibraryDeskBook.xml —
+       <Rights><Delete> is schema-valid (BusinessObject.xsd, bo:RuleValueType, Create/View/
+       Modify/Delete choice) but has no corpus or prior-round example of actually firing live
+       anywhere in this repository (round-0010's 00-task.md: the whole <Rights> apparatus is
+       "out of scope until a round deliberately targets T7"). Per this round's own spec: "ha a
+       platform nem tamogatja, a feltetel BLOCKED, es ezt a jelentesben ki kell mondani" — this
+       mechanism's LIVE effectiveness is UNVERIFIED/BLOCKED pending an L1b run; only its schema
+       validity is established here. -->
+  <Rights>
+    <Delete type="SQL" return="boolean" default="false"><![CDATA[
+SELECT CASE WHEN EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_StockGuardMovement] AS movement
+    WHERE movement.[ItemID] = [##Field.ItemID##]
+        AND movement.[Deleted] = 0
+)
+    THEN 'false' ELSE 'true' END
+]]></Delete>
+  </Rights>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_StockGuard_BusinessObject.Item_Invalid#]"><![CDATA[
+DECLARE @ItemCode NVARCHAR(MAX) = N'[##Field.ItemCode##]'
+DECLARE @ItemName NVARCHAR(MAX) = N'[##Field.ItemName##]'
+DECLARE @MinStockRaw NVARCHAR(MAX) = N'[##Field.MinStockInput##]'
+DECLARE @MinStock INT
+IF DATALENGTH(@MinStockRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@MinStockRaw) = 2 * LEN(@MinStockRaw)
+    AND @MinStockRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MinStock = TRY_CONVERT(INT, @MinStockRaw)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@ItemCode)), N'') IS NULL OR DATALENGTH(@ItemCode) > 60
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.RequiredItemCode#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@ItemName)), N'') IS NULL OR DATALENGTH(@ItemName) > 240
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.RequiredItemName#]'
+ELSE IF @MinStock IS NULL OR @MinStock NOT BETWEEN 0 AND 99999
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.MinStock##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.MinStock##]', N'')) <> @MinStock
+    SET @Message = N'[#OEXP_StockGuard_BusinessObject.InvalidMinStock#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

@@ -1,0 +1,36 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "PurchasedOn",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 38,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_063b5f47|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_063b5f47|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "PurchasedOn",
+      "record_id": 38,
+      "committed_unchanged": true
+    }
+  ]
+}

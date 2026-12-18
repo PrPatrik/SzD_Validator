@@ -1,0 +1,29 @@
+[STDOUT]
+Validator 1.0.0.1 stared.
+Started
+##[warning]The validator version (1.0.0.1) is not the latest version (2025.09.10.2).
+DatabaseSchemaDacFx :: Dac packages loaded.
+##[warning]BusinessObject_OEXP_Game:  source BusinessObject '' not found!
+##[warning]BusinessObject_OEXP_Purchase:  source BusinessObject '' not found!
+##[error]BusinessObject_OEXP_Game: The 'Caption' node is empty!
+##[error]BusinessObject_OEXP_Purchase: The 'Caption' node is empty!
+##[warning]BusinessObject_OEXP_Game: The 'Guid' element is missing!
+##[warning]BusinessObject_OEXP_Purchase: The 'Guid' element is missing!
+##[warning]BusinessObject_OEXP_Game: The '/BusinessObject/Triggers/Trigger/Condition' node has 'SQL' type with a constant value ('SELECT 'true'').
+##[warning]BusinessObject_OEXP_Purchase: The '/BusinessObject/Triggers/Trigger/Condition' node has 'SQL' type with a constant value ('SELECT 'true'').
+##[warning]WorkflowOEXPGameShop.1: The 'Guid' element is missing!
+##[warning]WorkflowOEXPPurchase.1: The 'Guid' element is missing!
+8 Warning(s)
+2 Error(s)
+Finished.
+Time elapsed 00:00:02.7721377
+Validator finished.
+
+[STDERR]
+Unhandled exception. System.Exception: Application failed. See logs for details.
+ ---> System.Exception: Validation error(s) have been detected.
+   at Validator.Initializer.Initialize(Options options) in C:\Oriana\Validator\Validator\Initializer.cs:line 54
+   at CommandLine.ParserResultExtensions.WithParsed[T](ParserResult`1 result, Action`1 action)
+   at Program.<Main>$(String[] args) in C:\Oriana\Validator\Validator\Program.cs:line 8
+   --- End of inner exception stack trace ---
+   at Program.<Main>$(String[] args) in C:\Oriana\Validator\Validator\Program.cs:line 12

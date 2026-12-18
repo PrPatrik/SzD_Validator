@@ -1,0 +1,79 @@
+{
+  "format_version": "1",
+  "run_id": "768d20a57a604357b5056818d7512e41",
+  "package_hash": "e08303de316b05ce6a4c1961ba039d5390658f723e81c182dc3bc4bf1603b2fa",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "5871bbf57ccb761390b67cca2f1ab29c5e209775ff06becdfd3b75ec15410125",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "2e28be0412c86170365bc8551154f4c0d8033671f696082b781f165d3cb22ed7"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "602666bb6d1e549b307649a241690c246565350f3dfab5fcd90746b7d762de2f",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "3c57d9f17ab1b63d1f495ad5902aa82e8d530fb0fbfe51582869e451e4f75f92"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_PassLogPass.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PassLogPassEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_PassLogPassList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PassLogPassEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_PassLogPassList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_PassLogPassList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_PassLogPass.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_PassLog.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_PassLog.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_PassLogPassEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_PassLogPassList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "dc87ad9f1a7259525a613c94df3522bec0aaf6246e57b1d321dbf38d9eac35e7"
+}

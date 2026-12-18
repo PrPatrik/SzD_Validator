@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_LeaveFlow_BusinessObject',N'OEXP_LeaveFlow_Component',N'OEXP_LeaveFlow_DisplayDefinition',N'OEXP_LeaveFlow_EditForm',N'OEXP_LeaveFlow_Enum',N'OEXP_LeaveFlow_MM',N'OEXP_LeaveFlow_Screen');

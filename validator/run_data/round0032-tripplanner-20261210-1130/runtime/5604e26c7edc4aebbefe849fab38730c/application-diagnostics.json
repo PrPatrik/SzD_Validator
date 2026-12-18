@@ -1,0 +1,28 @@
+{
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "truncated": false,
+  "errors": [
+    {
+      "operation": "KeepAlive",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261210114232.7852",
+      "lookup_status": "unrecognized"
+    },
+    {
+      "operation": "GetNewObjectCount",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261210114232.2662",
+      "lookup_status": "unrecognized"
+    },
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261210113158.9583",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

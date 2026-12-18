@@ -1,0 +1,20 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "order",
+      "sql_record": {
+        "OrderID": 3,
+        "OrderNumber": "O38e57c16843341e783f0",
+        "CustomerName": "s4_3c86858639444c308860c5c3d2a592df_47d0fe04|o",
+        "Status": "Draft",
+        "Deleted": 0
+      }
+    }
+  ]
+}

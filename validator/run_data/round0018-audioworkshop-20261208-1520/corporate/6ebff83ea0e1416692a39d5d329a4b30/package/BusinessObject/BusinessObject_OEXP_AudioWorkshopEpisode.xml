@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_AudioWorkshop_BusinessObject.Episode#]</Caption>
+  <Guid>209a469c-fdf9-4fcd-aef7-4ea7ff181212</Guid>
+  <DataTable>OEXP_AudioWorkshopEpisode</DataTable>
+  <UniqueIDColumn>EpisodeID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="EpisodeID" />
+    <Field name="Title" />
+    <Field name="RecordingDate" />
+    <Field name="TargetSeconds" />
+    <Field name="TargetSecondsInput" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_AudioWorkshop_BusinessObject.Episode_Invalid#]"><![CDATA[
+DECLARE @TargetSecondsRaw NVARCHAR(MAX) = N'[##Field.TargetSecondsInput##]'
+DECLARE @TargetSeconds INT
+IF DATALENGTH(@TargetSecondsRaw) BETWEEN 2 AND 128
+    AND @TargetSecondsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@TargetSecondsRaw) = 2 * LEN(@TargetSecondsRaw)
+    SET @TargetSeconds = TRY_CONVERT(INT, @TargetSecondsRaw)
+DECLARE @Title NVARCHAR(MAX) = N'[##Field.Title##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@Title)), N'') IS NULL OR DATALENGTH(@Title) > 400
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.RequiredTitle#]'
+ELSE IF TRY_CONVERT(DATE, NULLIF(N'[##Field.RecordingDate##]', N'')) IS NULL
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.RequiredRecordingDate#]'
+ELSE IF @TargetSeconds IS NULL OR @TargetSeconds NOT BETWEEN 1 AND 14400
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.TargetSeconds##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.TargetSeconds##]', N'')) <> @TargetSeconds
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.InvalidTargetSeconds#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

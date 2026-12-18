@@ -1,0 +1,120 @@
+[
+  {
+    "id": "T-AC1",
+    "criterion_id": "T-AC1",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC2",
+    "criterion_id": "T-AC2",
+    "status": "FAIL",
+    "message": "No visible validation evidence for the rejected input.",
+    "executed": true
+  },
+  {
+    "id": "T-AC3",
+    "criterion_id": "T-AC3",
+    "status": "ERROR",
+    "message": "Execution stopped at wait_for_requests: _RemoteCommandTimeout",
+    "executed": true
+  },
+  {
+    "id": "T-AC4",
+    "criterion_id": "T-AC4",
+    "status": "BLOCKED",
+    "message": "Budget csak a 0.00\u20139999999.99 k\u00f6z\u00f6tti, legfeljebb k\u00e9t tizedesjegy\u0171 \u00e9rt\u00e9ket fogadja el; k\u00fcl\u00f6n eset: 0, 9999999.99, \u22120.01, 10000000, 1.005."
+  },
+  {
+    "id": "T-AC5",
+    "criterion_id": "T-AC5",
+    "status": "BLOCKED",
+    "message": "A csak olvashat\u00f3 Utaz\u00e1sok\u2013Meg\u00e1ll\u00f3k k\u00e9perny\u0151n (Screen `Split`, k\u00e9t Component, Connection; a master `OutFilter` \u00e9s a detail `InFilter` k\u00f6z\u00f6s aliasszal, round-0004/0018 minta) egy utaz\u00e1s kijel\u00f6l\u00e9sekor a r\u00e1cs csak az utaz\u00e1s meg\u00e1ll\u00f3it mutatja; kijel\u00f6l\u00e9s n\u00e9lk\u00fcl nincs r\u00e9szletlista. \u00daj utaz\u00e1sn\u00e1l \u00fcres."
+  },
+  {
+    "id": "T-AC6",
+    "criterion_id": "T-AC6",
+    "status": "BLOCKED",
+    "message": "\u00c9rv\u00e9nyes meg\u00e1ll\u00f3 felv\u00e9tele a meg\u00e1ll\u00f3 saj\u00e1t \u0171rlapj\u00e1n, az utaz\u00e1s lookupon \u00e1t kiv\u00e1lasztva menthet\u0151; a TripID a kiv\u00e1lasztott utaz\u00e1sra mutat (SQL-lel ellen\u0151rizve)."
+  },
+  {
+    "id": "T-AC7",
+    "criterion_id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Position csak az 1\u201399 k\u00f6z\u00f6tti eg\u00e9sz \u00e9rt\u00e9ket fogadja el; k\u00fcl\u00f6n eset: 1, 99, 0, 100, \u22121; \u00fcres eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl."
+  },
+  {
+    "id": "T-AC8",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "\u00dcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 PlaceName eset\u00e9n a meg\u00e1ll\u00f3 ment\u00e9se elutas\u00edt\u00e1sra ker\u00fcl."
+  },
+  {
+    "id": "T-AC9",
+    "criterion_id": "T-AC9",
+    "status": "BLOCKED",
+    "message": "Nights csak a 0\u201360 k\u00f6z\u00f6tti eg\u00e9sz \u00e9rt\u00e9ket fogadja el; k\u00fcl\u00f6n eset: 0, 60, \u22121, 61, 1,5; \u00fcres eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl. A 0 (\u00e1tutaz\u00f3 meg\u00e1ll\u00f3) menthet\u0151."
+  },
+  {
+    "id": "T-AC10",
+    "criterion_id": "T-AC10",
+    "status": "BLOCKED",
+    "message": "Cost csak a 0.00\u20139999999.99 k\u00f6z\u00f6tti, legfeljebb k\u00e9t tizedesjegy\u0171 \u00e9rt\u00e9ket fogadja el; k\u00fcl\u00f6n eset: 0, 9999999.99, \u22120.01, 10000000, 1.005; \u00fcres eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl."
+  },
+  {
+    "id": "T-AC11",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "\u00dcres Transport eset\u00e9n a meg\u00e1ll\u00f3 ment\u00e9se elutas\u00edt\u00e1sra ker\u00fcl; a leg\u00f6rd\u00fcl\u0151 pontosan a n\u00e9gy \u00e9rt\u00e9ket k\u00edn\u00e1lja, mindegyik menthet\u0151, a k\u00f3d helyesen t\u00e1rol\u00f3dik."
+  },
+  {
+    "id": "T-AC12",
+    "criterion_id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "Megl\u00e9v\u0151 meg\u00e1ll\u00f3 m\u00f3dos\u00edt\u00e1sakor is \u00e9rv\u00e9nyesek a szab\u00e1lyok; elutas\u00edt\u00e1skor a t\u00e1rolt \u00e9rt\u00e9kek nem v\u00e1ltoznak."
+  },
+  {
+    "id": "T-AC13",
+    "criterion_id": "T-AC13",
+    "status": "FAIL",
+    "message": "Visible columns differ from the specification: expected ['TripName', 'Budget', 'StopCount', 'TotalNights', 'TotalCost', 'RemainingBudget'], observed ['TripName', 'Budget', 'StopCount', 'TotalNights', 'TotalCost', 'RemainingBudget', 'TripID'].",
+    "executed": true
+  },
+  {
+    "id": "T-AC14",
+    "criterion_id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "H\u00e1rom meg\u00e1ll\u00f3 (2 \u00e9j / 30000.00; 0 \u00e9j / 5000.50; 4 \u00e9j / 45000.00) mellett 100000.00 kereten StopCount = 3, TotalNights = 6, TotalCost = 80000.50, RemainingBudget = 19999.50."
+  },
+  {
+    "id": "T-AC15",
+    "criterion_id": "T-AC15",
+    "status": "BLOCKED",
+    "message": "Meg\u00e1ll\u00f3 hozz\u00e1ad\u00e1sa, m\u00f3dos\u00edt\u00e1sa ut\u00e1n mind a n\u00e9gy \u00e9rt\u00e9k \u00fajrasz\u00e1mol\u00f3dik; m\u00e1sik utaz\u00e1s meg\u00e1ll\u00f3i nem sz\u00e1m\u00edtanak bele."
+  },
+  {
+    "id": "T-AC16",
+    "criterion_id": "T-AC16",
+    "status": "BLOCKED",
+    "message": "T\u00fall\u00e9p\u00e9s: 10000.00 kereten 12000.00 k\u00f6lts\u00e9g\u0171 meg\u00e1ll\u00f3 ut\u00e1n RemainingBudget = \u22122000.00."
+  },
+  {
+    "id": "T-AC17",
+    "criterion_id": "T-AC17",
+    "status": "BLOCKED",
+    "message": "A meg\u00e1ll\u00f3k list\u00e1ja Position szerint n\u00f6vekv\u0151 sorrendben jelenik meg."
+  },
+  {
+    "id": "T-AC18",
+    "criterion_id": "T-AC18",
+    "status": "BLOCKED",
+    "message": "Az utaz\u00e1slista megny\u00edlik a megadott oszlopokkal (TripName, Budget, StopCount, TotalNights, TotalCost, RemainingBudget; TripID rejtett), HU \u00e9s EN felirattal."
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "criterion_id": "X-AC-LOCALIZATION",
+    "status": "BLOCKED",
+    "message": "Every referenced HU and EN translation exists."
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "id": "T-AC9",
+  "criterion_id": "T-AC9",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 33,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "0.01",
+        "TotalPriceInput": "0.01",
+        "UnitPrice": "0.0002",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 33,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "1.00",
+        "TotalPriceInput": "1",
+        "UnitPrice": "0.0222",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 33,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "0.01",
+        "TotalPriceInput": "0.01",
+        "UnitPrice": "0.0002",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 34,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "9999999.99",
+        "TotalPriceInput": "9999999.99",
+        "UnitPrice": "222222.2220",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 34,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "1.00",
+        "TotalPriceInput": "1",
+        "UnitPrice": "0.0222",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 34,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "9999999.99",
+        "TotalPriceInput": "9999999.99",
+        "UnitPrice": "222222.2220",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "TotalPrice",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 36,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "27000.00",
+        "TotalPriceInput": "27000.00",
+        "UnitPrice": "600.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "TotalPrice",
+      "record_id": 36,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "TotalPrice",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 38,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "27000.00",
+        "TotalPriceInput": "27000.00",
+        "UnitPrice": "600.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "TotalPrice",
+      "record_id": 38,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "TotalPrice",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 40,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "45.00",
+        "LitersInput": "45.00",
+        "TotalPrice": "27000.00",
+        "TotalPriceInput": "27000.00",
+        "UnitPrice": "600.0000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "TotalPrice",
+      "record_id": 40,
+      "committed_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Train">[#OEXP_TripPlanner_Enum.Train#]</Value>
+      <Value key="Bus">[#OEXP_TripPlanner_Enum.Bus#]</Value>
+      <Value key="Plane">[#OEXP_TripPlanner_Enum.Plane#]</Value>
+      <Value key="Car">[#OEXP_TripPlanner_Enum.Car#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

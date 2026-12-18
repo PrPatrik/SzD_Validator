@@ -1,0 +1,98 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['EventName', 'Seats', 'FreeSeats'], observed ['EventName', 'Seats', 'FreeSeats', 'EventID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 27,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_37add90c|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 22,
+        "EventID": 27,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_6d9dfc45|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "independent_sql_oracle",
+      "row": {
+        "FreeSeats": 9
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "EventName",
+        "Seats",
+        "FreeSeats"
+      ],
+      "observed": [
+        "EventName",
+        "Seats",
+        "FreeSeats",
+        "EventID"
+      ],
+      "defined": [
+        "EventName",
+        "Seats",
+        "FreeSeats",
+        "EventID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "EventName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Seats",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "FreeSeats",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "EventID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_LeaveFlow_DisplayDefinition.HRFinalizationList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_LeaveFlowHRFinalizationList</DataDefinition>
+  <UniqueIDColumn>HRFinalizationID</UniqueIDColumn>
+  <OutFilterColumn>HRFinalizationID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">Done</By>
+    <By direction="Desc">HRFinalizationID</By>
+  </Order>
+  <Columns>
+    <Column name="EmployeeName">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.HRFinalizationList_EmployeeName#]</Caption>
+    </Column>
+    <Column name="FromDate">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.HRFinalizationList_FromDate#]</Caption>
+    </Column>
+    <Column name="ToDate">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.HRFinalizationList_ToDate#]</Caption>
+    </Column>
+    <Column name="HRDecisionLabel">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.HRFinalizationList_HRDecision#]</Caption>
+    </Column>
+    <Column name="Done">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.HRFinalizationList_Done#]</Caption>
+    </Column>
+    <Column name="HRFinalizationID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="EmployeeName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls></Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>EmployeeName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_LeaveFlowHRFinalizationEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

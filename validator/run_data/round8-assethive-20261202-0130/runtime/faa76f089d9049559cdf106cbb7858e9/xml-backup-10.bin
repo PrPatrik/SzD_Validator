@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+    <SqlSelect><![CDATA[FROM OEXP_AssetCategory c WITH(NOLOCK) WHERE c.Deleted=0 AND 1=1]]></SqlSelect>
+    <Columns>
+        <Column name="Id">
+            <Definition>c.Id</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+        <Column name="Name">
+            <Definition>c.Name</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+        <Column name="ColorCode">
+            <Definition>c.ColorCode</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+    </Columns>
+</DataDefinition>

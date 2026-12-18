@@ -1,0 +1,36 @@
+﻿CREATE TABLE [dbo].[OEXP_SupplierBookSupplier]
+(
+	[SupplierID]		INT IDENTITY(1,1)	NOT NULL,
+	[SupplierName]		NVARCHAR(150)		NULL,
+	[TaxNumber]		NVARCHAR(13)		NULL,
+	[ContactEmail]		NVARCHAR(150)		NULL,
+	[Rating]		INT			NULL,
+	[RatingInput]		NVARCHAR(64)		NULL,
+	[Status]		NVARCHAR(20)		NULL,
+	[PaymentDays]		INT			NULL,
+	[PaymentDaysInput]	NVARCHAR(64)		NULL,
+	[Created]		DATETIME		NULL,
+	[CreatedByID]		INT			NULL,
+	[LastModified]		DATETIME		NULL,
+	[LastModifiedByID]	INT			NULL,
+	[Deleted]		TINYINT			NOT NULL CONSTRAINT [DF_OEXP_SupplierBookSupplier_Deleted] DEFAULT (0),
+	CONSTRAINT [PK_OEXP_SupplierBookSupplier] PRIMARY KEY CLUSTERED ([SupplierID] ASC)
+)
+GO
+
+ALTER TABLE [dbo].[OEXP_SupplierBookSupplier] WITH NOCHECK
+    ADD CONSTRAINT [FK_OEXP_SupplierBookSupplier_CreatedByID_FSYS_User_ID]
+    FOREIGN KEY ([CreatedByID]) REFERENCES [dbo].[FSYS_User] ([ID])
+GO
+ALTER TABLE [dbo].[OEXP_SupplierBookSupplier] NOCHECK CONSTRAINT [FK_OEXP_SupplierBookSupplier_CreatedByID_FSYS_User_ID]
+GO
+ALTER TABLE [dbo].[OEXP_SupplierBookSupplier] WITH NOCHECK
+    ADD CONSTRAINT [FK_OEXP_SupplierBookSupplier_LastModifiedByID_FSYS_User_ID]
+    FOREIGN KEY ([LastModifiedByID]) REFERENCES [dbo].[FSYS_User] ([ID])
+GO
+ALTER TABLE [dbo].[OEXP_SupplierBookSupplier] NOCHECK CONSTRAINT [FK_OEXP_SupplierBookSupplier_LastModifiedByID_FSYS_User_ID]
+GO
+CREATE NONCLUSTERED INDEX [IX_OEXP_SupplierBookSupplier_Status_Rating]
+    ON [dbo].[OEXP_SupplierBookSupplier] ([Status], [Rating])
+    WHERE [Deleted] = 0
+GO

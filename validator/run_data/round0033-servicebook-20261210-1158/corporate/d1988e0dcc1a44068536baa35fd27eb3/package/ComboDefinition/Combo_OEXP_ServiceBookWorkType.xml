@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="OilChange">[#OEXP_ServiceBook_Enum.OilChange#]</Value>
+      <Value key="Brakes">[#OEXP_ServiceBook_Enum.Brakes#]</Value>
+      <Value key="Tires">[#OEXP_ServiceBook_Enum.Tires#]</Value>
+      <Value key="General">[#OEXP_ServiceBook_Enum.General#]</Value>
+      <Value key="Other">[#OEXP_ServiceBook_Enum.Other#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

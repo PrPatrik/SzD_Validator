@@ -1,0 +1,57 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "BLOCKED",
+  "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 14,
+        "ItemCode": "f8c686e8a969",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": 50,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "movement",
+      "sql_record": {
+        "MovementID": 20,
+        "ItemID": 14,
+        "Direction": "In",
+        "Quantity": 50,
+        "QuantityInput": "50",
+        "MovedOn": "2026-12-01",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "movement",
+      "sql_record": {
+        "MovementID": 21,
+        "ItemID": 14,
+        "Direction": "In",
+        "Quantity": 1,
+        "QuantityInput": "1",
+        "MovedOn": "2026-12-01",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MovedOn",
+      "record_id": 21,
+      "committed_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "T-AC9",
+  "criterion_id": "T-AC9",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 37,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_8586cd56|course",
+        "Level": "Beginner",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 38,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_18963cd5|course",
+        "Level": "Advanced",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 39,
+        "Title": "s4_f28d68298f6548a7b2fe30b7199a70db_7b22c6e6|course",
+        "Level": "Expert",
+        "Format": "Online",
+        "DurationMinutes": 120,
+        "DurationMinutesInput": "120",
+        "Price": "0.00",
+        "PriceInput": "0.00",
+        "IsActive": true,
+        "Deleted": 0
+      }
+    }
+  ]
+}

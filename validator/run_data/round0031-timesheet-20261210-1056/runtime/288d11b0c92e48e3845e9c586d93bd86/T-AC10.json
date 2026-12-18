@@ -1,0 +1,71 @@
+{
+  "id": "T-AC10",
+  "criterion_id": "T-AC10",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_ProjectID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 12,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "update",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 12,
+        "ProjectID": 18,
+        "WorkedOn": "2026-12-01",
+        "Hours": "0.25",
+        "HoursInput": "0.25",
+        "Activity": "Development",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 12,
+        "ProjectID": 18,
+        "WorkedOn": "2026-12-01",
+        "Hours": "24.00",
+        "HoursInput": "24.00",
+        "Activity": "Development",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 12,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 12,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 12,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 12,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Hours",
+      "record_id": 12,
+      "committed_unchanged": true
+    }
+  ]
+}

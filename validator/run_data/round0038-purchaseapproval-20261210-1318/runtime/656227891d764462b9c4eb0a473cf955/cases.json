@@ -1,0 +1,176 @@
+[
+  {
+    "id": "T-AC1",
+    "criterion_id": "T-AC1",
+    "status": "BLOCKED",
+    "message": "\u00c9rv\u00e9nyes ig\u00e9ny ment\u00e9se \u00e9s \u00fajranyit\u00e1sa ut\u00e1n Subject, Amount, Justification \u00e9s Currency a bevitt/automatikus \u00e9rt\u00e9ket adja vissza, Currency = `HUF`."
+  },
+  {
+    "id": "T-AC2",
+    "criterion_id": "T-AC2",
+    "status": "BLOCKED",
+    "message": "\u00dcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 Subject eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl, \u00e9s nem j\u00f6n l\u00e9tre ig\u00e9nyrekord."
+  },
+  {
+    "id": "T-AC3",
+    "criterion_id": "T-AC3",
+    "status": "BLOCKED",
+    "message": "\u00dcres Amount eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl."
+  },
+  {
+    "id": "T-AC4",
+    "criterion_id": "T-AC4",
+    "status": "BLOCKED",
+    "message": "\u00dcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 Justification eset\u00e9n a ment\u00e9s elutas\u00edt\u00e1sra ker\u00fcl."
+  },
+  {
+    "id": "T-AC5",
+    "criterion_id": "T-AC5",
+    "status": "BLOCKED",
+    "message": "Amount csak az 1\u201399999999.99 k\u00f6z\u00f6tti, legfeljebb k\u00e9t tizedesjegy\u0171 \u00e9rt\u00e9ket fogadja el; k\u00fcl\u00f6n eset ellen\u0151rizze az 1, 99999999.99, 0, 0.99, 100000000 \u00e9s 10.005 bemenetet, valamint egy negat\u00edv \u00e9rt\u00e9ket, csendes kerek\u00edt\u00e9s n\u00e9lk\u00fcl."
+  },
+  {
+    "id": "T-AC6",
+    "criterion_id": "T-AC6",
+    "status": "BLOCKED",
+    "message": "A Currency a fel\u00fcleten nem szerkeszthet\u0151, \u00e9s nem HUF \u00e9rt\u00e9k sem a fel\u00fcleten, sem a ment\u00e9si \u00faton nem menthet\u0151 el."
+  },
+  {
+    "id": "T-AC7",
+    "criterion_id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Amount = 100000 eset\u00e9n az ig\u00e9ny emberi l\u00e9p\u00e9s n\u00e9lk\u00fcl `Approved` lesz; vezet\u0151i \u00e9s p\u00e9nz\u00fcgyi l\u00e9p\u00e9s nem j\u00f6n l\u00e9tre."
+  },
+  {
+    "id": "T-AC8",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "Amount = 100000,01 eset\u00e9n az ig\u00e9ny `PendingManager` \u00e1llapotba ker\u00fcl; automatikus j\u00f3v\u00e1hagy\u00e1s nem t\u00f6rt\u00e9nik."
+  },
+  {
+    "id": "T-AC9",
+    "criterion_id": "T-AC9",
+    "status": "BLOCKED",
+    "message": "Amount = 100001 eset\u00e9n vezet\u0151i l\u00e9p\u00e9s j\u00f6n l\u00e9tre, `PendingManager` \u00e1llapottal, p\u00e9nz\u00fcgyi l\u00e9p\u00e9s n\u00e9lk\u00fcl."
+  },
+  {
+    "id": "T-AC10",
+    "criterion_id": "T-AC10",
+    "status": "BLOCKED",
+    "message": "Amount = 1000000 eset\u00e9n vezet\u0151i l\u00e9p\u00e9s j\u00f6n l\u00e9tre; a vezet\u0151i j\u00f3v\u00e1hagy\u00e1s ut\u00e1n az ig\u00e9ny `Approved`, p\u00e9nz\u00fcgyi l\u00e9p\u00e9s nem j\u00f6n l\u00e9tre."
+  },
+  {
+    "id": "T-AC11",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "Amount = 1000000,01 eset\u00e9n a vezet\u0151i j\u00f3v\u00e1hagy\u00e1s ut\u00e1n p\u00e9nz\u00fcgyi l\u00e9p\u00e9s j\u00f6n l\u00e9tre \u00e9s az \u00e1llapot `PendingFinance`; az ig\u00e9ny m\u00e9g nem `Approved`."
+  },
+  {
+    "id": "T-AC12",
+    "criterion_id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "Amount = 1000001 eset\u00e9n a vezet\u0151i j\u00f3v\u00e1hagy\u00e1s ut\u00e1n `PendingFinance`, a p\u00e9nz\u00fcgyi j\u00f3v\u00e1hagy\u00e1s ut\u00e1n `Approved`."
+  },
+  {
+    "id": "T-AC13",
+    "criterion_id": "T-AC13",
+    "status": "BLOCKED",
+    "message": "Az Amount > 1000000 \u00e1gon a p\u00e9nz\u00fcgyi l\u00e9p\u00e9s csak a vezet\u0151i j\u00f3v\u00e1hagy\u00e1s ut\u00e1n l\u00e9tezik; vezet\u0151i d\u00f6nt\u00e9s el\u0151tt nincs p\u00e9nz\u00fcgyi l\u00e9p\u00e9srekord."
+  },
+  {
+    "id": "T-AC14",
+    "criterion_id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "Vezet\u0151i elutas\u00edt\u00e1s (Comment kit\u00f6ltve) a 100001 \u00f6sszeg\u0171 ig\u00e9nyt `Rejected` \u00e1llapotba teszi; tov\u00e1bbi l\u00e9p\u00e9s nem j\u00f6n l\u00e9tre."
+  },
+  {
+    "id": "T-AC15",
+    "criterion_id": "T-AC15",
+    "status": "BLOCKED",
+    "message": "Vezet\u0151i elutas\u00edt\u00e1s az 1000001 \u00f6sszeg\u0171 ig\u00e9nyen `Rejected` \u00e1llapotot ad, \u00e9s p\u00e9nz\u00fcgyi l\u00e9p\u00e9s nem j\u00f6n l\u00e9tre."
+  },
+  {
+    "id": "T-AC16",
+    "criterion_id": "T-AC16",
+    "status": "BLOCKED",
+    "message": "P\u00e9nz\u00fcgyi elutas\u00edt\u00e1s (Comment kit\u00f6ltve) az 1000001 \u00f6sszeg\u0171 ig\u00e9nyt `Rejected` \u00e1llapotba teszi; a kor\u00e1bbi vezet\u0151i j\u00f3v\u00e1hagy\u00e1s adata v\u00e1ltozatlan marad."
+  },
+  {
+    "id": "T-AC17",
+    "criterion_id": "T-AC17",
+    "status": "BLOCKED",
+    "message": "A lez\u00e1rt (`Approved` vagy `Rejected`) ig\u00e9nyhez ut\u00f3lag nem j\u00f6n l\u00e9tre \u00fajabb l\u00e9p\u00e9s, \u00e9s az \u00e1llapota nem v\u00e1ltozik."
+  },
+  {
+    "id": "T-AC18",
+    "criterion_id": "T-AC18",
+    "status": "BLOCKED",
+    "message": "\u00dcres Decision eset\u00e9n a vezet\u0151i \u00e9s a p\u00e9nz\u00fcgyi l\u00e9p\u00e9s ment\u00e9se elutas\u00edt\u00e1sra ker\u00fcl; az ig\u00e9ny \u00e1llapota nem v\u00e1ltozik."
+  },
+  {
+    "id": "T-AC19",
+    "criterion_id": "T-AC19",
+    "status": "BLOCKED",
+    "message": "Elutas\u00edt\u00f3 Decision \u00fcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 Comment eset\u00e9n a l\u00e9p\u00e9s ment\u00e9se elutas\u00edt\u00e1sra ker\u00fcl; j\u00f3v\u00e1hagy\u00e1sn\u00e1l \u00fcres Comment menthet\u0151."
+  },
+  {
+    "id": "T-AC20",
+    "criterion_id": "T-AC20",
+    "status": "BLOCKED",
+    "message": "Egy ig\u00e9nyhez legfeljebb egy vezet\u0151i \u00e9s legfeljebb egy p\u00e9nz\u00fcgyi l\u00e9p\u00e9s tartozik; k\u00e9t ig\u00e9ny l\u00e9p\u00e9sei nem keverednek."
+  },
+  {
+    "id": "T-AC21",
+    "criterion_id": "T-AC21",
+    "status": "BLOCKED",
+    "message": "Az el\u00e1gaz\u00e1si hat\u00e1r\u00e9rt\u00e9kek (100000, 100001, 1000000, 1000001) mindegyike pontosan egy \u00e1gra esik, \u00e9s az \u00e1g mind l\u00e9trehoz\u00e1skor, mind \u00fajranyit\u00e1s ut\u00e1n k\u00f6vetkezetes."
+  },
+  {
+    "id": "T-AC22",
+    "criterion_id": "T-AC22",
+    "status": "BLOCKED",
+    "message": "Az Ig\u00e9nyek men\u00fcpont a megadott oszlopokkal megny\u00edlik, az \u00daj ig\u00e9ny a megfelel\u0151 \u0171rlapot nyitja, \u00e9s a lokaliz\u00e1lt Status l\u00e1tszik."
+  },
+  {
+    "id": "T-AC23",
+    "criterion_id": "T-AC23",
+    "status": "BLOCKED",
+    "message": "A Vezet\u0151i j\u00f3v\u00e1hagy\u00e1s lista pontosan a `PendingManager` fixture ig\u00e9nyeket mutatja; `PendingFinance`, `Approved` \u00e9s `Rejected` ig\u00e9ny nem szerepel benne."
+  },
+  {
+    "id": "T-AC24",
+    "criterion_id": "T-AC24",
+    "status": "BLOCKED",
+    "message": "A P\u00e9nz\u00fcgyi j\u00f3v\u00e1hagy\u00e1s lista pontosan a `PendingFinance` fixture ig\u00e9nyeket mutatja; a vezet\u0151i d\u00f6nt\u00e9s ut\u00e1n az ig\u00e9ny \u00e1tker\u00fcl a vezet\u0151i list\u00e1b\u00f3l a p\u00e9nz\u00fcgyibe."
+  },
+  {
+    "id": "T-AC25",
+    "criterion_id": "T-AC25",
+    "status": "BLOCKED",
+    "message": "A vezet\u0151i vagy p\u00e9nz\u00fcgyi d\u00f6nt\u00e9s ment\u00e9se ut\u00e1n az ig\u00e9ny elt\u0171nik a megfelel\u0151 j\u00f3v\u00e1hagy\u00e1si list\u00e1r\u00f3l, \u00e9s az Ig\u00e9nyek list\u00e1n az \u00faj lokaliz\u00e1lt Status l\u00e1tszik."
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "criterion_id": "X-AC-LOCALIZATION",
+    "status": "BLOCKED",
+    "message": "Every referenced HU and EN translation exists."
+  },
+  {
+    "id": "X-AC-DECISION-ENUM",
+    "criterion_id": "X-AC-DECISION-ENUM",
+    "status": "BLOCKED",
+    "message": "Both native decision pickers offer exactly Approved and Rejected."
+  },
+  {
+    "id": "X-AC-DELETED",
+    "criterion_id": "X-AC-DELETED",
+    "status": "BLOCKED",
+    "message": "Server-side request and approval feeds exclude logically deleted owned fixtures."
+  },
+  {
+    "id": "X-AC-WORKFLOW",
+    "criterion_id": "X-AC-WORKFLOW",
+    "status": "BLOCKED",
+    "message": "Schema validity and installation are distinct from native live-effective branching."
+  }
+]

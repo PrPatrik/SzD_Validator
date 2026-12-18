@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+  <Tabs>
+    <Tab id="1" important="true">
+      <Caption>[#OEXP_LibraryDesk_Component.BookEdit_Tab#]</Caption>
+      <ResourceName>Form_OEXP_LibraryDeskBook</ResourceName>
+      <RefreshParentOnClose>true</RefreshParentOnClose>
+    </Tab>
+  </Tabs>
+</Component>

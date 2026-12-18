@@ -1,0 +1,129 @@
+{
+  "id": "T-AC5",
+  "criterion_id": "T-AC5",
+  "status": "ERROR",
+  "message": "Execution stopped at wait_for_list: TimeoutError",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 11,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 1,
+        "FloorInput": "1",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 12,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3de79b64|r",
+        "Floor": -2,
+        "FloorInput": "-2",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 11,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": -2,
+        "FloorInput": "-2",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 13,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_0151ae84|r",
+        "Floor": 30,
+        "FloorInput": "30",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 11,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_a3cc891e|r",
+        "Floor": 30,
+        "FloorInput": "30",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 14,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_4056004b|r",
+        "Floor": 1,
+        "FloorInput": "1",
+        "Capacity": 10,
+        "CapacityInput": "10",
+        "Equipment": "Projector",
+        "IsAccessible": true,
+        "Status": "Free",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "Floor",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Floor",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Floor",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Floor",
+      "record_id": 14,
+      "committed_unchanged": true
+    }
+  ]
+}

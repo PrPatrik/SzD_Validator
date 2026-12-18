@@ -1,0 +1,51 @@
+{
+  "id": "T-AC18",
+  "criterion_id": "T-AC18",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "course",
+      "id": 33,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "course",
+      "id": 34,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "course",
+      "id": 35,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 29,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 30,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 31,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 32,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    }
+  ]
+}

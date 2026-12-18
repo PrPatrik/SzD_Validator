@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+<SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PlantJournalCare] AS care
+INNER JOIN [dbo].[OEXP_PlantJournalPlant] AS plant ON plant.[PlantID] = care.[PlantID] AND plant.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS activityLabel
+    ON activityLabel.[TableName] = N'OEXP_PlantJournal_Enum'
+    AND activityLabel.[FieldName] = care.[Activity]
+    AND activityLabel.[Lang] = N'[##Session.Language##]'
+    AND activityLabel.[Deleted] = 0
+WHERE care.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+<Columns>
+<Column name="PlantName">
+<Definition><![CDATA[
+plant.[Name] AS [PlantName]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="CareDate">
+<Definition><![CDATA[
+care.[CareDate]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="ActivityLabel">
+<Definition><![CDATA[
+ISNULL(activityLabel.[Label], care.[Activity]) AS [ActivityLabel]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="WaterMl">
+<Definition><![CDATA[
+care.[WaterMl]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+<Column name="CareID">
+<Definition><![CDATA[
+care.[CareID]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+<OutFilter><Alias>OEXP_PlantJournalCare_ID</Alias><Type>Out</Type></OutFilter>
+</Column>
+<Column name="PlantID">
+<Definition><![CDATA[
+care.[PlantID]
+]]></Definition>
+<IdColumn>CareID</IdColumn>
+
+</Column>
+</Columns>
+
+</DataDefinition>

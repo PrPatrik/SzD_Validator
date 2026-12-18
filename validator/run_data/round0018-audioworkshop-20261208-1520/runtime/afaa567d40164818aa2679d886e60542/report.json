@@ -1,0 +1,199 @@
+{
+  "status": "FAIL",
+  "full_acceptance": false,
+  "restore": "PASS",
+  "deployment_performed": true,
+  "business_writes_attempted": true,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC2",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC3",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC4",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC5",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC6",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC7",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC8",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC9",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC10",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC11",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC12",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC13",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC14",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC15",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC16",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "T-AC17",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC18",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC19",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC20",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests."
+    },
+    {
+      "id": "T-AC21",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests."
+    },
+    {
+      "id": "T-AC22",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests."
+    },
+    {
+      "id": "T-AC23",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests."
+    },
+    {
+      "id": "T-AC24",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests."
+    },
+    {
+      "id": "T-AC25",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests."
+    },
+    {
+      "id": "T-AC26",
+      "status": "BLOCKED",
+      "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests."
+    },
+    {
+      "id": "T-AC27",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC28",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC29",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC30",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "T-AC31",
+      "status": "FAIL",
+      "message": "Valid UI save did not create exactly one active identity."
+    },
+    {
+      "id": "X-AC-LOCALIZATION",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    },
+    {
+      "id": "X-AC-RELATIONSHIP",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified."
+    }
+  ],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "f16665a5c90c55e4a17423b597fcd19a35150b1f218578415eb5d8fc302afeec",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "specification": {
+    "path": "C:\\Oriana\\ElteAI\\ai-research-codes\\rounds\\round-0018\\01-spec.md",
+    "sha256": "1b47407129f80e3f4aaf46759c2b16ef5b044598e329e7ae3ecc24140be0b55b",
+    "status": "DRAFT"
+  },
+  "lock_retained": false,
+  "application_diagnostics": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261208152057.4801",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

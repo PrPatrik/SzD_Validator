@@ -1,0 +1,79 @@
+{
+  "format_version": "1",
+  "run_id": "95ba75e7f6f54bbbadee47686bd5aba4",
+  "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "d9e9d1a9ab660623e95bbd352fa1a64fecfb98d39a437e781a56f35866bd5d63",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "03358a16b3bd36b60ab0451eac5b114f8c9fb27263d39812d758fe0f38b03e5a"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "c62c01a54a7bdefa297ad7089e86540f8a8059ab61f2db5f9a99e2fde7919d72",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "37490726fc20e0664391aaae028d7defed4efe24772b5ddb829a6a02899c0327"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_BoardShelfGame.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_BoardShelfCategory.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_BoardShelfGameEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_BoardShelfGameList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_BoardShelfGameEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_BoardShelfGameList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_BoardShelfGameList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_BoardShelfGame.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_BoardShelf.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_BoardShelfGameEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_BoardShelfGameList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "0e301de10b0aaa5870d52bd85de99d10ddb17ab5179d46da8875846e02fa4cb0"
+}

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ServiceBookVehicle] AS vehicle
+LEFT JOIN
+(
+    SELECT record.[VehicleID],
+        COUNT(*) AS [ServiceCount],
+        SUM(CONVERT(DECIMAL(19,2), record.[Cost])) AS [TotalServiceCost],
+        MAX(record.[ServicedOn]) AS [LastServiceOn],
+        MAX(record.[OdometerKm]) AS [MaxServiceKm]
+    FROM [dbo].[OEXP_ServiceBookRecord] AS record
+    WHERE record.[Deleted] = 0
+    GROUP BY record.[VehicleID]
+) AS agg
+    ON agg.[VehicleID] = vehicle.[VehicleID]
+WHERE vehicle.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="Plate">
+      <Definition><![CDATA[
+vehicle.[Plate]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="Model">
+      <Definition><![CDATA[
+vehicle.[Model]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="ManufactureYear">
+      <Definition><![CDATA[
+vehicle.[ManufactureYear]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="OdometerKm">
+      <Definition><![CDATA[
+vehicle.[OdometerKm]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="ServiceCount">
+      <Definition><![CDATA[
+ISNULL(agg.[ServiceCount], CONVERT(INT, 0)) AS [ServiceCount]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="TotalServiceCost">
+      <Definition><![CDATA[
+ISNULL(agg.[TotalServiceCost], CONVERT(DECIMAL(18,2), 0)) AS [TotalServiceCost]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="LastServiceOn">
+      <Definition><![CDATA[
+agg.[LastServiceOn] AS [LastServiceOn]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="MaxServiceKm">
+      <Definition><![CDATA[
+agg.[MaxServiceKm] AS [MaxServiceKm]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="VehicleID">
+      <Definition><![CDATA[
+vehicle.[VehicleID]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ServiceBookVehicle_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

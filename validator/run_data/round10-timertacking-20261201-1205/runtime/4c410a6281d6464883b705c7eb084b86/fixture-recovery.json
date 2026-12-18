@@ -1,0 +1,69 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_807d896da15c44e8bcfa652d6c23087c_",
+  "label_sha256": "5CEBCA346E6E989D0123E6BD076BC2EF2E5ED0C3E80A57036EAFF9180D2291AC",
+  "run_id": "ee582321d056477b990e12359a31e9e4",
+  "business_journal_format": "absent",
+  "writes_attempted": true,
+  "write_operations": [
+    {
+      "id": 1,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_Employee",
+      "state": "resolved",
+      "response_ids": [
+        1
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 2,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_Employee",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    }
+  ],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_Employee]": null,
+    "[dbo].[OEXP_TimeEntry]": null
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_Employee]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_TimeEntry]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_TimeEntry",
+      "key": "TimeEntryID",
+      "business_object": "BusinessObject_OEXP_TimeEntry",
+      "marker_columns": [
+        "Note",
+        "RejectionNote",
+        "Status"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_Employee",
+      "key": "EmployeeID",
+      "business_object": "BusinessObject_OEXP_Employee",
+      "marker_columns": [
+        "Name",
+        "Email",
+        "Department"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1
+      ]
+    }
+  ]
+}

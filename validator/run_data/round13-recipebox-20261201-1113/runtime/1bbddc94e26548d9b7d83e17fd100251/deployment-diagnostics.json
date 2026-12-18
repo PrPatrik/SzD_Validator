@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "runtime",
+    "operation": "open_new_form",
+    "attempt": 1,
+    "exception_type": "TimeoutError",
+    "message": "The native recipe edit form did not open.",
+    "suggested_fix": "Inspect the case screenshot and the identified native UI readiness condition.",
+    "sql_errors": []
+  }
+]

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+  <Caption>[#OEXP_CourseDesk_Screen.CourseQTB#]</Caption>
+  <Width>500</Width>
+  <Height>400</Height>
+  <Component>Component_OEXP_CourseDeskCourseQTB</Component>
+</Screen>

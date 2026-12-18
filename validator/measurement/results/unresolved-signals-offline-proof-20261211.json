@@ -1,0 +1,99 @@
+{
+  "method": "Offline execution of actual platform code plus read-only live byte comparison",
+  "platform": [
+    {
+      "path": "C:\\Oriana\\2025.11.-2026.06\\Effector\\Betanulo\\Engine\\core\\js\\control_combobox\\controllers.js",
+      "sha256": "643ffa325fb07ef02de4055e337be1c72036f45d00544c769691fd78e828a629",
+      "live_matches": true
+    },
+    {
+      "path": "C:\\Oriana\\2025.11.-2026.06\\Effector\\Betanulo\\Engine\\core\\js\\enums\\services.js",
+      "sha256": "ae6620d48f4ccf6a66473678ae1ca22263fca0b694877a50c7aac277a67c8e5c",
+      "live_matches": true
+    },
+    {
+      "path": "C:\\Oriana\\2025.11.-2026.06\\Effector\\Betanulo\\Engine\\core\\js\\rulevalue\\services.js",
+      "sha256": "007559014469267919ce7bcd5946a34b2e083122f9f3621db002c8acea8961c5",
+      "live_matches": true
+    },
+    {
+      "path": "C:\\Oriana\\2025.11.-2026.06\\Effector\\Betanulo\\Engine\\core\\js\\dgvc\\services.js",
+      "sha256": "dbd6ca234b9c658fbb8d0fc497f89b0573e7e4c7956224323688a33fc8315376",
+      "live_matches": true
+    },
+    {
+      "path": "C:\\Oriana\\2025.11.-2026.06\\Effector\\Betanulo\\Engine\\core\\js\\dgvc_table\\controllers.js",
+      "sha256": "efd9b7d1a00ba0edbd669afd088fe4c314032acd0a2f9186d29605596fdc68c4",
+      "live_matches": true
+    }
+  ],
+  "scope_limit": "New live code identity is not a historical transitive-helper hash.",
+  "replay": {
+    "combo": [
+      {
+        "input_key": 0,
+        "output": null
+      },
+      {
+        "input_key": 27,
+        "output": {
+          "Key": 27,
+          "Value": "27%"
+        }
+      }
+    ],
+    "visibility": [
+      {
+        "round": 21,
+        "field": "PassID",
+        "expression": "\nfalse\n",
+        "path": "C:\\Oriana\\tesztadatok\\round0021-passlog\\DisplayDefinition_OEXP_PassLogPassList.xml",
+        "sha256": "e00a683e1df5abf0059953aaea2680ca53d7af2577f9fef3945bd137ffe9e169",
+        "value": "\nfalse\n",
+        "value_type": "string",
+        "rendered_column_selected": true
+      },
+      {
+        "round": 29,
+        "field": "CourseID",
+        "expression": "\nfalse\n",
+        "path": "C:\\Oriana\\tesztadatok\\round0029-coursedesk\\DisplayDefinition_OEXP_CourseDeskCourseList.xml",
+        "sha256": "3ed706ac7397a3b93e90799315364849eaddae581c8a98c17adae475fe360314",
+        "value": "\nfalse\n",
+        "value_type": "string",
+        "rendered_column_selected": true
+      },
+      {
+        "round": null,
+        "field": "negative_control",
+        "expression": "false",
+        "value": false,
+        "value_type": "boolean",
+        "rendered_column_selected": false
+      }
+    ]
+  },
+  "stockguard": {
+    "record": {
+      "ItemCode": "33263fad1ef8",
+      "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+      "MinStock": 10,
+      "CurrentStock": null,
+      "NeedsReorder": false,
+      "ItemID": 1
+    },
+    "event_index": 1,
+    "datasets": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\datasets.json",
+    "datasets_sha256": "078ee753ce5dc11dae557d922aafbce95a2942b290916028740754144f2a4d08",
+    "decoder_control": [
+      {
+        "ItemID": 1,
+        "CurrentStock": null
+      },
+      {
+        "ItemID": 2,
+        "CurrentStock": 0
+      }
+    ]
+  }
+}

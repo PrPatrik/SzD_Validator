@@ -1,0 +1,75 @@
+{
+  "id": "T-AC12",
+  "criterion_id": "T-AC12",
+  "status": "BLOCKED",
+  "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "lesson",
+      "id": 13,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "update",
+      "entity": "lesson",
+      "sql_record": {
+        "LessonID": 13,
+        "CourseID": 21,
+        "Position": 1,
+        "PositionInput": "1",
+        "Title": "s4_d3c712b5e1844565848de6b461821acb_18ea8239",
+        "DurationMinutes": 5,
+        "DurationMinutesInput": "5",
+        "LessonType": "Lecture",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "lesson",
+      "sql_record": {
+        "LessonID": 13,
+        "CourseID": 21,
+        "Position": 1,
+        "PositionInput": "1",
+        "Title": "s4_d3c712b5e1844565848de6b461821acb_18ea8239",
+        "DurationMinutes": 480,
+        "DurationMinutesInput": "480",
+        "LessonType": "Lecture",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 13,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DurationMinutes",
+      "record_id": 13,
+      "committed_unchanged": true
+    }
+  ]
+}

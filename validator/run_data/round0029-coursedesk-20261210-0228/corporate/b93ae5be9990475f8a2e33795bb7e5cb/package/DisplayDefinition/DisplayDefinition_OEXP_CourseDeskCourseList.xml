@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_CourseDeskCourseList</DataDefinition>
+  <UniqueIDColumn>CourseID</UniqueIDColumn>
+  <OutFilterColumn>CourseID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">CourseName</By>
+    <By direction="Asc">CourseID</By>
+  </Order>
+  <Columns>
+    <Column name="CourseName">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_CourseName#]</Caption>
+    </Column>
+    <Column name="CourseCode">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_CourseCode#]</Caption>
+    </Column>
+    <Column name="MaxParticipants">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_MaxParticipants#]</Caption>
+    </Column>
+    <Column name="LessonCount">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_LessonCount#]</Caption>
+    </Column>
+    <Column name="TotalMinutes">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_TotalMinutes#]</Caption>
+    </Column>
+    <Column name="ExamCount">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_ExamCount#]</Caption>
+    </Column>
+    <Column name="CourseID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="CourseName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewCourse</Name>
+        <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseList_New#]</Caption>
+        <Screen>Screen_OEXP_CourseDeskCourseEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_CourseDeskCourse</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>CourseName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_CourseDeskCourseEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

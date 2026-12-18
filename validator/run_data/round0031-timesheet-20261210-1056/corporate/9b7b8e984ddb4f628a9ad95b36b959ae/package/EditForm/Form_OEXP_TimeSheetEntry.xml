@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_TimeSheet_EditForm.Entry_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_TimeSheetEntry</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_TimeSheetEntryEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_ProjectID">
+      <Rules>
+        <!-- T-AC6: Project selection is mandatory; '0' guards the lookup's empty-FK state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ProjectID##]' == '' || '[##Field.ProjectID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ProjectID</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Entry_Project#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC6: real QueryTextBox lookup against OEXP_TimeSheetProject, grounded
+               verbatim on round-0003's proven live QueryTextBox grammar -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_ProjectID</Name>
+          <BindingName>ProjectID</BindingName>
+          <Screen>Screen_OEXP_TimeSheetProjectQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_TimeSheetProjectQTB</DataDefinition>
+          <KeyColumnDefinition>project.ProjectID</KeyColumnDefinition>
+          <ValueColumn>ProjectName</ValueColumn>
+          <Width>250</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_WorkedOn">
+      <Rules>
+        <!-- T-AC7: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.WorkedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_WorkedOn</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Entry_WorkedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_WorkedOn</Name>
+          <BindingName>WorkedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HoursInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.HoursInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_HoursInput</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Entry_Hours#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HoursInput</Name>
+          <BindingName>HoursInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC10: digits with at most one '.'/',' and at most 2 decimals, 0.25..24.00 -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.HoursInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Hours DECIMAL(5,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Hours = TRY_CONVERT(DECIMAL(5,2), @Normalized)
+SELECT CASE WHEN @Hours IS NULL OR @Hours NOT BETWEEN 0.25 AND 24.00
+    THEN N'[#OEXP_TimeSheet_BusinessObject.InvalidHours#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Activity">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Activity##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Activity</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Entry_Activity#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Activity</Name>
+          <BindingName>Activity</BindingName>
+          <ComboDefinition>Combo_OEXP_TimeSheetActivity</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Hours">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Hours</Name>
+          <BindingName>Hours</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.HoursInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Hours DECIMAL(5,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Hours = TRY_CONVERT(DECIMAL(5,2), @Normalized)
+SELECT CASE WHEN @Hours BETWEEN 0.25 AND 24.00 THEN @Hours END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_EntryID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EntryID</Name>
+          <BindingName>EntryID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Entry_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_TimeSheet_EditForm.Entry_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

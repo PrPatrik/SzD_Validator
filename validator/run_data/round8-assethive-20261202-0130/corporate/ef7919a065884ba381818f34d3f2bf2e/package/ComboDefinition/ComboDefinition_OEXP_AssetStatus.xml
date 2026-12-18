@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+    <SourceType>XML</SourceType>
+    <Source>
+        <FixedValues>
+            <Value key="Available">Kiadható</Value>
+            <Value key="Issued">Kiadott</Value>
+            <Value key="ServicePending">Szervizre vár</Value>
+            <Value key="Retired">Selejtezve</Value>
+        </FixedValues>
+    </Source>
+</ComboDefinition>

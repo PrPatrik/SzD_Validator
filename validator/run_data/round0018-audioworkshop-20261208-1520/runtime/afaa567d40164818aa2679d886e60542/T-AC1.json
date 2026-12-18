@@ -1,0 +1,18 @@
+{
+  "id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "episode",
+      "sql_record": {
+        "EpisodeID": 1,
+        "Title": "s4_6280a6bf015b4f01be4462b36fbfd0ab_b7b43ff1|episode",
+        "RecordingDate": "2026-12-15",
+        "TargetSeconds": 600,
+        "Deleted": 0
+      }
+    }
+  ]
+}

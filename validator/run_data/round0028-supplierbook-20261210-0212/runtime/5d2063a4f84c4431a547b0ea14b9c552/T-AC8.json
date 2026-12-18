@@ -1,0 +1,25 @@
+{
+  "id": "T-AC8",
+  "criterion_id": "T-AC8",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 19,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_bf1b150c|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    }
+  ]
+}

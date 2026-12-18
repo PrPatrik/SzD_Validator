@@ -1,0 +1,8 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "FAIL",
+  "message": "Persisted field mismatch: CurrentStock",
+  "executed": true,
+  "observations": []
+}

@@ -1,0 +1,79 @@
+{
+  "format_version": "1",
+  "run_id": "a528d614b6b142cba2abd714c9282460",
+  "package_hash": "6dba39a02db926758e22265d050025733f1be6014556235840ba0f5abd66d981",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "08d6188a7328e5e5a157d9eeda5db265664c4e21023e46465be8377dac9c20a8",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "157f27c76d0a60b9fb883e62aa966ed420a65d2188d97d6fd919058f1e97086f"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "cb276a754a38e18855da4133816208b3d1a47d4be40dd78f789abf44ce92dae3",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "e28776d675beffe2d65512fdfb6495b3d3a54313e3176b26b6b937262662aee3"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObjectOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/ComboDefinitionOEXP_RecipeBoxCategory.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/ComponentOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/ComponentOEXP_RecipeBoxRecipeEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinitionOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinitionOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/FormOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MMOEXP_RecipeBox.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/ProfileOEXP_RecipeBox.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/ScreenOEXP_RecipeBoxRecipe.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/ScreenOEXP_RecipeBoxRecipeEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "9f30c1ed8fdd4f98f8381220207efe8af3a6a136211b96ea4971651cf3982e7e"
+}

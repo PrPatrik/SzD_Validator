@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_StockGuardMovement] AS movement
+INNER JOIN [dbo].[OEXP_StockGuardItem] AS item
+    ON item.[ItemID] = movement.[ItemID]
+    AND item.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS directionLabel
+    ON directionLabel.[TableName] = N'OEXP_StockGuard_Enum'
+    AND directionLabel.[FieldName] = movement.[Direction]
+    AND directionLabel.[Lang] = N'[##Session.Language##]'
+    AND directionLabel.[Deleted] = 0
+WHERE movement.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ItemName">
+      <Definition><![CDATA[
+item.[ItemName]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="DirectionLabel">
+      <Definition><![CDATA[
+ISNULL(directionLabel.[Label], movement.[Direction]) AS [DirectionLabel]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="Quantity">
+      <Definition><![CDATA[
+movement.[Quantity]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="MovedOn">
+      <Definition><![CDATA[
+movement.[MovedOn]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="MovementID">
+      <Definition><![CDATA[
+movement.[MovementID]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_StockGuardMovement_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

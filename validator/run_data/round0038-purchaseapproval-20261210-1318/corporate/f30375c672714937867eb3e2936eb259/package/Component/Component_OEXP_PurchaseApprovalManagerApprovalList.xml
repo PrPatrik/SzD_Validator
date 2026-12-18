@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+  <Tabs>
+    <Tab id="1" important="true">
+      <Caption>[#OEXP_PurchaseApproval_Component.ManagerApprovalList_Tab#]</Caption>
+      <ResourceName>DisplayDefinition_OEXP_PurchaseApprovalManagerApprovalList</ResourceName>
+    </Tab>
+  </Tabs>
+</Component>

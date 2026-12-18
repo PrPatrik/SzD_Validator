@@ -1,0 +1,157 @@
+{
+  "id": "T-AC15",
+  "criterion_id": "T-AC15",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['EventName', 'Seats', 'FreeSeats'], observed ['EventName', 'Seats', 'FreeSeats', 'EventID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 28,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_4310d813|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 23,
+        "EventID": 28,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_07a35f58|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Cancelled",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 24,
+        "EventID": 28,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_2fd52ccc|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Status",
+      "record_id": 23,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 29,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_c621726b|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 25,
+        "EventID": 29,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_e2ed284c|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Cancelled",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "update",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 25,
+        "EventID": 29,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_e2ed284c|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "independent_sql_oracle",
+      "row": {
+        "FreeSeats": 9
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "EventName",
+        "Seats",
+        "FreeSeats"
+      ],
+      "observed": [
+        "EventName",
+        "Seats",
+        "FreeSeats",
+        "EventID"
+      ],
+      "defined": [
+        "EventName",
+        "Seats",
+        "FreeSeats",
+        "EventID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "EventName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Seats",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "FreeSeats",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "EventID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

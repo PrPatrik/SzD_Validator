@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TripPlannerStop] AS stop
+INNER JOIN [dbo].[OEXP_TripPlannerTrip] AS trip
+    ON trip.[TripID] = stop.[TripID]
+    AND trip.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS transportLabel
+    ON transportLabel.[TableName] = N'OEXP_TripPlanner_Enum'
+    AND transportLabel.[FieldName] = stop.[Transport]
+    AND transportLabel.[Lang] = N'[##Session.Language##]'
+    AND transportLabel.[Deleted] = 0
+WHERE stop.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="TripName">
+      <Definition><![CDATA[
+trip.[TripName]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Position">
+      <Definition><![CDATA[
+stop.[Position]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="PlaceName">
+      <Definition><![CDATA[
+stop.[PlaceName]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Nights">
+      <Definition><![CDATA[
+stop.[Nights]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="Cost">
+      <Definition><![CDATA[
+stop.[Cost]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="TransportLabel">
+      <Definition><![CDATA[
+ISNULL(transportLabel.[Label], stop.[Transport]) AS [TransportLabel]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+    </Column>
+    <Column name="StopID">
+      <Definition><![CDATA[
+stop.[StopID]
+]]></Definition>
+      <IdColumn>StopID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TripPlannerStop_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "T-AC1",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC2",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC3",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC4",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified."
+  },
+  {
+    "id": "T-AC5",
+    "status": "ERROR",
+    "message": "Execution stopped at open_new_form: TimeoutError"
+  },
+  {
+    "id": "T-AC6",
+    "status": "BLOCKED",
+    "message": "Plant required"
+  },
+  {
+    "id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Care date required"
+  },
+  {
+    "id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "Activity required"
+  },
+  {
+    "id": "T-AC9",
+    "status": "BLOCKED",
+    "message": "Watering without water stores NULL"
+  },
+  {
+    "id": "T-AC10",
+    "status": "BLOCKED",
+    "message": "Reject zero water"
+  },
+  {
+    "id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "Reject negative water"
+  },
+  {
+    "id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "Reject over-limit water"
+  },
+  {
+    "id": "T-AC13",
+    "status": "BLOCKED",
+    "message": "Minimum water 0.01"
+  },
+  {
+    "id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "Maximum water 10000.00"
+  },
+  {
+    "id": "T-AC15",
+    "status": "BLOCKED",
+    "message": "Clearing water stores NULL"
+  },
+  {
+    "id": "T-AC16",
+    "status": "BLOCKED",
+    "message": "Exactly three activity codes"
+  },
+  {
+    "id": "T-AC17",
+    "status": "BLOCKED",
+    "message": "Plant list columns and New/Edit"
+  },
+  {
+    "id": "T-AC18",
+    "status": "BLOCKED",
+    "message": "Care list plant name and New/Edit"
+  },
+  {
+    "id": "T-AC19",
+    "status": "BLOCKED",
+    "message": "Equal-name plants distinguishable by location"
+  },
+  {
+    "id": "T-AC20",
+    "status": "BLOCKED",
+    "message": "Initial overview never unfiltered"
+  },
+  {
+    "id": "T-AC21",
+    "status": "BLOCKED",
+    "message": "A shows all three activities"
+  },
+  {
+    "id": "T-AC22",
+    "status": "BLOCKED",
+    "message": "Switch A to B excludes A"
+  },
+  {
+    "id": "T-AC23",
+    "status": "BLOCKED",
+    "message": "Empty C clears previous detail"
+  },
+  {
+    "id": "X-AC-PRECISION",
+    "status": "BLOCKED",
+    "message": "Reject three decimal places without rounding"
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "status": "BLOCKED",
+    "message": "Every referenced HU/EN translation exists"
+  },
+  {
+    "id": "X-AC-RELATIONSHIP",
+    "status": "BLOCKED",
+    "message": "SQL FK, BO, lookup and native filter aliases agree"
+  },
+  {
+    "id": "X-AC-DATES",
+    "status": "BLOCKED",
+    "message": "Past and future care dates accepted without a default"
+  },
+  {
+    "id": "X-AC-OPTIONAL-NOTES",
+    "status": "BLOCKED",
+    "message": "Care notes can be empty"
+  },
+  {
+    "id": "X-AC-DELETED",
+    "status": "BLOCKED",
+    "message": "Deleted plants/care excluded from lists, overview and plant picker"
+  }
+]

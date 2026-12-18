@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+    <Tabs>
+        <Tab id="Recipes" important="true">
+            <Caption>[#OEXP_RecipeBox_Component.Recipes#]</Caption>
+            <ResourceName>DisplayDefinitionOEXP_RecipeBoxRecipe</ResourceName>
+        </Tab>
+    </Tabs>
+</Component>

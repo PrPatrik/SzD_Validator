@@ -1,0 +1,25 @@
+{
+  "id": "T-AC12",
+  "criterion_id": "T-AC12",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "fill",
+      "sql_record": {
+        "FillID": 44,
+        "FilledOn": "2026-12-10",
+        "OdometerKm": 120000,
+        "OdometerKmInput": "120000",
+        "Liters": "30.00",
+        "LitersInput": "30.00",
+        "TotalPrice": "17999.00",
+        "TotalPriceInput": "17999.00",
+        "UnitPrice": "599.9667",
+        "Deleted": 0
+      }
+    }
+  ]
+}

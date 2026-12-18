@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_TimeSheet_BusinessObject.Entry#]</Caption>
+  <Guid>69fdab9b-23a3-4dc0-8e4f-60bb60c0ddda</Guid>
+  <DataTable>OEXP_TimeSheetEntry</DataTable>
+  <UniqueIDColumn>EntryID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="EntryID" />
+    <Field name="ProjectID" />
+    <Field name="WorkedOn">
+      <!-- T-AC7: new records default to today -->
+      <DefaultValue type="Constant" return="datetime">[##Special.Date##]</DefaultValue>
+    </Field>
+    <Field name="Hours" />
+    <Field name="HoursInput" />
+    <Field name="Activity" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_TimeSheet_BusinessObject.Entry_Invalid#]"><![CDATA[
+DECLARE @ProjectID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.ProjectID##]', N''))
+DECLARE @WorkedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.WorkedOn##]', N''))
+DECLARE @HoursRaw NVARCHAR(MAX) = N'[##Field.HoursInput##]'
+DECLARE @HoursNormalized NVARCHAR(MAX) = REPLACE(@HoursRaw, N',', N'.')
+DECLARE @Hours DECIMAL(5,2)
+IF @HoursRaw IS NOT NULL
+    AND DATALENGTH(@HoursRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@HoursRaw) = 2 * LEN(@HoursRaw)
+    AND @HoursNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@HoursNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@HoursNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@HoursNormalized) - LEN(REPLACE(@HoursNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @HoursNormalized) = 0
+        OR LEN(@HoursNormalized) - CHARINDEX(N'.', @HoursNormalized) BETWEEN 1 AND 2)
+    SET @Hours = TRY_CONVERT(DECIMAL(5,2), @HoursNormalized)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @ProjectID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_TimeSheetProject] AS project
+    WHERE project.[ProjectID] = @ProjectID
+        AND project.[Deleted] = 0
+)
+    SET @Message = N'[#OEXP_TimeSheet_BusinessObject.InvalidProject#]'
+ELSE IF @WorkedOn IS NULL
+    SET @Message = N'[#OEXP_TimeSheet_BusinessObject.RequiredWorkedOn#]'
+ELSE IF @Hours IS NULL OR @Hours NOT BETWEEN 0.25 AND 24.00
+    SET @Message = N'[#OEXP_TimeSheet_BusinessObject.InvalidHours#]'
+ELSE IF N'[##Field.Activity##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Development', N'Testing', N'Meeting', N'Other')
+    OR DATALENGTH(N'[##Field.Activity##]') <> 2 * LEN(N'[##Field.Activity##]')
+    SET @Message = N'[#OEXP_TimeSheet_BusinessObject.InvalidActivity#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

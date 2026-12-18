@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_WarrantyClaimClaim] AS claim
+WHERE claim.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ClaimID">
+      <Definition><![CDATA[
+claim.[ClaimID]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_WarrantyClaimClaim_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="ProductName">
+      <Definition><![CDATA[
+claim.[ProductName]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="PurchasedOn">
+      <Definition><![CDATA[
+claim.[PurchasedOn]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="ReportedOn">
+      <Definition><![CDATA[
+claim.[ReportedOn]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="Description">
+      <Definition><![CDATA[
+claim.[Description]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+claim.[Status]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="EstimatedCost">
+      <Definition><![CDATA[
+claim.[EstimatedCost]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="EstimatedCostInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), claim.[EstimatedCost]) AS [EstimatedCostInput]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+claim.[Created]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+claim.[CreatedByID]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+claim.[LastModified]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+claim.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+claim.[Deleted]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_WarrantyClaimClaim_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[claim.[ClaimID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

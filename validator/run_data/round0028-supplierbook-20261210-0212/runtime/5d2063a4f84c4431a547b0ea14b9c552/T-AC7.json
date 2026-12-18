@@ -1,0 +1,37 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 17,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_080a53b5|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "ContactEmail",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ContactEmail",
+      "record_id": 17,
+      "committed_unchanged": true
+    }
+  ]
+}

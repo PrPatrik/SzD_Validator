@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LibraryDeskReturn] AS return_
+WHERE return_.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ReturnID">
+      <Definition><![CDATA[
+return_.[ReturnID]
+]]></Definition>
+      <IdColumn>ReturnID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_LibraryDeskReturn_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="LoanID">
+      <Definition><![CDATA[
+return_.[LoanID]
+]]></Definition>
+      <IdColumn>ReturnID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+return_.[Created]
+]]></Definition>
+      <IdColumn>ReturnID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+return_.[CreatedByID]
+]]></Definition>
+      <IdColumn>ReturnID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+return_.[LastModified]
+]]></Definition>
+      <IdColumn>ReturnID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+return_.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>ReturnID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+return_.[Deleted]
+]]></Definition>
+      <IdColumn>ReturnID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_LibraryDeskReturn_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[return_.[ReturnID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+  <Tabs>
+    <Tab id="1" important="true">
+      <Caption>[#OEXP_ServiceBook_Component.VehicleList_Tab#]</Caption>
+      <ResourceName>DisplayDefinition_OEXP_ServiceBookVehicleList</ResourceName>
+    </Tab>
+  </Tabs>
+</Component>

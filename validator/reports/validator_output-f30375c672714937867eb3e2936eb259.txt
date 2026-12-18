@@ -1,0 +1,18 @@
+[STDOUT]
+Validator 1.0.0.1 stared.
+Started
+##[warning]The validator version (1.0.0.1) is not the latest version (2025.09.10.2).
+DatabaseSchemaDacFx :: Dac packages loaded.
+##[warning]BusinessObject_OEXP_PurchaseApproval_ManagerApproval:  source BusinessObject '_Head' not found!
+##[warning]BusinessObject_OEXP_PurchaseApproval_FinanceApproval:  source BusinessObject '_ManagerApproval' not found!
+##[warning]BusinessObject_OEXP_PurchaseApproval_Head: The 'Guid' element is missing!
+##[warning]BusinessObject_OEXP_PurchaseApproval_ManagerApproval: The 'Guid' element is missing!
+##[warning]BusinessObject_OEXP_PurchaseApproval_FinanceApproval: The 'Guid' element is missing!
+##[warning]Workflow_OEXP_PurchaseApproval: The 'Guid' element is missing!
+6 Warning(s)
+0 Error(s)
+Finished.
+Time elapsed 00:00:01.2905146
+Validator finished.
+
+[STDERR]

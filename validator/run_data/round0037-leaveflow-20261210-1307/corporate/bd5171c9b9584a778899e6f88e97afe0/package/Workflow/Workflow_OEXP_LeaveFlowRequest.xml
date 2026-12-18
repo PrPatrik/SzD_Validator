@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Grounded verbatim on round-0005's Workflow_OEXP_LeaveApproval.xml: the Head/Step chain
+     naming convention (Workflow_OEXP_<Name>.xml, no version suffix) differs deliberately from
+     the plain self-triggering BO convention (WorkflowOEXP<Name>.1.xml used in round-0034/0035). -->
+<Workflow xmlns="http://effector.hu/schema/ns/workflow">
+  <Steps>
+    <Step>
+      <Caption>Submission</Caption>
+      <BusinessObject>BusinessObject_OEXP_LeaveFlowRequest_Head</BusinessObject>
+    </Step>
+    <Step>
+      <Caption>ManagerApproval</Caption>
+      <BusinessObject>BusinessObject_OEXP_LeaveFlowRequest_ManagerApproval</BusinessObject>
+    </Step>
+    <Step>
+      <Caption>HRFinalization</Caption>
+      <BusinessObject>BusinessObject_OEXP_LeaveFlowRequest_HRFinalization</BusinessObject>
+    </Step>
+  </Steps>
+</Workflow>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_StockGuardItemQTB</DataDefinition>
+  <UniqueIDColumn>ItemID</UniqueIDColumn>
+  <OutFilterColumn>ItemID</OutFilterColumn>
+  <OrderBy direction="Asc">ItemName</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="ItemID">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemQTB_ItemID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="ItemName">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemQTB_ItemName#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>250</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

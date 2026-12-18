@@ -1,0 +1,225 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at wait_for_list (TimeoutError); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_EXECUTION_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "runtime: business_acceptance; TimeoutError. Operation failed; arbitrary exception text is omitted to protect credentials.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261210092705.8283",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 695685.5515000643,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round26.py",
+    "test_sha256": "5b0651514c65693116f15a7b3aa217de8ce0c2f70ba6ee52eef2e99eb9c89b71",
+    "package_hash": "223bfb54dc08c4535e3e2621d7d26b3d7743681eec1aeaec7aee5710a46746cd",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0026-roomplanner-20261210-0925\\runtime\\242347e5f88344a5b3c87e3a673b4d59",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0026-roomplanner-20261210-0925\\runtime\\242347e5f88344a5b3c87e3a673b4d59\\report.json",
+    "restore": "PASS",
+    "checks": {
+      "baseline_restored": "PASS",
+      "fixture_cleanup": "PASS",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "PASS",
+        "criterion_id": "T-AC1",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC2",
+        "status": "PASS",
+        "criterion_id": "T-AC2",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC3",
+        "status": "PASS",
+        "criterion_id": "T-AC3",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC4",
+        "status": "PASS",
+        "criterion_id": "T-AC4",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC5",
+        "status": "ERROR",
+        "criterion_id": "T-AC5",
+        "message": "Execution stopped at wait_for_list: TimeoutError"
+      },
+      {
+        "id": "T-AC6",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC6",
+        "message": "Üres Capacity esetén a mentés elutasításra kerül."
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC7",
+        "message": "Capacity csak az 1–500 közötti egész értéket fogadja el; külön eset: 1, 500, 0, 501, −1, 10,5."
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "Üres Equipment esetén a mentés elutasításra kerül."
+      },
+      {
+        "id": "T-AC9",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC9",
+        "message": "Az Equipment legördülő pontosan a négy értéket kínálja; mindegyik menthető, a kód helyesen tárolódik."
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "A Status legördülő pontosan a három értéket kínálja; mindegyik menthető."
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "IsAccessible kikapcsolva menthető, és újranyitáskor kikapcsolt."
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC12",
+        "message": "Szűrés Floor szerint (pontos egyezés, negatív emeletre is): csak az adott emeleti termek látszanak."
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC13",
+        "message": "Szűrés Equipment szerint: csak az adott felszereltségű termek látszanak."
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC14",
+        "message": "Szűrés Status szerint: csak az adott állapotú termek látszanak."
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC15",
+        "message": "Szűrés minimum férőhelyre: Capacity ≥ megadott érték; a pontosan egyenlő is megjelenik, az eggyel kisebb nem."
+      },
+      {
+        "id": "T-AC16",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC16",
+        "message": "Két szűrő együtt (pl. Status = Free és minimum férőhely 10) ÉS kapcsolattal működik; a szűrők törlése után az összes látszik."
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC17",
+        "message": "Meglévő terem módosításakor is érvényesek a szabályok; elutasításkor a tárolt értékek nem változnak."
+      },
+      {
+        "id": "T-AC18",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC18",
+        "message": "A lista megnyílik a megadott oszlopokkal (RoomName, Floor, Capacity, Equipment, IsAccessible, Status; RoomID rejtett), HU és EN felirattal."
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Every referenced caption, enum and validation message has HU and EN translations."
+      },
+      {
+        "id": "X-AC-STATUS",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-STATUS",
+        "message": "Clearing required Status is rejected on create and edit."
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "runtime",
+        "operation": "business_acceptance",
+        "attempt": 1,
+        "exception_type": "TimeoutError",
+        "message": "Operation failed; arbitrary exception text is omitted to protect credentials.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "sql_errors": []
+      }
+    ],
+    "lock_retained": false,
+    "application_diagnostics": [
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261210092705.8283",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

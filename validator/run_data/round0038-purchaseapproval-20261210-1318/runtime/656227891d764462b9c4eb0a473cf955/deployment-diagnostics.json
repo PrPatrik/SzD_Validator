@@ -1,0 +1,43 @@
+[
+  {
+    "phase": "deploy",
+    "operation": "check_remote_folder",
+    "path": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows",
+    "attempt": 1,
+    "exception_type": "FileNotFoundError",
+    "message": "Required file or directory was not found.",
+    "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+    "errno": 2,
+    "sql_errors": []
+  },
+  {
+    "phase": "restore",
+    "operation": "restore",
+    "attempt": 1,
+    "exception_type": "_ProbeFailure",
+    "message": "Frozen recovery baselines changed.",
+    "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+    "rule_id": "RUNTIME_RECOVERY_INPUT",
+    "sql_errors": []
+  },
+  {
+    "phase": "deploy",
+    "operation": "deploy",
+    "attempt": 1,
+    "exception_type": "FileNotFoundError",
+    "message": "Required file or directory was not found.",
+    "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+    "errno": 2,
+    "sql_errors": []
+  },
+  {
+    "phase": "restore",
+    "operation": "restore_deployment",
+    "attempt": 1,
+    "exception_type": "_ProbeFailure",
+    "message": "Frozen recovery baselines changed.",
+    "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+    "rule_id": "RUNTIME_RECOVERY_INPUT",
+    "sql_errors": []
+  }
+]

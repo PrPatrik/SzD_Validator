@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <ParentBusinessObject />
+    <Caption>Asset assignment</Caption>
+    <DataTable>OEXP_AssetAssignment</DataTable>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <Fields>
+        <Field name="Id" />
+        <Field name="AssetId" />
+        <Field name="EmployeeName" />
+        <Field name="IssuedAt" />
+        <Field name="ReturnedAt" />
+        <Field name="CreatedAt" />
+        <Field name="UpdatedAt" />
+        <Field name="Deleted">
+            <DefaultValue type="Constant" return="int" default="">0</DefaultValue>
+        </Field>
+    </Fields>
+</BusinessObject>

@@ -1,0 +1,28 @@
+{
+  "id": "T-AC16",
+  "criterion_id": "T-AC16",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        50,
+        1
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterStatus": "Approved",
+        "FilterRating": 5
+      },
+      "expected_ids": [
+        50
+      ]
+    }
+  ]
+}

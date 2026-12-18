@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LibraryDeskBook] AS book
+WHERE book.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="BookID">
+      <Definition><![CDATA[
+book.[BookID]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_LibraryDeskBook_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[
+book.[Title]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+    <Column name="Author">
+      <Definition><![CDATA[
+book.[Author]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+book.[Status]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+book.[Created]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+book.[CreatedByID]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+book.[LastModified]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+book.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+book.[Deleted]
+]]></Definition>
+      <IdColumn>BookID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_LibraryDeskBook_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[book.[BookID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

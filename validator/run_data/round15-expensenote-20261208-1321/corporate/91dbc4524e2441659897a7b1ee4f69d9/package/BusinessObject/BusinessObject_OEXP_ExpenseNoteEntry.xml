@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_ExpenseNote_BusinessObject.Entry#]</Caption>
+  <Guid>703ca85e-9299-4fb2-bf8b-60ff1b117e41</Guid>
+  <DataTable>OEXP_ExpenseNoteEntry</DataTable>
+  <UniqueIDColumn>EntryID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="EntryID" />
+    <Field name="Title" />
+    <Field name="ExpenseDate" />
+    <Field name="Category" />
+    <Field name="NetAmount" />
+    <Field name="NetAmountInput" />
+    <Field name="VatRate">
+      <DefaultValue type="Constant" return="int" default="27"><![CDATA[27]]></DefaultValue>
+    </Field>
+    <Field name="VatAmount" />
+    <Field name="GrossAmount" />
+    <Field name="Notes" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_ExpenseNote_BusinessObject.InvalidCalculatedAmounts#]"><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.NetAmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @NetAmount DECIMAL(12,2)
+DECLARE @VatRate INT = TRY_CONVERT(INT, NULLIF(LTRIM(RTRIM(N'[##Field.VatRate##]')), N''))
+DECLARE @VatAmount DECIMAL(12,2)
+DECLARE @GrossAmount DECIMAL(12,2)
+DECLARE @Message NVARCHAR(MAX) = N''
+
+IF NULLIF(LTRIM(RTRIM(N'[##Field.Title##]')), N'') IS NULL
+    SET @Message = N'[#OEXP_ExpenseNote_BusinessObject.RequiredTitle#]'
+ELSE IF TRY_CONVERT(DATE, NULLIF(N'[##Field.ExpenseDate##]', N'')) IS NULL
+    SET @Message = N'[#OEXP_ExpenseNote_BusinessObject.RequiredDate#]'
+ELSE IF N'[##Field.Category##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Travel', N'Supplies', N'Other')
+    OR DATALENGTH(N'[##Field.Category##]') <> 2 * LEN(N'[##Field.Category##]')
+    SET @Message = N'[#OEXP_ExpenseNote_BusinessObject.InvalidCategory#]'
+ELSE IF @Raw IS NULL
+    OR DATALENGTH(@Raw) = 0
+    OR DATALENGTH(@Raw) > 128
+    OR DATALENGTH(@Raw) <> 2 * LEN(@Raw)
+    OR @Normalized COLLATE Latin1_General_100_BIN2 LIKE N'%[^0-9.]%'
+    OR LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 NOT LIKE N'[0-9]'
+    OR RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 NOT LIKE N'[0-9]'
+    OR LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) > 1
+    OR (CHARINDEX(N'.', @Normalized) > 0
+        AND LEN(@Normalized) - CHARINDEX(N'.', @Normalized) NOT BETWEEN 1 AND 2)
+    SET @Message = N'[#OEXP_ExpenseNote_BusinessObject.InvalidNetAmount#]'
+ELSE
+BEGIN
+    SET @NetAmount = TRY_CONVERT(DECIMAL(12,2), @Normalized)
+
+    IF @NetAmount IS NULL OR @NetAmount NOT BETWEEN 0.01 AND 1000000.00
+        SET @Message = N'[#OEXP_ExpenseNote_BusinessObject.InvalidNetAmount#]'
+    ELSE IF @VatRate IS NULL OR @VatRate NOT IN (0, 27)
+        SET @Message = N'[#OEXP_ExpenseNote_BusinessObject.InvalidVatRate#]'
+    ELSE
+    BEGIN
+        SET @VatAmount = CONVERT(DECIMAL(12,2), ROUND(@NetAmount * @VatRate / 100.00, 2))
+        SET @GrossAmount = @NetAmount + @VatAmount
+
+        IF NULLIF(N'[##Field.NetAmount##]', N'') IS NULL
+            OR NULLIF(N'[##Field.VatAmount##]', N'') IS NULL
+            OR NULLIF(N'[##Field.GrossAmount##]', N'') IS NULL
+            OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.NetAmount##]', N',', N'.')) IS NULL
+            OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.VatAmount##]', N',', N'.')) IS NULL
+            OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.GrossAmount##]', N',', N'.')) IS NULL
+            OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.NetAmount##]', N',', N'.')) <> @NetAmount
+            OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.VatAmount##]', N',', N'.')) <> @VatAmount
+            OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.GrossAmount##]', N',', N'.')) <> @GrossAmount
+            SET @Message = N'[#OEXP_ExpenseNote_BusinessObject.InvalidCalculatedAmounts#]'
+    END
+END
+
+SELECT @Message
+    ]]></OnValidate>
+  </Methods>
+</BusinessObject>

@@ -1,0 +1,89 @@
+{
+  "format_version": "1",
+  "run_id": "12e267739564461ba9195f23aed517c2",
+  "package_hash": "223bfb54dc08c4535e3e2621d7d26b3d7743681eec1aeaec7aee5710a46746cd",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "ec29b5384752770d4f882c3e7a190720f15592cd4c49ef3e2986bcd433cd0e8c",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "b554a700a12e3efc4f156d3dcc37ad3ec9ddf2b7ae0e44ff7e2fe498e0689ab3"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "1b414f3bd6c6c6d826ad0723da65b233e061dcfda92b095dd1585a8570676a11",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "6df9edc44594c66f0a07de1b8a742a99f31a73e9027dba852a0c7944ca5b6695"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_RoomPlannerRoom.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_RoomPlannerEquipment.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_RoomPlannerStatus.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_RoomPlannerRoomEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_RoomPlannerRoomList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_RoomPlannerRoomEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_RoomPlannerRoomList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_RoomPlannerRoomList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_RoomPlannerRoom.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_RoomPlanner.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_RoomPlanner.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_RoomPlannerRoomEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_RoomPlannerRoomList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "9ba0a7634061b6183ff4c4f59ba87671ee46b7da7485334535d51c6378ba60a0"
+}

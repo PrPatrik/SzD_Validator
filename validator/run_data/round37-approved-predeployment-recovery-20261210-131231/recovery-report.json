@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "restore": "PASS",
+  "phase": "predeployment_recovery",
+  "cases": [],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "SKIPPED",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "full_acceptance": false,
+  "approved_run_id": "18d9d080e0ad49538db1fd68d9fb0838",
+  "approved_evidence_sha256": "125793a1926640f024621c3c74f6426387d349dd041152e480320ac829895a02",
+  "package_hash": "e0a4f4505935678c77d167633dd76af60bd8e742de9cf114122bd99f63f91cce",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "predeployment_abort": true,
+  "sql_writes_attempted": false,
+  "business_writes_attempted": false,
+  "verified_unmodified_xml_paths": 31,
+  "original_baselines_verified": "PASS",
+  "unchanged_original_frozen_baseline_prefix": true,
+  "completed_manifest_evidence_sha256": "bcf577060eb733b48ed0828b1b30acc48892808df3489f4d802c301c6214e9c6",
+  "deployment_performed": true,
+  "lock_retained": false,
+  "protected_inputs_and_original_business_report_unchanged": true,
+  "sql_uncertain": false,
+  "recovery_required": false
+}

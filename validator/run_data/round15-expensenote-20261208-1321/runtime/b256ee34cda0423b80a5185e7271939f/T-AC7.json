@@ -1,0 +1,46 @@
+{
+  "id": "T-AC7",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "reject",
+      "entity": "entry",
+      "field": "NetAmount",
+      "before": {
+        "entry": [
+          {
+            "EntryID": 1,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_775a5e8b|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          }
+        ]
+      },
+      "after": {
+        "entry": [
+          {
+            "EntryID": 1,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_775a5e8b|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          }
+        ]
+      }
+    }
+  ]
+}

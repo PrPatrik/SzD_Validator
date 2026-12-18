@@ -1,0 +1,149 @@
+{
+  "id": "T-AC18",
+  "criterion_id": "T-AC18",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 43,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_f550551a|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DonorName",
+      "record_id": 43,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DonorName",
+      "record_id": 43,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 44,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_abb8370f|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Amount",
+      "record_id": 44,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Amount",
+      "record_id": 44,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Amount",
+      "record_id": 44,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Amount",
+      "record_id": 44,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Amount",
+      "record_id": 44,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 45,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_170c2923|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Currency",
+      "record_id": 45,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 46,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_1f29ee29|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Purpose",
+      "record_id": 46,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 47,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_9a76572b|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DonatedOn",
+      "record_id": 47,
+      "committed_unchanged": true
+    }
+  ]
+}

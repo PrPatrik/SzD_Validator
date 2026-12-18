@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_LibraryDesk_DisplayDefinition.LoanActiveQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_LibraryDeskLoanActiveQTB</DataDefinition>
+  <UniqueIDColumn>LoanID</UniqueIDColumn>
+  <OutFilterColumn>LoanID</OutFilterColumn>
+  <OrderBy direction="Asc">LoanLabel</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="LoanID">
+      <Caption>[#OEXP_LibraryDesk_DisplayDefinition.LoanActiveQTB_LoanID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="LoanLabel">
+      <Caption>[#OEXP_LibraryDesk_DisplayDefinition.LoanActiveQTB_LoanLabel#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>300</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

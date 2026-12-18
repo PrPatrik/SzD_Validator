@@ -1,0 +1,37 @@
+{
+  "id": "T-AC8",
+  "criterion_id": "T-AC8",
+  "status": "BLOCKED",
+  "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 8,
+        "ItemCode": "a759f59e059b",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": 50,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "movement",
+      "sql_record": {
+        "MovementID": 4,
+        "ItemID": 8,
+        "Direction": "In",
+        "Quantity": 50,
+        "QuantityInput": "50",
+        "MovedOn": "2026-12-01",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

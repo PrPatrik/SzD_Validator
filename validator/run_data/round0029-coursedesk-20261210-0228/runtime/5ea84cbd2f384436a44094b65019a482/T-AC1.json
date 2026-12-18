@@ -1,0 +1,21 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 1,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_ef47a417|c",
+        "CourseCode": "Cb0cc2568bb05",
+        "MaxParticipants": 30,
+        "MaxParticipantsInput": "30",
+        "Deleted": 0
+      }
+    }
+  ]
+}

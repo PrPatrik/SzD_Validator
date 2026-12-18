@@ -1,0 +1,310 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at deploy (FileNotFoundError); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test did not verify restoration; inspect its recovery journal before another run.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_DEPLOY_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows",
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "deploy: check_remote_folder; FileNotFoundError; path=C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows; errno=2. Required file or directory was not found.",
+      "suggested_fix": "Check the identified local or remote path and the deployment configuration."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: restore; _ProbeFailure; rule_id=RUNTIME_RECOVERY_INPUT. Frozen recovery baselines changed.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_DEPLOY_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "deploy: deploy; FileNotFoundError; errno=2. Required file or directory was not found.",
+      "suggested_fix": "Check the identified local or remote path and the deployment configuration."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: restore_deployment; _ProbeFailure; rule_id=RUNTIME_RECOVERY_INPUT. Frozen recovery baselines changed.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    }
+  ],
+  "duration_ms": 11937.506999936886,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round37.py",
+    "test_sha256": "973f8153fcec536f0500dfb35034744c8e1e225032a4388f9e790ce11236450c",
+    "package_hash": "e0a4f4505935678c77d167633dd76af60bd8e742de9cf114122bd99f63f91cce",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0037-leaveflow-20261210-1307\\runtime\\34b5019d1d5b42c48d9c33d82386befe",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0037-leaveflow-20261210-1307\\runtime\\34b5019d1d5b42c48d9c33d82386befe\\report.json",
+    "restore": "MANUAL_REQUIRED",
+    "checks": {
+      "baseline_restored": "ERROR",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC1",
+        "message": "Érvényes kérelem beadása után egy példány jön létre; a Step a vezetői véleményezésre vár (`ManagerReview`), az adatok a bevitt értéket adják vissza."
+      },
+      {
+        "id": "T-AC2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC2",
+        "message": "Üres vagy csak szóközt tartalmazó EmployeeName esetén a beadás elutasításra kerül, példány nem jön létre."
+      },
+      {
+        "id": "T-AC3",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC3",
+        "message": "Üres FromDate vagy ToDate esetén a beadás elutasításra kerül."
+      },
+      {
+        "id": "T-AC4",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC4",
+        "message": "Üres vagy csak szóközt tartalmazó Reason esetén a beadás elutasításra kerül."
+      },
+      {
+        "id": "T-AC5",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC5",
+        "message": "ToDate ≥ FromDate beadható; azonos nap is."
+      },
+      {
+        "id": "T-AC6",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC6",
+        "message": "ToDate egy nappal korábbi a FromDate értékénél elutasításra kerül látható üzenettel, példány nem jön létre."
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC7",
+        "message": "A vezetői lépés űrlapja a beadott adatokat csak olvashatóan mutatja, és tartalmazza a ManagerNote mezőt."
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "Üres vagy csak szóközt tartalmazó ManagerNote esetén a vezetői lépés nem léphet tovább; a Step `ManagerReview` marad."
+      },
+      {
+        "id": "T-AC9",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC9",
+        "message": "Kitöltött ManagerNote esetén a vezetői lépés lezárható; a Step `HRReview` lesz, a ManagerNote tárolódik."
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "A HR lépés űrlapja a korábbi adatokat és a vezetői megjegyzést olvashatóan mutatja, és tartalmazza a HRDecision és HRComment mezőket."
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "Üres HRDecision esetén a HR lépés nem léphet tovább; a Step `HRReview` marad."
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC12",
+        "message": "Üres vagy csak szóközt tartalmazó HRComment esetén a HR lépés nem léphet tovább."
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC13",
+        "message": "A HRDecision legördülő pontosan a két értéket kínálja; mindkettő menthető, a kód helyesen tárolódik."
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC14",
+        "message": "Elfogadott döntéssel (Approved + indoklás) a kérelem lezárul: Step = `Closed`, HRDecision = Approved."
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC15",
+        "message": "Elutasított döntéssel (Rejected + indoklás) a kérelem lezárul: Step = `Closed`, HRDecision = Rejected."
+      },
+      {
+        "id": "T-AC16",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC16",
+        "message": "Lezárt kérelmen nincs további lépés; a mezők nem módosíthatók."
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC17",
+        "message": "A lépések sorrendje nem hagyható ki: HR-döntés a vezetői lépés előtt nem adható meg; a vezetői lépés a beadás előtt nem érhető el."
+      },
+      {
+        "id": "T-AC18",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC18",
+        "message": "Két kérelem egymástól függetlenül halad; az egyik lépése nem módosítja a másikat."
+      },
+      {
+        "id": "T-AC19",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC19",
+        "message": "Elutasított vezetői (hiányos) lépés után a korábbi tárolt értékek nem változnak."
+      },
+      {
+        "id": "T-AC20",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC20",
+        "message": "A kérelmek listája megnyílik a megadott oszlopokkal (EmployeeName, FromDate, ToDate, Step, HRDecision; RequestID rejtett), HU és EN felirattal, a Step lokalizált felirattal."
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Every referenced HU and EN translation exists."
+      },
+      {
+        "id": "X-AC-WORKFLOW",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-WORKFLOW",
+        "message": "Native saves, committed Done flags, actual successor identities and HU/EN state agree; schema-valid and deployed are not live-effective."
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "deploy",
+        "operation": "check_remote_folder",
+        "path": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows",
+        "attempt": 1,
+        "exception_type": "FileNotFoundError",
+        "message": "Required file or directory was not found.",
+        "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+        "errno": 2,
+        "sql_errors": []
+      },
+      {
+        "phase": "restore",
+        "operation": "restore",
+        "attempt": 1,
+        "exception_type": "_ProbeFailure",
+        "message": "Frozen recovery baselines changed.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "rule_id": "RUNTIME_RECOVERY_INPUT",
+        "sql_errors": []
+      },
+      {
+        "phase": "deploy",
+        "operation": "deploy",
+        "attempt": 1,
+        "exception_type": "FileNotFoundError",
+        "message": "Required file or directory was not found.",
+        "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+        "errno": 2,
+        "sql_errors": []
+      },
+      {
+        "phase": "restore",
+        "operation": "restore_deployment",
+        "attempt": 1,
+        "exception_type": "_ProbeFailure",
+        "message": "Frozen recovery baselines changed.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "rule_id": "RUNTIME_RECOVERY_INPUT",
+        "sql_errors": []
+      }
+    ],
+    "recovery_required": true,
+    "lock_retained": true
+  },
+  "run_context": null,
+  "passed": false
+}

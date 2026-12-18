@@ -1,0 +1,139 @@
+{
+  "id": "X-AC-BUDGET-EDIT",
+  "criterion_id": "X-AC-BUDGET-EDIT",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['ProjectName', 'HourBudget', 'TotalHours', 'RemainingHours', 'EntryCount'], observed ['ProjectName', 'HourBudget', 'TotalHours', 'RemainingHours', 'EntryCount', 'ProjectID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "project",
+      "id": 42,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "project",
+      "id": 43,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "project",
+      "id": 44,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 45,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 46,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 47,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "sql_fixture",
+      "entity": "entry",
+      "id": 48,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "update",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 43,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_budgetB",
+        "HourBudget": 10,
+        "HourBudgetInput": "10",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "ProjectName",
+        "HourBudget",
+        "TotalHours",
+        "RemainingHours",
+        "EntryCount"
+      ],
+      "observed": [
+        "ProjectName",
+        "HourBudget",
+        "TotalHours",
+        "RemainingHours",
+        "EntryCount",
+        "ProjectID"
+      ],
+      "defined": [
+        "ProjectName",
+        "HourBudget",
+        "TotalHours",
+        "RemainingHours",
+        "EntryCount",
+        "ProjectID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "ProjectName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "HourBudget",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "TotalHours",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "RemainingHours",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "EntryCount",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ProjectID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "FAIL",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261202013231.2018",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 306021.155100083,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round8.py",
+    "test_sha256": "c8c987c167eb3755ab7c425546d036d1c2c4d8b9ac99adc7534e981b57ba274b",
+    "package_hash": "fb782810fd8c487431a5e50463fdd1e527dee598c520190fb7f3a66dbf868242",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\report.json",
+    "restore": "PASS",
+    "checks": {
+      "baseline": "PASS",
+      "schema": "PASS",
+      "xml": "PASS",
+      "category_preserved": "PASS",
+      "baseline_restored": "PASS",
+      "fixture_cleanup": "PASS",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS",
+      "plan_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC1",
+        "message": "First-start seeding requires a clean database, not the reused category table."
+      },
+      {
+        "id": "T-AC1.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC1",
+        "message": "First-start seeding requires a clean database, not the reused category table."
+      },
+      {
+        "id": "T-AC2.1",
+        "status": "FAIL",
+        "criterion_id": "T-AC2",
+        "message": "Required UI action is absent or ambiguous: new"
+      },
+      {
+        "id": "T-AC2.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC2",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC2.3",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC2",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC2.4",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC2",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC3.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC3",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC3.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC3",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC4.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC4",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC4.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC4",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC4.3",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC4",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC5.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC5",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC5.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC5",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC5.3",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC5",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC6.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC6",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC7.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC7",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC8.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC8.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC9.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC9",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC9.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC9",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC10.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC10.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC11.1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC11.2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "A prerequisite failed or safe execution was stopped."
+      },
+      {
+        "id": "T-AC11.3",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "A prerequisite failed or safe execution was stopped."
+      }
+    ],
+    "required_case_ids": [
+      "T-AC1.1",
+      "T-AC1.2",
+      "T-AC2.1",
+      "T-AC2.2",
+      "T-AC2.3",
+      "T-AC2.4",
+      "T-AC3.1",
+      "T-AC3.2",
+      "T-AC4.1",
+      "T-AC4.2",
+      "T-AC4.3",
+      "T-AC5.1",
+      "T-AC5.2",
+      "T-AC5.3",
+      "T-AC6.1",
+      "T-AC7.1",
+      "T-AC8.1",
+      "T-AC8.2",
+      "T-AC9.1",
+      "T-AC9.2",
+      "T-AC10.1",
+      "T-AC10.2",
+      "T-AC11.1",
+      "T-AC11.2",
+      "T-AC11.3"
+    ],
+    "lock_retained": false,
+    "application_diagnostics": [
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261202013231.2018",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

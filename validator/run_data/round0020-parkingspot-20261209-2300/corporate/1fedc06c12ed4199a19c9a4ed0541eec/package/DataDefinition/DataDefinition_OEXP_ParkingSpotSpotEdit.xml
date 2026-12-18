@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ParkingSpotSpot] AS spot
+WHERE spot.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="SpotID">
+      <Definition><![CDATA[
+spot.[SpotID]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ParkingSpotSpot_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="SpotCode">
+      <Definition><![CDATA[
+spot.[SpotCode]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="Level">
+      <Definition><![CDATA[
+spot.[Level]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="LevelInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), spot.[Level]) AS [LevelInput]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="HasCharger">
+      <Definition><![CDATA[
+spot.[HasCharger]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="MonthlyFee">
+      <Definition><![CDATA[
+spot.[MonthlyFee]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="MonthlyFeeInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), spot.[MonthlyFee]) AS [MonthlyFeeInput]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="Notes">
+      <Definition><![CDATA[
+spot.[Notes]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+spot.[Created]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+spot.[CreatedByID]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+spot.[LastModified]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+spot.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+spot.[Deleted]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_ParkingSpotSpot_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[spot.[SpotID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

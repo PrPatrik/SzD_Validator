@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_ServiceBook_DisplayDefinition.VehicleQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_ServiceBookVehicleQTB</DataDefinition>
+  <UniqueIDColumn>VehicleID</UniqueIDColumn>
+  <OutFilterColumn>VehicleID</OutFilterColumn>
+  <OrderBy direction="Asc">Plate</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="VehicleID">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.VehicleQTB_VehicleID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="Plate">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.VehicleQTB_Plate#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>250</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

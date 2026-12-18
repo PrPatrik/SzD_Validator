@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ParcelPointParcel] AS parcel
+WHERE parcel.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="TrackingNumber">
+      <Definition><![CDATA[
+parcel.[TrackingNumber]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="RecipientName">
+      <Definition><![CDATA[
+parcel.[RecipientName]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="ReceivedOn">
+      <Definition><![CDATA[
+parcel.[ReceivedOn]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="WeightGrams">
+      <Definition><![CDATA[
+parcel.[WeightGrams]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="ParcelID">
+      <Definition><![CDATA[
+parcel.[ParcelID]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ParcelPointParcel_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

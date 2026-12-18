@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TripPlannerTripQTB</DataDefinition>
+  <UniqueIDColumn>TripID</UniqueIDColumn>
+  <OutFilterColumn>TripID</OutFilterColumn>
+  <OrderBy direction="Asc">TripName</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="TripID">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripQTB_TripID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="TripName">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripQTB_TripName#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>250</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

@@ -1,0 +1,292 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at generated_test (_RemoteCommandTimeout); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test did not verify restoration; inspect its recovery journal before another run.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: reconcile_business_writes; _RemoteCommandTimeout; remote_phase=sql_connect; stdout_bytes=34; stderr_bytes=0. Operation timed out; its remote outcome may be uncertain.",
+      "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: restore_deployment; _RemoteCommandTimeout; remote_phase=sql_connect; stdout_bytes=34; stderr_bytes=0. Operation timed out; its remote outcome may be uncertain.",
+      "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261210022848.3626",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 1001165.7815000508,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round29.py",
+    "test_sha256": "d0e48a2b925759d11695048984abbbd90fe7d06c1723455c4652e82a1e11998a",
+    "package_hash": "746a9ee0266b75c3834037a3ba72d9616d0b2e99498aba1007829ceddd7f0b71",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\report.json",
+    "restore": "MANUAL_REQUIRED",
+    "checks": {
+      "baseline_restored": "ERROR",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "PASS",
+        "criterion_id": "T-AC1",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC2",
+        "status": "FAIL",
+        "criterion_id": "T-AC2",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC3",
+        "status": "FAIL",
+        "criterion_id": "T-AC3",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC4",
+        "status": "PASS",
+        "criterion_id": "T-AC4",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC5",
+        "status": "PASS",
+        "criterion_id": "T-AC5",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC6",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC6",
+        "message": "Native split master/detail roles are absent or ambiguous."
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC7",
+        "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation."
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation."
+      },
+      {
+        "id": "T-AC9",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC9",
+        "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation."
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "Localized native caption is unavailable."
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation."
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC12",
+        "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation."
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC13",
+        "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation."
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC14",
+        "message": "Localized native caption is unavailable."
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC15",
+        "message": "Native split master/detail roles are absent or ambiguous."
+      },
+      {
+        "id": "T-AC16",
+        "status": "FAIL",
+        "criterion_id": "T-AC16",
+        "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours"
+      },
+      {
+        "id": "T-AC17",
+        "status": "FAIL",
+        "criterion_id": "T-AC17",
+        "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours"
+      },
+      {
+        "id": "T-AC18",
+        "status": "FAIL",
+        "criterion_id": "T-AC18",
+        "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours"
+      },
+      {
+        "id": "T-AC19",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC19",
+        "message": "Native split master/detail roles are absent or ambiguous."
+      },
+      {
+        "id": "T-AC20",
+        "status": "FAIL",
+        "criterion_id": "T-AC20",
+        "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours"
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "PASS",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "X-AC-DELETED",
+        "status": "FAIL",
+        "criterion_id": "X-AC-DELETED",
+        "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours"
+      },
+      {
+        "id": "X-AC-LOOKUP",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-LOOKUP",
+        "message": "Native QueryTextBox QTB_CourseID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation."
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "restore",
+        "operation": "reconcile_business_writes",
+        "attempt": 1,
+        "exception_type": "_RemoteCommandTimeout",
+        "message": "Operation timed out; its remote outcome may be uncertain.",
+        "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying.",
+        "sql_errors": [],
+        "remote_phase": "sql_connect",
+        "stdout_bytes": 34,
+        "stderr_bytes": 0
+      },
+      {
+        "phase": "restore",
+        "operation": "restore_deployment",
+        "attempt": 1,
+        "exception_type": "_RemoteCommandTimeout",
+        "message": "Operation timed out; its remote outcome may be uncertain.",
+        "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying.",
+        "sql_errors": [],
+        "remote_phase": "sql_connect",
+        "stdout_bytes": 34,
+        "stderr_bytes": 0
+      }
+    ],
+    "recovery_required": true,
+    "lock_retained": true,
+    "application_diagnostics": [
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261210022848.3626",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

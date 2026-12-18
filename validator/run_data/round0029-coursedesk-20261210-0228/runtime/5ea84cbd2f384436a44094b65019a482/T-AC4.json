@@ -1,0 +1,33 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 8,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_0157b777|c",
+        "CourseCode": "Cce7f7a5a8350",
+        "MaxParticipants": 30,
+        "MaxParticipantsInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "MaxParticipants",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MaxParticipants",
+      "record_id": 8,
+      "committed_unchanged": true
+    }
+  ]
+}

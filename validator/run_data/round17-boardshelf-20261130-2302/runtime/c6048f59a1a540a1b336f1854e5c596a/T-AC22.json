@@ -1,0 +1,87 @@
+{
+  "id": "T-AC22",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "filter_grid",
+      "rows": [
+        {
+          "GameID": 23,
+          "CategoryLabel": "Csal\u00e1di",
+          "Owned": "<div style=\"display:inline-block; position:relative;\"><input type=\"checkbox\" disabled=\"disabled\" checked /><div style=\"position:absolute; left:0; right:0; top:0; bottom:0;\"></div></div>\u200b"
+        },
+        {
+          "GameID": 24,
+          "CategoryLabel": "Csal\u00e1di",
+          "Owned": "<div style=\"display:inline-block; position:relative;\"><input type=\"checkbox\" disabled=\"disabled\" /><div style=\"position:absolute; left:0; right:0; top:0; bottom:0;\"></div></div>\u200b"
+        },
+        {
+          "GameID": 25,
+          "CategoryLabel": "Strat\u00e9giai",
+          "Owned": "<div style=\"display:inline-block; position:relative;\"><input type=\"checkbox\" disabled=\"disabled\" checked /><div style=\"position:absolute; left:0; right:0; top:0; bottom:0;\"></div></div>\u200b"
+        },
+        {
+          "GameID": 26,
+          "CategoryLabel": "Parti",
+          "Owned": "<div style=\"display:inline-block; position:relative;\"><input type=\"checkbox\" disabled=\"disabled\" /><div style=\"position:absolute; left:0; right:0; top:0; bottom:0;\"></div></div>\u200b"
+        }
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_BoardShelfGameList",
+      "pages": 1,
+      "identities": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        13,
+        14,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "operation": "filter_grid",
+      "rows": [
+        {
+          "GameID": 23,
+          "CategoryLabel": "Csal\u00e1di",
+          "Owned": "<div style=\"display:inline-block; position:relative;\"><input type=\"checkbox\" disabled=\"disabled\" checked /><div style=\"position:absolute; left:0; right:0; top:0; bottom:0;\"></div></div>\u200b"
+        },
+        {
+          "GameID": 24,
+          "CategoryLabel": "Csal\u00e1di",
+          "Owned": "<div style=\"display:inline-block; position:relative;\"><input type=\"checkbox\" disabled=\"disabled\" /><div style=\"position:absolute; left:0; right:0; top:0; bottom:0;\"></div></div>\u200b"
+        }
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_BoardShelfGameList",
+      "pages": 1,
+      "identities": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        13,
+        14,
+        19,
+        20,
+        22,
+        23,
+        24
+      ]
+    }
+  ]
+}

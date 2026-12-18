@@ -1,0 +1,24 @@
+{
+  "id": "X-AC-DELETED",
+  "criterion_id": "X-AC-DELETED",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 29,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_e71b549f|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    }
+  ]
+}

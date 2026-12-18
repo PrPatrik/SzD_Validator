@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_PassLog_EditForm.Pass_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_PassLogPass</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_PassLogPassEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_HolderName">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only holder name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.HolderName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_HolderName</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_HolderName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HolderName</Name>
+          <BindingName>HolderName</BindingName>
+          <MaxLength>100</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PassName">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PassName##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PassName</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_PassName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PassName</Name>
+          <BindingName>PassName</BindingName>
+          <MaxLength>100</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ValidFrom">
+      <Rules>
+        <!-- T-AC2: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ValidFrom##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ValidFrom</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_ValidFrom#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ValidFrom</Name>
+          <BindingName>ValidFrom</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ValidTo">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ValidTo##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ValidTo</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_ValidTo#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ValidTo</Name>
+          <BindingName>ValidTo</BindingName>
+          <!-- T-AC9-T-AC13: cross-field date-order check. Grounded verbatim on round-0002's
+               real corpus ValidateRule grammar: type="SQL" return="string", the returned
+               string itself IS the shown message (empty = valid), not the message attribute. -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @ValidFrom DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ValidFrom##]', N''))
+DECLARE @ValidTo DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ValidTo##]', N''))
+SELECT CASE WHEN @ValidFrom IS NOT NULL AND @ValidTo IS NOT NULL AND @ValidTo < @ValidFrom
+    THEN N'[#OEXP_PassLog_BusinessObject.InvalidDateOrder#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PriceInput">
+      <Rules>
+        <!-- T-AC7: '0.00' is a non-empty string, so Price=0.00 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PriceInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PriceInput</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_Price#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PriceInput</Name>
+          <BindingName>PriceInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC8: digits with at most one '.'/',' and at most 2 decimals, 0.00..9999999.99,
+               no silent rounding. Same SQL-string ValidateRule grammar as ValidTo above. -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Price DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Price = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Price IS NULL OR @Price NOT BETWEEN 0.00 AND 9999999.99
+    THEN N'[#OEXP_PassLog_BusinessObject.InvalidPrice#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Price">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Price</Name>
+          <BindingName>Price</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Price DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Price = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Price BETWEEN 0.00 AND 9999999.99 THEN @Price END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ValidDays">
+      <!-- Derived value: visible, read-only; the server-saved value is the oracle, per spec -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ValidDays</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_ValidDays#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ValidDays</Name>
+          <BindingName>ValidDays</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @ValidFrom DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ValidFrom##]', N''))
+DECLARE @ValidTo DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ValidTo##]', N''))
+SELECT CASE WHEN @ValidFrom IS NOT NULL AND @ValidTo IS NOT NULL AND @ValidTo >= @ValidFrom
+    THEN DATEDIFF(DAY, @ValidFrom, @ValidTo) + 1 END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PassID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PassID</Name>
+          <BindingName>PassID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_PassLog_EditForm.Pass_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

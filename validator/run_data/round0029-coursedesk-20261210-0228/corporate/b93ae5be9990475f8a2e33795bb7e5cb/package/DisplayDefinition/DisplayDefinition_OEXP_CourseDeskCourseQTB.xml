@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseQTB_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_CourseDeskCourseQTB</DataDefinition>
+  <UniqueIDColumn>CourseID</UniqueIDColumn>
+  <OutFilterColumn>CourseID</OutFilterColumn>
+  <OrderBy direction="Asc">CourseName</OrderBy>
+  <ViewType>Table</ViewType>
+  <IsToolbarVisible>false</IsToolbarVisible>
+  <Columns>
+    <Column name="CourseID">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseQTB_CourseID#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">false</Visible>
+    </Column>
+    <Column name="CourseName">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseQTB_CourseName#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>250</Width>
+    </Column>
+    <Column name="CourseCode">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.CourseQTB_CourseCode#]</Caption>
+      <Visible type="Constant" return="boolean" default="false">true</Visible>
+      <Width>120</Width>
+    </Column>
+  </Columns>
+</DisplayDefinition>

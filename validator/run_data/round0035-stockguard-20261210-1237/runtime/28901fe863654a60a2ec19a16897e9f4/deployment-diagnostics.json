@@ -1,0 +1,12 @@
+[
+  {
+    "phase": "restore",
+    "operation": "restore",
+    "attempt": 1,
+    "exception_type": "_ProbeFailure",
+    "message": "Mutation outcome is uncertain; retain the lock and reconcile the target before recovery.",
+    "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+    "rule_id": "RUNTIME_SQL_UNCERTAIN",
+    "sql_errors": []
+  }
+]

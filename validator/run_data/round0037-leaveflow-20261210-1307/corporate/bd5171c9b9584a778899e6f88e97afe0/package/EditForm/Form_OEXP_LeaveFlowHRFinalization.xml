@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_LeaveFlowRequest_HRFinalization</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_LeaveFlowHRFinalizationEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_EmployeeName">
+      <!-- T-AC10: submitted data and the manager's note shown read-only on the HR step's form.
+           Same grounding caveat as Form_OEXP_LeaveFlowManagerApproval.xml's CG_EmployeeName:
+           EmployeeName/FromDate/ToDate/Reason/ManagerNote are joined in by this form's own
+           DataDefinition from the Head/ManagerApproval tables, not declared on this BO's own
+           <Fields> list — an explicitly ungrounded extension of the proven Head/Step pattern. -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_EmployeeName</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_EmployeeName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EmployeeName</Name>
+          <BindingName>EmployeeName</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_FromDate">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_FromDate</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_FromDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_FromDate</Name>
+          <BindingName>FromDate</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ToDate">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ToDate</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_ToDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ToDate</Name>
+          <BindingName>ToDate</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Reason">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Reason</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_Reason#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Reason</Name>
+          <BindingName>Reason</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ManagerNote">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ManagerNote</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_ManagerNote#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ManagerNote</Name>
+          <BindingName>ManagerNote</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HRDecision">
+      <Rules>
+        <!-- T-AC11: no default value; empty HRDecision blocks advancement -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.HRDecision##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_HRDecision</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_HRDecision#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_HRDecision</Name>
+          <BindingName>HRDecision</BindingName>
+          <ComboDefinition>Combo_OEXP_LeaveFlowHRDecision</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HRComment">
+      <Rules>
+        <!-- T-AC12: reject empty or whitespace-only HR comment -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.HRComment##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_HRComment</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_HRComment#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HRComment</Name>
+          <BindingName>HRComment</BindingName>
+          <MaxLength>300</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Done">
+      <!-- T-AC14/T-AC15/T-AC16: saving with a valid HRDecision and non-blank HRComment (OnValidate
+           already enforced) closes the request; Done is computed true on every successful save
+           (same pattern and grounding caveat as the earlier two step forms). Both Approved and
+           Rejected converge to this same terminal step, matching the spec's requirement that a
+           Rejected decision also closes the request rather than branching elsewhere. -->
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>CheckBox</Type>
+          <Name>CheckBox_Done</Name>
+          <BindingName>Done</BindingName>
+          <ComputedValue type="Constant" return="boolean" default="true">true</ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HRFinalizationID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HRFinalizationID</Name>
+          <BindingName>HRFinalizationID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.HRFinalization_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

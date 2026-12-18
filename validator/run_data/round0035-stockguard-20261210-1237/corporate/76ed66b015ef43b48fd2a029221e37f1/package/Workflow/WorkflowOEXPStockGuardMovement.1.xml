@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Minimal wrapper a self-triggering plain BusinessObject needs before its own <Triggers>
+     block is ever read, grounded verbatim on baseline/WorkflowOEXPCoin.1.xml (round-0008
+     01b-grounding.md). -->
+<Workflow xmlns="http://effector.hu/schema/ns/workflow">
+  <Steps>
+    <Step>
+      <Caption>Készletmozgás</Caption>
+      <BusinessObject>BusinessObject_OEXP_StockGuardMovement</BusinessObject>
+    </Step>
+  </Steps>
+</Workflow>

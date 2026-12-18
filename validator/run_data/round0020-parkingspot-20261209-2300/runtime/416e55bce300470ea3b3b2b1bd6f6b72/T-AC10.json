@@ -1,0 +1,39 @@
+{
+  "id": "T-AC10",
+  "criterion_id": "T-AC10",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 35,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "0.00",
+        "MonthlyFeeInput": "0.00",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_fa3c55ef|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 36,
+        "SpotCode": "1af7cf68_A",
+        "Level": -3,
+        "LevelInput": "-3",
+        "HasCharger": true,
+        "MonthlyFee": "99999.99",
+        "MonthlyFeeInput": "99999.99",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_c17b1e6f|owned",
+        "Deleted": 0
+      }
+    }
+  ]
+}

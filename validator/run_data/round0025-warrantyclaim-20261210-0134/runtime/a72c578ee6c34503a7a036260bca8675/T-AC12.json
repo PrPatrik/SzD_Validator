@@ -1,0 +1,54 @@
+{
+  "id": "T-AC12",
+  "criterion_id": "T-AC12",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 33,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_6cad2bbe|product",
+        "PurchasedOn": "2026-12-10",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_6cad2bbe|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 34,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_897ac4cd|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_897ac4cd|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 34,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_897ac4cd|product",
+        "PurchasedOn": "2026-12-10",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_897ac4cd|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    }
+  ]
+}

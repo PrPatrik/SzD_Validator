@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TimeSheetEntry] AS entry
+WHERE entry.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="EntryID">
+      <Definition><![CDATA[
+entry.[EntryID]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TimeSheetEntry_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="ProjectID">
+      <Definition><![CDATA[
+entry.[ProjectID]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="WorkedOn">
+      <Definition><![CDATA[
+entry.[WorkedOn]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Hours">
+      <Definition><![CDATA[
+entry.[Hours]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="HoursInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), entry.[Hours]) AS [HoursInput]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Activity">
+      <Definition><![CDATA[
+entry.[Activity]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+entry.[Created]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+entry.[CreatedByID]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+entry.[LastModified]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+entry.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+entry.[Deleted]
+]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_TimeSheetEntry_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[entry.[EntryID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

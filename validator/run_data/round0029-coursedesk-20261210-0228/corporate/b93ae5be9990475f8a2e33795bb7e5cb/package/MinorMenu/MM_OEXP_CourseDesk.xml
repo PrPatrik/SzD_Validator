@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_CourseDeskCourseList</ResourceName>
+      <Caption>[#OEXP_CourseDesk_MM.CourseList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_CourseDeskLessonList</ResourceName>
+      <Caption>[#OEXP_CourseDesk_MM.LessonList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_CourseDeskRundown</ResourceName>
+      <Caption>[#OEXP_CourseDesk_MM.Rundown#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

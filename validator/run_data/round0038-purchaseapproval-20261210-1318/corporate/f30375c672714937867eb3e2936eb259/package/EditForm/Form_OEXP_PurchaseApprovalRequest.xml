@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_PurchaseApproval_EditForm.Request_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_PurchaseApproval_Head</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_PurchaseApprovalRequestEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_Subject">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only subject -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Subject##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Subject</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.Request_Subject#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Subject</Name>
+          <BindingName>Subject</BindingName>
+          <MaxLength>200</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_AmountInput">
+      <Rules>
+        <!-- T-AC3: no default value; empty Amount is rejected -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.AmountInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_AmountInput</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.Request_Amount#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_AmountInput</Name>
+          <BindingName>AmountInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC5: digits with at most one '.'/',' and at most 2 decimals, 1..99999999.99,
+               no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.AmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Amount DECIMAL(12,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Amount = TRY_CONVERT(DECIMAL(12,2), @Normalized)
+SELECT CASE WHEN @Amount IS NULL OR @Amount NOT BETWEEN 1 AND 99999999.99
+    THEN N'[#OEXP_PurchaseApproval_BusinessObject.InvalidAmount#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Amount">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Amount</Name>
+          <BindingName>Amount</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.AmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Amount DECIMAL(12,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Amount = TRY_CONVERT(DECIMAL(12,2), @Normalized)
+SELECT CASE WHEN @Amount BETWEEN 1 AND 99999999.99 THEN @Amount END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Currency">
+      <!-- T-AC1/T-AC6: fixed HUF, visible but never editable -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Currency</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.Request_Currency#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Currency</Name>
+          <BindingName>Currency</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Justification">
+      <Rules>
+        <!-- T-AC4: reject empty or whitespace-only justification -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Justification##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Justification</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.Request_Justification#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Justification</Name>
+          <BindingName>Justification</BindingName>
+          <MaxLength>1000</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Done">
+      <!-- T-AC7-T-AC9: submitting this form completes the Request step; Done is always
+           computed true on every successful save (same grounding-caveat pattern as
+           round-0037's hidden Done ComputedValue), which is what the ManagerApproval step's
+           Condition-gated Create Trigger reacts to. -->
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>CheckBox</Type>
+          <Name>CheckBox_Done</Name>
+          <BindingName>Done</BindingName>
+          <ComputedValue type="Constant" return="boolean" default="true">true</ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_RequestID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_RequestID</Name>
+          <BindingName>RequestID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.Request_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_PurchaseApproval_EditForm.Request_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

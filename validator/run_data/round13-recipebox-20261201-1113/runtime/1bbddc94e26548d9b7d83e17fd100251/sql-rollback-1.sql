@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_RecipeBox_BusinessObject',N'OEXP_RecipeBox_EditForm',N'OEXP_RecipeBox_DisplayDefinition',N'OEXP_RecipeBox_Screen',N'OEXP_RecipeBox_Component',N'OEXP_RecipeBox_MM',N'OEXP_RecipeBox_Category');

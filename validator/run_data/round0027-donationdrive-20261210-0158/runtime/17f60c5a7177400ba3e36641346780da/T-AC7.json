@@ -1,0 +1,121 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 20,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_b45d4f94|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 21,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_46dd1378|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "HUF",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "25.50",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 20,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_b45d4f94|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "HUF",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "25.50",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 22,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_3ffd4d6a|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 20,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_b45d4f94|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 23,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_09591c19|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "USD",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "9435.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 20,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_b45d4f94|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "USD",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "9435.00",
+        "Deleted": 0
+      }
+    }
+  ]
+}

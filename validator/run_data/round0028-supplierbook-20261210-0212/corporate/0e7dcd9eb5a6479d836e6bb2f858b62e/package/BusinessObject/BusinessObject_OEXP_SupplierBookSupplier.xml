@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_SupplierBook_BusinessObject.Supplier#]</Caption>
+  <Guid>02887119-56f4-4091-81ad-e2be6b487f48</Guid>
+  <DataTable>OEXP_SupplierBookSupplier</DataTable>
+  <UniqueIDColumn>SupplierID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="SupplierID" />
+    <Field name="SupplierName" />
+    <Field name="TaxNumber" />
+    <Field name="ContactEmail" />
+    <Field name="Rating" />
+    <Field name="RatingInput" />
+    <Field name="Status">
+      <!-- T-AC2: new records default to Candidate -->
+      <DefaultValue type="Constant" return="string" default="">Candidate</DefaultValue>
+    </Field>
+    <Field name="PaymentDays">
+      <!-- T-AC2: new records default to 30 -->
+      <DefaultValue type="Constant" return="int" default="30">30</DefaultValue>
+    </Field>
+    <Field name="PaymentDaysInput">
+      <DefaultValue type="Constant" return="string" default="30">30</DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_SupplierBook_BusinessObject.Supplier_Invalid#]"><![CDATA[
+DECLARE @SupplierName NVARCHAR(MAX) = N'[##Field.SupplierName##]'
+DECLARE @TaxNumber NVARCHAR(MAX) = N'[##Field.TaxNumber##]'
+DECLARE @Email NVARCHAR(MAX) = N'[##Field.ContactEmail##]'
+DECLARE @AtCount INT = LEN(@Email) - LEN(REPLACE(@Email, N'@', N''))
+DECLARE @AtPos INT = CHARINDEX(N'@', @Email)
+DECLARE @EmailBefore NVARCHAR(MAX) = CASE WHEN @AtPos > 0 THEN LEFT(@Email, @AtPos - 1) END
+DECLARE @EmailAfter NVARCHAR(MAX) = CASE WHEN @AtPos > 0 THEN SUBSTRING(@Email, @AtPos + 1, 4000) END
+DECLARE @EmailDotPos INT = CASE WHEN @EmailAfter IS NOT NULL THEN CHARINDEX(N'.', @EmailAfter) END
+DECLARE @RatingRaw NVARCHAR(MAX) = N'[##Field.RatingInput##]'
+DECLARE @Rating INT
+IF DATALENGTH(@RatingRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@RatingRaw) = 2 * LEN(@RatingRaw)
+    AND @RatingRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Rating = TRY_CONVERT(INT, @RatingRaw)
+DECLARE @PaymentDaysRaw NVARCHAR(MAX) = N'[##Field.PaymentDaysInput##]'
+DECLARE @PaymentDays INT
+IF DATALENGTH(@PaymentDaysRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PaymentDaysRaw) = 2 * LEN(@PaymentDaysRaw)
+    AND @PaymentDaysRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PaymentDays = TRY_CONVERT(INT, @PaymentDaysRaw)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@SupplierName)), N'') IS NULL OR DATALENGTH(@SupplierName) > 300
+    SET @Message = N'[#OEXP_SupplierBook_BusinessObject.RequiredSupplierName#]'
+ELSE IF DATALENGTH(@TaxNumber) <> 26
+    OR @TaxNumber NOT LIKE N'[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-[0-9]-[0-9][0-9]'
+    SET @Message = N'[#OEXP_SupplierBook_BusinessObject.InvalidTaxNumber#]'
+ELSE IF @AtCount <> 1
+    OR @Email LIKE N'% %'
+    OR NULLIF(@EmailBefore, N'') IS NULL
+    OR NULLIF(@EmailAfter, N'') IS NULL
+    OR @EmailDotPos IS NULL OR @EmailDotPos <= 1 OR @EmailDotPos >= LEN(@EmailAfter)
+    SET @Message = N'[#OEXP_SupplierBook_BusinessObject.InvalidEmail#]'
+ELSE IF @Rating IS NULL OR @Rating NOT BETWEEN 1 AND 5
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Rating##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Rating##]', N'')) <> @Rating
+    SET @Message = N'[#OEXP_SupplierBook_BusinessObject.InvalidRating#]'
+ELSE IF N'[##Field.Status##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Candidate', N'Approved', N'Blocked')
+    OR DATALENGTH(N'[##Field.Status##]') <> 2 * LEN(N'[##Field.Status##]')
+    SET @Message = N'[#OEXP_SupplierBook_BusinessObject.InvalidStatus#]'
+ELSE IF @PaymentDays IS NULL OR @PaymentDays NOT BETWEEN 0 AND 180
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.PaymentDays##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.PaymentDays##]', N'')) <> @PaymentDays
+    SET @Message = N'[#OEXP_SupplierBook_BusinessObject.InvalidPaymentDays#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

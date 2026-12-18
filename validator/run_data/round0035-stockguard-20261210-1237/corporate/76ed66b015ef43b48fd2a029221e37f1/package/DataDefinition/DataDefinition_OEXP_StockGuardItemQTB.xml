@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect><![CDATA[
+    FROM OEXP_StockGuardItem item WITH(NOLOCK)
+    WHERE item.Deleted=0 AND 1=1
+	]]></SqlSelect>
+  <Columns>
+    <Column name="ItemID">
+      <Definition>item.ItemID</Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="ItemName">
+      <Definition>item.ItemName</Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

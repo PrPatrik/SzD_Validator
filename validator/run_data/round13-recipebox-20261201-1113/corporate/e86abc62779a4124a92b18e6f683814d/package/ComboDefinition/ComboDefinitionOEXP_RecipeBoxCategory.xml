@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+    <SourceType>XML</SourceType>
+    <Source>
+        <FixedValues>
+            <Value key="Soup">[#OEXP_RecipeBox_Category.Soup#]</Value>
+            <Value key="MainCourse">[#OEXP_RecipeBox_Category.MainCourse#]</Value>
+            <Value key="Dessert">[#OEXP_RecipeBox_Category.Dessert#]</Value>
+        </FixedValues>
+    </Source>
+</ComboDefinition>

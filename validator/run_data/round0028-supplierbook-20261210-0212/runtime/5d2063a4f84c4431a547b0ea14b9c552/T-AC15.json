@@ -1,0 +1,81 @@
+{
+  "id": "T-AC15",
+  "criterion_id": "T-AC15",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        29,
+        50,
+        1,
+        52,
+        31
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterRating": 5
+      },
+      "expected_ids": [
+        50,
+        52
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        17,
+        41,
+        38,
+        7,
+        32,
+        40,
+        3,
+        43,
+        10,
+        39,
+        9,
+        51,
+        20,
+        19,
+        27,
+        45,
+        4,
+        42,
+        44
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterRating": 3
+      },
+      "expected_ids": [
+        51
+      ]
+    },
+    {
+      "operation": "server_dataset",
+      "definition": "DataDefinition_OEXP_SupplierBookSupplierList",
+      "pages": 1,
+      "identities": [
+        30
+      ]
+    },
+    {
+      "operation": "filter",
+      "controls": {
+        "FilterRating": 1
+      },
+      "expected_ids": []
+    }
+  ]
+}

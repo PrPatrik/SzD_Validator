@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_PassLog_BusinessObject.Pass#]</Caption>
+  <Guid>4d079038-4096-426b-834b-5e9fb7b57145</Guid>
+  <DataTable>OEXP_PassLogPass</DataTable>
+  <UniqueIDColumn>PassID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="PassID" />
+    <Field name="HolderName" />
+    <Field name="PassName" />
+    <Field name="ValidFrom">
+      <!-- T-AC2: new records default to today; grounded verbatim on the real corpus
+           baseline/BusinessObjectProject.xml OrderDate field (type="Constant" return="datetime",
+           [##Special.Date##] token) -->
+      <DefaultValue type="Constant" return="datetime">[##Special.Date##]</DefaultValue>
+    </Field>
+    <Field name="ValidTo" />
+    <Field name="Price" />
+    <Field name="PriceInput" />
+    <Field name="ValidDays" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_PassLog_BusinessObject.Pass_Invalid#]"><![CDATA[
+DECLARE @HolderName NVARCHAR(MAX) = N'[##Field.HolderName##]'
+DECLARE @PassName NVARCHAR(MAX) = N'[##Field.PassName##]'
+DECLARE @ValidFrom DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ValidFrom##]', N''))
+DECLARE @ValidTo DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ValidTo##]', N''))
+DECLARE @PriceRaw NVARCHAR(MAX) = N'[##Field.PriceInput##]'
+DECLARE @PriceNormalized NVARCHAR(MAX) = REPLACE(@PriceRaw, N',', N'.')
+DECLARE @Price DECIMAL(9,2)
+IF @PriceRaw IS NOT NULL
+    AND DATALENGTH(@PriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PriceRaw) = 2 * LEN(@PriceRaw)
+    AND @PriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@PriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@PriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@PriceNormalized) - LEN(REPLACE(@PriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @PriceNormalized) = 0
+        OR LEN(@PriceNormalized) - CHARINDEX(N'.', @PriceNormalized) BETWEEN 1 AND 2)
+    SET @Price = TRY_CONVERT(DECIMAL(9,2), @PriceNormalized)
+DECLARE @ExpectedValidDays INT = CASE WHEN @ValidFrom IS NOT NULL AND @ValidTo IS NOT NULL
+    THEN DATEDIFF(DAY, @ValidFrom, @ValidTo) + 1 END
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@HolderName)), N'') IS NULL OR DATALENGTH(@HolderName) > 200
+    SET @Message = N'[#OEXP_PassLog_BusinessObject.RequiredHolderName#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@PassName)), N'') IS NULL OR DATALENGTH(@PassName) > 200
+    SET @Message = N'[#OEXP_PassLog_BusinessObject.RequiredPassName#]'
+ELSE IF @ValidFrom IS NULL
+    SET @Message = N'[#OEXP_PassLog_BusinessObject.RequiredValidFrom#]'
+ELSE IF @ValidTo IS NULL
+    SET @Message = N'[#OEXP_PassLog_BusinessObject.RequiredValidTo#]'
+ELSE IF @ValidTo < @ValidFrom
+    SET @Message = N'[#OEXP_PassLog_BusinessObject.InvalidDateOrder#]'
+ELSE IF @Price IS NULL OR @Price NOT BETWEEN 0.00 AND 9999999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Price##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Price##]', N',', N'.')) <> @Price
+    SET @Message = N'[#OEXP_PassLog_BusinessObject.InvalidPrice#]'
+ELSE IF TRY_CONVERT(INT, NULLIF(N'[##Field.ValidDays##]', N'')) IS NULL
+    OR TRY_CONVERT(INT, NULLIF(N'[##Field.ValidDays##]', N'')) <> @ExpectedValidDays
+    SET @Message = N'[#OEXP_PassLog_BusinessObject.InvalidValidDays#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

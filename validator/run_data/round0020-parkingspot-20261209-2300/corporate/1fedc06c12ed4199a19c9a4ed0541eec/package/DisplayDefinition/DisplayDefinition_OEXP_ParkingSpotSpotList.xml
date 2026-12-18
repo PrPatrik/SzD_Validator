@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_ParkingSpot_DisplayDefinition.SpotList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_ParkingSpotSpotList</DataDefinition>
+  <UniqueIDColumn>SpotID</UniqueIDColumn>
+  <OutFilterColumn>SpotID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">SpotCode</By>
+    <By direction="Asc">SpotID</By>
+  </Order>
+  <Columns>
+    <Column name="SpotCode">
+      <Caption>[#OEXP_ParkingSpot_DisplayDefinition.SpotList_SpotCode#]</Caption>
+    </Column>
+    <Column name="Level">
+      <Caption>[#OEXP_ParkingSpot_DisplayDefinition.SpotList_Level#]</Caption>
+    </Column>
+    <Column name="HasChargerLabel">
+      <Caption>[#OEXP_ParkingSpot_DisplayDefinition.SpotList_HasCharger#]</Caption>
+    </Column>
+    <Column name="MonthlyFee">
+      <Caption>[#OEXP_ParkingSpot_DisplayDefinition.SpotList_MonthlyFee#]</Caption>
+    </Column>
+    <Column name="SpotID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="SpotCode">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewSpot</Name>
+        <Caption>[#OEXP_ParkingSpot_DisplayDefinition.SpotList_New#]</Caption>
+        <Screen>Screen_OEXP_ParkingSpotSpotEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_ParkingSpotSpot</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>SpotCode</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_ParkingSpotSpotEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

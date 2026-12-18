@@ -1,0 +1,29 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "FAIL",
+  "message": "Persisted field mismatch: MinStock",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 3,
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": null,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MinStock",
+      "record_id": 3,
+      "committed_unchanged": true
+    }
+  ]
+}

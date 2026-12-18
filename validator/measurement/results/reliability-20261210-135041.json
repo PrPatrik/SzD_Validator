@@ -1,0 +1,703 @@
+{
+  "generated_at": "2026-12-10T13:50:41.562265+00:00",
+  "technical": {
+    "round_count": 30,
+    "stages": {
+      "static_integrity": {
+        "statuses": {
+          "PASS": 29,
+          "FAIL": 1,
+          "ERROR": 0,
+          "BLOCKED": 0,
+          "SKIPPED": 0
+        },
+        "conclusive_report_rate": 1.0,
+        "error_rate": 0.0,
+        "blocked_rate": 0.0,
+        "median_duration_ms": 13.21450006798841,
+        "p95_duration_ms": 34.915100084617734,
+        "duration_samples": 30
+      },
+      "schema_conformance": {
+        "statuses": {
+          "PASS": 29,
+          "FAIL": 0,
+          "ERROR": 0,
+          "BLOCKED": 0,
+          "SKIPPED": 1
+        },
+        "conclusive_report_rate": 1.0,
+        "error_rate": 0.0,
+        "blocked_rate": 0.0,
+        "median_duration_ms": 51.84450000524521,
+        "p95_duration_ms": 135.3806999977678,
+        "duration_samples": 29
+      },
+      "corporate_validator": {
+        "statuses": {
+          "PASS": 27,
+          "FAIL": 1,
+          "ERROR": 0,
+          "BLOCKED": 1,
+          "SKIPPED": 1
+        },
+        "conclusive_report_rate": 0.9655172413793104,
+        "error_rate": 0.0,
+        "blocked_rate": 0.034482758620689655,
+        "median_duration_ms": 2188.2560499943793,
+        "p95_duration_ms": 5131.249699974433,
+        "duration_samples": 28
+      },
+      "runtime_acceptance": {
+        "statuses": {
+          "PASS": 2,
+          "FAIL": 14,
+          "ERROR": 9,
+          "BLOCKED": 2,
+          "SKIPPED": 3
+        },
+        "conclusive_report_rate": 0.5925925925925926,
+        "error_rate": 0.3333333333333333,
+        "blocked_rate": 0.07407407407407407,
+        "median_duration_ms": 639393.4965999797,
+        "p95_duration_ms": 1763032.1289000567,
+        "duration_samples": 27
+      }
+    },
+    "cases": {
+      "PASS": 247,
+      "FAIL": 78,
+      "ERROR": 6,
+      "BLOCKED": 267,
+      "SKIPPED": 0
+    },
+    "case_conclusive_rate": 0.5434782608695652,
+    "case_blocked_rate": 0.44648829431438125,
+    "original_verified_restore_rate": 0.7777777777777778,
+    "original_verified_restores": 21,
+    "runtime_reports": 27,
+    "control_input_rounds": [
+      14
+    ],
+    "interpretation": "Technical evidence, not package correctness or detection precision/recall."
+  },
+  "reference": {
+    "coverage": {
+      "unreviewed": 1298
+    },
+    "all": {
+      "tp": 0,
+      "fn": 0,
+      "tn": 0,
+      "fp": 0,
+      "precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson_95": null
+      },
+      "recall": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson_95": null
+      },
+      "false_positive_rate": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson_95": null
+      }
+    },
+    "layers": {
+      "static_integrity": {
+        "tp": 0,
+        "fn": 0,
+        "tn": 0,
+        "fp": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        }
+      },
+      "schema_conformance": {
+        "tp": 0,
+        "fn": 0,
+        "tn": 0,
+        "fp": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        }
+      },
+      "corporate_validator": {
+        "tp": 0,
+        "fn": 0,
+        "tn": 0,
+        "fp": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        }
+      },
+      "runtime_acceptance": {
+        "tp": 0,
+        "fn": 0,
+        "tn": 0,
+        "fp": 0,
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        }
+      }
+    },
+    "reference_quality": "Independence is reviewer-attested, not automatically proven.",
+    "population_accuracy_established": false
+  },
+  "recoveries": {
+    "matched_latest_proofs": [
+      {
+        "round": 29,
+        "source": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round29-approved-recovery-20261210-091857\\recovery-report.json",
+        "source_sha256": "d4370eee90e86ca13784c1cc18a07acf7e0107ed66da2cc52d311f698aca9b6b",
+        "status": "PASS",
+        "restore": "PASS",
+        "verified": true
+      },
+      {
+        "round": 34,
+        "source": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round34-approved-draft-recovery-20261210-123537\\recovery-report.json",
+        "source_sha256": "9d82e1d08a720a27547682659adcadb471c0d4875543f5df093c7f1a0790b394",
+        "status": "PASS",
+        "restore": "PASS",
+        "verified": true
+      },
+      {
+        "round": 35,
+        "source": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round35-approved-state-recovery-20261210-124645\\recovery-report.json",
+        "source_sha256": "6240c417e64aeb5ada03d2e59d12cb8d64a1eb0f3f0f1dc263d76feae96c0ebf",
+        "status": "PASS",
+        "restore": "PASS",
+        "verified": true
+      },
+      {
+        "round": 37,
+        "source": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round37-approved-predeployment-recovery-20261210-131231\\recovery-report.json",
+        "source_sha256": "57d265b29188cfc6a333bf65d25b9c95eabfeeafd8eebf97529d04348682180f",
+        "status": "PASS",
+        "restore": "PASS",
+        "verified": true
+      },
+      {
+        "round": 38,
+        "source": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round38-approved-predeployment-recovery-20261210-132039\\recovery-report.json",
+        "source_sha256": "1edb8ecebfcfc0638a8af1c607246aa84052a210e186c46aadfa9a588aeb8e57",
+        "status": "PASS",
+        "restore": "PASS",
+        "verified": true
+      }
+    ],
+    "interpretation": "Later recovery is separate evidence, not a successful rerun or original restoration."
+  },
+  "sources": [
+    {
+      "round": 7,
+      "timestamp": "202612010001",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round7-gamestore-20261201-0001.md",
+      "report_sha256": "08d4182c08bd486d7f41ced4bf9dd33a03dcdde6ea14281209c528deb3695e1b",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round7-gamestore-20261201-0001\\validation-results.json",
+      "evidence_sha256": "dc8e4b87786ba166e0da5c353526ed83835fe5e14fc46eaed44ed05be4642154",
+      "runtime": null,
+      "runtime_sha256": null
+    },
+    {
+      "round": 8,
+      "timestamp": "202612020130",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round8-assethive-20261202-0130.md",
+      "report_sha256": "7d69e0f880a53f7dbf69daf048cbd506694344f95db1546b38df6a2f7c41e5d6",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\validation-results.json",
+      "evidence_sha256": "32456c33c461bb6287e09d85dd639a9b460a93c0bcf93b8a1f8ff81e73afb612",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\report.json",
+      "runtime_sha256": "a414689821973c3220dd7429ea61f5f954a3d9f5bc9f9077bb24ec8ba1c72637"
+    },
+    {
+      "round": 10,
+      "timestamp": "202612011205",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round10-timertacking-20261201-1205.md",
+      "report_sha256": "35806d27d12dbe9525a331a7c1f960472050ff1be2f697583b7f48e1d7b8e68b",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round10-timertacking-20261201-1205\\validation-results.json",
+      "evidence_sha256": "6e123dae4795ee0948a11bc2509299ec32391062eb4715abfce381c449f1286c",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round10-timertacking-20261201-1205\\runtime\\4c410a6281d6464883b705c7eb084b86\\report.json",
+      "runtime_sha256": "2ede3b3ca9b3a43d7b8b2deca6d6db9edeaeede1e3ad5aca917418624906f23d"
+    },
+    {
+      "round": 12,
+      "timestamp": "202612010002",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round12-feedbackdesk-20261201-0002.md",
+      "report_sha256": "52148a8a431bb37e3183d64cfe56b5958b0b3c137002a427df6ddfbef3b3e3df",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round12-feedbackdesk-20261201-0002\\validation-results.json",
+      "evidence_sha256": "cedb76665dee239e740ce270adebf957cb51ecddd659767883fe53e7ee6ef50e",
+      "runtime": null,
+      "runtime_sha256": null
+    },
+    {
+      "round": 13,
+      "timestamp": "202612011113",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round13-recipebox-20261201-1113.md",
+      "report_sha256": "4f85b163de43756780aa87da56ecb1dd7979d4a379eaef253cc90421280ba490",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round13-recipebox-20261201-1113\\validation-results.json",
+      "evidence_sha256": "3b187ab74c13cdfa15f0d1c6ca81381d7a160fb1a58211eef912d905ae34c68b",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round13-recipebox-20261201-1113\\runtime\\1bbddc94e26548d9b7d83e17fd100251\\report.json",
+      "runtime_sha256": "4cd51d1713baf77a309f71708ac25f0123d1d968e0433d9e669f94e5f51b61a8"
+    },
+    {
+      "round": 14,
+      "timestamp": "202612011132",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round14-workshoplog-20261201-1132.md",
+      "report_sha256": "8b137506a62c0f3578883fe90832d6a0deb6cdf14627a7e316604ff2bad42635",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round14-workshoplog-20261201-1132\\validation-results.json",
+      "evidence_sha256": "4746ec062dae560e3257091e1ea53071c2de33e94668e5a4fcc69bb5ea50db0a",
+      "runtime": null,
+      "runtime_sha256": null
+    },
+    {
+      "round": 15,
+      "timestamp": "202612081321",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round15-expensenote-20261208-1321.md",
+      "report_sha256": "fc07d73951b7eaa2708520199fab80a089d7f8c4c333ac9945357db749d0d0cc",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\validation-results.json",
+      "evidence_sha256": "1d5fdbb8ad34b32d919291f0bd299a76f36c0a3c54a3ad53bab69a67b34746e3",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\report.json",
+      "runtime_sha256": "ecb2d6fb90e4be312f92c1cc34720cc0db7781074787715fb7e8673381d78305"
+    },
+    {
+      "round": 16,
+      "timestamp": "202612011118",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round16-plantjournal-20261201-1118.md",
+      "report_sha256": "0f3ee5d7ef79eea4d8a00b6f4a81fc0c540f17f0f7d18fde1a1e15a89835054f",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round16-plantjournal-20261201-1118\\validation-results.json",
+      "evidence_sha256": "709c1d1183b9666eaf0ceae1a4d551baebb409c84152fb01636ea46ccd267c4b",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round16-plantjournal-20261201-1118\\runtime\\2a2edbae654642ecaede4014e1d8492d\\report.json",
+      "runtime_sha256": "b7223fdabab01f0027ef38cbe980177724b61e6074949cecd655f9d09484d03c"
+    },
+    {
+      "round": 17,
+      "timestamp": "202611302302",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round17-boardshelf-20261130-2302.md",
+      "report_sha256": "17b80be104d17386d42a6b73cb224b613a88e9cbd395827e83fb3170f7174e6e",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\validation-results.json",
+      "evidence_sha256": "e3c6f382d05e659fcccbb8c4d3a197ed13ce798ebbbe5825e9a2e519d0c7fcd2",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\runtime\\c6048f59a1a540a1b336f1854e5c596a\\report.json",
+      "runtime_sha256": "00b153b34e3381dc8864d4c05a2132b40c8c94d329a50dce5deb34bb723b8fc8"
+    },
+    {
+      "round": 18,
+      "timestamp": "202612081520",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0018-audioworkshop-20261208-1520.md",
+      "report_sha256": "c0159521df099d871ac01af3a28be192f779c1b72739c0c4c04f6d7ba78921fe",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\validation-results.json",
+      "evidence_sha256": "36234abfb3a46d762fd103ab9a085b8a42ec3fd9770285e7f4a31c3dbd42a6d3",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\report.json",
+      "runtime_sha256": "539d7301e30e25de195c3a8dd493305c2ba610191b26ca246f8ce95df39278ad"
+    },
+    {
+      "round": 19,
+      "timestamp": "202612092245",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0019-parcelpoint-20261209-2245.md",
+      "report_sha256": "9c01ac983c5160dec97e8a46611b919ccd3835ddde7b08ae97758cbdd378cf2e",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0019-parcelpoint-20261209-2245\\validation-results.json",
+      "evidence_sha256": "ad1e12f61dfb2208a86d27df935f72902dcabd150de2259d048af92800d0ab24",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0019-parcelpoint-20261209-2245\\runtime\\d80716c726044e4cb34a8db51ee045b9\\report.json",
+      "runtime_sha256": "0a7ecec92eb21401bfcfa78c924312e5dba7144125f4ba2bf1e7d393dbff6d32"
+    },
+    {
+      "round": 20,
+      "timestamp": "202612092300",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0020-parkingspot-20261209-2300.md",
+      "report_sha256": "cd1bff9038785ee34dcbcbe11fd93f04246981ab817fe79a5213a0d530bf0d50",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0020-parkingspot-20261209-2300\\validation-results.json",
+      "evidence_sha256": "8f36c55843f1d558cffd2e0f4357813e2e015b42ec0916f53959d5179e7b02a8",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0020-parkingspot-20261209-2300\\runtime\\416e55bce300470ea3b3b2b1bd6f6b72\\report.json",
+      "runtime_sha256": "4044ba865ecce8cadfa1489b581aed510b50c41518990c6083ae76d04e3c4d03"
+    },
+    {
+      "round": 21,
+      "timestamp": "202612092311",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0021-passlog-20261209-2311.md",
+      "report_sha256": "46876a744bbb731fdb8e7571cc9359e8a427f2b549389f842a9598b5ead409d6",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\validation-results.json",
+      "evidence_sha256": "1a20c0868bf50d52f0948b98e1912d041ab2db8455315d242bd05e231c19b70d",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\report.json",
+      "runtime_sha256": "3e072debcc2b6f530e61abef2110edbeaa5035ebcde41c59d13725c135c35100"
+    },
+    {
+      "round": 22,
+      "timestamp": "202612092317",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0022-fuellog-20261209-2317.md",
+      "report_sha256": "401827d5a16bdb981b5068f275b2d282122a481fac9a54fbdbdf345b69698d7c",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0022-fuellog-20261209-2317\\validation-results.json",
+      "evidence_sha256": "af946b9fa8c6c909da9ab6fb5576e31c9b7a44933efc45cfc537df41d1c43574",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0022-fuellog-20261209-2317\\runtime\\34ba4a6fa0e94199a703be2ef96efcab\\report.json",
+      "runtime_sha256": "537f1de797d60a8a337c5caf3388c87dbfd3c8b75cc37ef0cf5a8f02d29ce018"
+    },
+    {
+      "round": 23,
+      "timestamp": "202612092331",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0023-meterreading-20261209-2331.md",
+      "report_sha256": "7d25a261707dd1eab2ed2c7cc88908dfea0959f6072b35c7dc748cddae2729af",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0023-meterreading-20261209-2331\\validation-results.json",
+      "evidence_sha256": "91217cbe4e4044317fec3e88eacca4856c64a7fba586af35e2647cbd04e73279",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0023-meterreading-20261209-2331\\runtime\\063c97d45dc94134834f9caf354831d6\\report.json",
+      "runtime_sha256": "9484d87d354c6ddba2f5a3660b517c5e52349ed42fa27455141c72bfbc110275"
+    },
+    {
+      "round": 24,
+      "timestamp": "202612100009",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0024-trainingcatalog-20261210-0009.md",
+      "report_sha256": "83ee7d3362cbc95c109415b53fdfd945768a8732d0e4db5ee6580d892e4bdec9",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0024-trainingcatalog-20261210-0009\\validation-results.json",
+      "evidence_sha256": "492f439043b2280535b000fd4b6fc0c839084948eeed5cbc6ef4b4fb2b8813b9",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0024-trainingcatalog-20261210-0009\\runtime\\136654751a9e487389859efa21b532d8\\report.json",
+      "runtime_sha256": "6200dad6377ddb34838e101c14437f53807ad86cd072b05cb492f62242bac195"
+    },
+    {
+      "round": 25,
+      "timestamp": "202612100134",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0025-warrantyclaim-20261210-0134.md",
+      "report_sha256": "b3855ff90c86e1222a26e148a5bb5a839a93ea7a45666bc57386e2d683df732d",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0025-warrantyclaim-20261210-0134\\validation-results.json",
+      "evidence_sha256": "cee936c59e8eab0f39255ef5c5ddb72c3701b5a63a40641ff15b6b1f94c987ed",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0025-warrantyclaim-20261210-0134\\runtime\\a72c578ee6c34503a7a036260bca8675\\report.json",
+      "runtime_sha256": "d2dab889a4f6630193413b890d7d74c3ed07737990bba3fa8e1c78b59eccae58"
+    },
+    {
+      "round": 26,
+      "timestamp": "202612100925",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0026-roomplanner-20261210-0925.md",
+      "report_sha256": "bc0b531c206f4b013ea35ab3d3a3b7e727d0f7b9095d005a60b38c051a75ee15",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0026-roomplanner-20261210-0925\\validation-results.json",
+      "evidence_sha256": "aed085d7516461a86ff075afb1ead75d4592d460bc9de19214e490deb69c0d77",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0026-roomplanner-20261210-0925\\runtime\\242347e5f88344a5b3c87e3a673b4d59\\report.json",
+      "runtime_sha256": "c97ab640a09923fa27e7bb7ee5f5662c5ccea6798e1de27e54dfb054cf1f34da"
+    },
+    {
+      "round": 27,
+      "timestamp": "202612100158",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0027-donationdrive-20261210-0158.md",
+      "report_sha256": "7a0cd7c7545a489796063036b91b14301f1e0cd861bb1884994e040e8747b918",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0027-donationdrive-20261210-0158\\validation-results.json",
+      "evidence_sha256": "dc2ab50fdb0b729a02b2ad38b61dd1529fc357958e62bdc8dcaf5b689d6b7986",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0027-donationdrive-20261210-0158\\runtime\\17f60c5a7177400ba3e36641346780da\\report.json",
+      "runtime_sha256": "81b5182d6a91f255ca1df7e2cb7e1e1ad08b97211a9858ae219afab12353d4ab"
+    },
+    {
+      "round": 28,
+      "timestamp": "202612100212",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0028-supplierbook-20261210-0212.md",
+      "report_sha256": "d37c1ad10fb0b1fd2f5da6ebb9fe2701ed37773c3440a6b1889919a3808405e0",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0028-supplierbook-20261210-0212\\validation-results.json",
+      "evidence_sha256": "e241869eee2d4152f5bc485e63adb4b4feb199345f5f357819eabdaf0e79b2de",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0028-supplierbook-20261210-0212\\runtime\\5d2063a4f84c4431a547b0ea14b9c552\\report.json",
+      "runtime_sha256": "846b5e14d17f6e76f278f1d2d9115b9373e9bf4147fe2da88d85070b520a256e"
+    },
+    {
+      "round": 29,
+      "timestamp": "202612100228",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0029-coursedesk-20261210-0228.md",
+      "report_sha256": "11e8e8f9407ef1470088018ad2ea45a3c369b9905ace675f3f4be029fa412727",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\validation-results.json",
+      "evidence_sha256": "3445797b452d94192f93ac89d66bb2d7c1ab0b3464fd3ad698bce4b63cd02120",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\report.json",
+      "runtime_sha256": "185ca24f53ed20d5d72b4259d911aeff4b7fe4b530cc2a7f4d6a21e0fff55e66"
+    },
+    {
+      "round": 30,
+      "timestamp": "202612100939",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0030-orderpad-20261210-0939.md",
+      "report_sha256": "8d847c01c18cb145d8b3b8c94fecfee826a37e899567d23b4c09c9e5691fe131",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0030-orderpad-20261210-0939\\validation-results.json",
+      "evidence_sha256": "b769f391620482b491f45ba49f354b82adcf3c26d7c4fa9d6eb1fce5f21265ae",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0030-orderpad-20261210-0939\\runtime\\d2768689f3cc44b69acac23dd2e62d4c\\report.json",
+      "runtime_sha256": "539a845f11403b0721dbf83158e65717e3d6f292dc57892d1eea8c33198f00b9"
+    },
+    {
+      "round": 31,
+      "timestamp": "202612101056",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0031-timesheet-20261210-1056.md",
+      "report_sha256": "489b09d2ff51c9acbf4257970efa6fb4db6469e305c0145625b9039380b3f328",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0031-timesheet-20261210-1056\\validation-results.json",
+      "evidence_sha256": "db425ced7afe854f06111b1249a06f5d2c52b93f5ff11bf3caf8b6e4c14edd96",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0031-timesheet-20261210-1056\\runtime\\288d11b0c92e48e3845e9c586d93bd86\\report.json",
+      "runtime_sha256": "a78129c28e37a4f4bda96aa5815a2813da71ada9bcb76234b328c5b670c71a3f"
+    },
+    {
+      "round": 32,
+      "timestamp": "202612101130",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0032-tripplanner-20261210-1130.md",
+      "report_sha256": "83aba571556d37ce79ee2bd697c9fb74fce6602bdfcc1c10f49249fd9f492959",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0032-tripplanner-20261210-1130\\validation-results.json",
+      "evidence_sha256": "50fe7cd60baea33a7374be0cc0276c1d02e09d8588da189d72c90fbd1b58593a",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0032-tripplanner-20261210-1130\\runtime\\5604e26c7edc4aebbefe849fab38730c\\report.json",
+      "runtime_sha256": "b5c7123de1d9146a8dbf6f53b750e52cb757b56a5c3ac66a5439a1887e94b336"
+    },
+    {
+      "round": 33,
+      "timestamp": "202612101158",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0033-servicebook-20261210-1158.md",
+      "report_sha256": "77aa77ec0e85f379a6df86ae49f4491b9488897212a807cc82549003e6ad4926",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0033-servicebook-20261210-1158\\validation-results.json",
+      "evidence_sha256": "c4542f6d3edeb8830eee7d9ddb25fd77ef660230741825f777e05a3f0e9c78f0",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0033-servicebook-20261210-1158\\runtime\\90471a33b8f44064a36fc2f1bfb4be0b\\report.json",
+      "runtime_sha256": "0e176ab3070d8819ef70bfaad9f0aa719b2377ca72aacd121728edb59dc58b06"
+    },
+    {
+      "round": 34,
+      "timestamp": "202612101215",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0034-librarydesk-20261210-1215.md",
+      "report_sha256": "623187655bf0805d75b965a28a4b3405da8432ec78ae72ce1b7911a3cb48366f",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0034-librarydesk-20261210-1215\\validation-results.json",
+      "evidence_sha256": "0df4ccb7611ef6ed456351d35ec4ef765b1eb3e389afbea21c95933d5346d59a",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0034-librarydesk-20261210-1215\\runtime\\02bbf693588a4c3c9f5aa77b57ba436a\\report.json",
+      "runtime_sha256": "461fccd99c49c9515f2cc2314798cc1d0f61d498fe8c9aa177c68bb5b83e0e41"
+    },
+    {
+      "round": 35,
+      "timestamp": "202612101237",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0035-stockguard-20261210-1237.md",
+      "report_sha256": "60273985e502b95433c5e47cb8bb0f47981db982508195d1ea2fce62771b3ae3",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\validation-results.json",
+      "evidence_sha256": "bdc288f1d583f1cdeda01511a717f0413ef9e789f9de925665f02a0302c9078b",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\report.json",
+      "runtime_sha256": "0f0029fab4f0f0cc958c283182bad834189e72d47c3a09a1485f739e749a99bb"
+    },
+    {
+      "round": 36,
+      "timestamp": "202612101256",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0036-seatplan-20261210-1256.md",
+      "report_sha256": "3fbe289fb90896ca02eff0fb3a612560a939cb91f6a53ddbe9879670dad12418",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0036-seatplan-20261210-1256\\validation-results.json",
+      "evidence_sha256": "495779152fdfcd733e0d5c185cf1702c0fb29a9c87681e13fc3362a45d6dce79",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0036-seatplan-20261210-1256\\runtime\\337161518af2410da7b8986f148ac6dd\\report.json",
+      "runtime_sha256": "cb981775ef5320721d4145b80b079af2d5152790c05c387da9b38fc2d4ac7354"
+    },
+    {
+      "round": 37,
+      "timestamp": "202612101307",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0037-leaveflow-20261210-1307.md",
+      "report_sha256": "ce236d0899ac6c8ff06d65954e1b019d2e66c50a0e091abbcfc33118882f8f70",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0037-leaveflow-20261210-1307\\validation-results.json",
+      "evidence_sha256": "f5fe9b85e058c03cfc748d971c88ee9a0e7b9e39c720cc92ae5748a8d29c2d79",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0037-leaveflow-20261210-1307\\runtime\\34b5019d1d5b42c48d9c33d82386befe\\report.json",
+      "runtime_sha256": "d4e82d65bf0de07dca62b1bdff5ddef0484519dce4aff068594d3bc30b286935"
+    },
+    {
+      "round": 38,
+      "timestamp": "202612101318",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0038-purchaseapproval-20261210-1318.md",
+      "report_sha256": "4d2ac3dcba62fc5128dceebde0b8708a5292860069246783cf116900a321ee5e",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0038-purchaseapproval-20261210-1318\\validation-results.json",
+      "evidence_sha256": "4c4206fe9505f9ef16c67a7926cda9ebe2ca81b5655199da4c0159f603212d8c",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0038-purchaseapproval-20261210-1318\\runtime\\656227891d764462b9c4eb0a473cf955\\report.json",
+      "runtime_sha256": "ee89f978f072e1b8ec06eca65b701af7a85683a79368574dc4836ed0c82bdbe6"
+    }
+  ],
+  "labels_source": null,
+  "labels_sha256": null,
+  "controlled": {
+    "source": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\defect-matrix-20261210-134847.json",
+    "source_sha256": "cdc5dc5ca414bb8da3ec81ce7a89741657958f65d8a4022c759df4dff2a7a4ce",
+    "probes": 22,
+    "notes": [],
+    "all": {
+      "tp": 22,
+      "fn": 0,
+      "tn": 22,
+      "fp": 0,
+      "precision": {
+        "numerator": 22,
+        "denominator": 22,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8513451253913791,
+          1.0
+        ]
+      },
+      "recall": {
+        "numerator": 22,
+        "denominator": 22,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8513451253913791,
+          1.0
+        ]
+      },
+      "false_positive_rate": {
+        "numerator": 0,
+        "denominator": 22,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.14865487460862087
+        ]
+      }
+    },
+    "layers": {
+      "static_integrity": {
+        "tp": 16,
+        "fn": 0,
+        "tn": 16,
+        "fp": 0,
+        "precision": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8063923194655637,
+            1.0
+          ]
+        },
+        "recall": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8063923194655637,
+            1.0
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 16,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1936076805344365
+          ]
+        }
+      },
+      "schema_conformance": {
+        "tp": 4,
+        "fn": 0,
+        "tn": 4,
+        "fp": 0,
+        "precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.4898908364545973
+          ]
+        }
+      },
+      "corporate_validator": {
+        "tp": 2,
+        "fn": 0,
+        "tn": 2,
+        "fp": 0,
+        "precision": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.34238022750665303,
+            1.0
+          ]
+        },
+        "recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.34238022750665303,
+            1.0
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.6576197724933469
+          ]
+        }
+      }
+    },
+    "scope": "Recorded controlled Stage1-3 probes; not current30-package or Stage4 accuracy."
+  }
+}

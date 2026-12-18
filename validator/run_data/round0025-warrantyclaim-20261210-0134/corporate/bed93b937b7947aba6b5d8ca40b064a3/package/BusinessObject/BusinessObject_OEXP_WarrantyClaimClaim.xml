@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_WarrantyClaim_BusinessObject.Claim#]</Caption>
+  <Guid>aa05a7d9-380b-4522-8783-af51315ab646</Guid>
+  <DataTable>OEXP_WarrantyClaimClaim</DataTable>
+  <UniqueIDColumn>ClaimID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="ClaimID" />
+    <Field name="ProductName" />
+    <Field name="PurchasedOn" />
+    <Field name="ReportedOn">
+      <!-- T-AC2: new records default to today -->
+      <DefaultValue type="Constant" return="datetime">[##Special.Date##]</DefaultValue>
+    </Field>
+    <Field name="Description" />
+    <Field name="Status">
+      <!-- T-AC2: new records default to New -->
+      <DefaultValue type="Constant" return="string" default="">New</DefaultValue>
+    </Field>
+    <Field name="EstimatedCost" />
+    <Field name="EstimatedCostInput" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_WarrantyClaim_BusinessObject.Claim_Invalid#]"><![CDATA[
+DECLARE @ProductName NVARCHAR(MAX) = N'[##Field.ProductName##]'
+DECLARE @PurchasedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.PurchasedOn##]', N''))
+DECLARE @ReportedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.ReportedOn##]', N''))
+DECLARE @Description NVARCHAR(MAX) = N'[##Field.Description##]'
+DECLARE @CostRaw NVARCHAR(MAX) = N'[##Field.EstimatedCostInput##]'
+DECLARE @CostNormalized NVARCHAR(MAX) = REPLACE(@CostRaw, N',', N'.')
+DECLARE @EstimatedCost DECIMAL(9,2)
+DECLARE @CostProvided BIT = CASE WHEN NULLIF(LTRIM(RTRIM(@CostRaw)), N'') IS NOT NULL THEN 1 ELSE 0 END
+IF @CostProvided = 1
+    AND DATALENGTH(@CostRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CostRaw) = 2 * LEN(@CostRaw)
+    AND @CostNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@CostNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@CostNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@CostNormalized) - LEN(REPLACE(@CostNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @CostNormalized) = 0
+        OR LEN(@CostNormalized) - CHARINDEX(N'.', @CostNormalized) BETWEEN 1 AND 2)
+    SET @EstimatedCost = TRY_CONVERT(DECIMAL(9,2), @CostNormalized)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@ProductName)), N'') IS NULL OR DATALENGTH(@ProductName) > 240
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.RequiredProductName#]'
+ELSE IF @PurchasedOn IS NULL
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.RequiredPurchasedOn#]'
+ELSE IF @ReportedOn IS NULL
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.RequiredReportedOn#]'
+ELSE IF @PurchasedOn > @ReportedOn
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.InvalidDateOrder#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@Description)), N'') IS NULL OR DATALENGTH(@Description) > 1000
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.RequiredDescription#]'
+ELSE IF N'[##Field.Status##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'New', N'InReview', N'Accepted', N'Rejected')
+    OR DATALENGTH(N'[##Field.Status##]') <> 2 * LEN(N'[##Field.Status##]')
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.InvalidStatus#]'
+ELSE IF @CostProvided = 1 AND (@EstimatedCost IS NULL OR @EstimatedCost NOT BETWEEN 0.00 AND 9999999.99
+        OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.EstimatedCost##]', N',', N'.')) IS NULL
+        OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.EstimatedCost##]', N',', N'.')) <> @EstimatedCost)
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.InvalidEstimatedCost#]'
+ELSE IF @CostProvided = 0 AND NULLIF(N'[##Field.EstimatedCost##]', N'') IS NOT NULL
+    SET @Message = N'[#OEXP_WarrantyClaim_BusinessObject.InvalidEstimatedCost#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

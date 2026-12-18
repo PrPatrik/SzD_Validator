@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_CourseDeskLesson] AS lesson
+WHERE lesson.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="LessonID">
+      <Definition><![CDATA[
+lesson.[LessonID]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_CourseDeskLesson_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="CourseID">
+      <Definition><![CDATA[
+lesson.[CourseID]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="Position">
+      <Definition><![CDATA[
+lesson.[Position]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="PositionInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), lesson.[Position]) AS [PositionInput]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[
+lesson.[Title]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="DurationMinutes">
+      <Definition><![CDATA[
+lesson.[DurationMinutes]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="DurationMinutesInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), lesson.[DurationMinutes]) AS [DurationMinutesInput]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="LessonType">
+      <Definition><![CDATA[
+lesson.[LessonType]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+lesson.[Created]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+lesson.[CreatedByID]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+lesson.[LastModified]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+lesson.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+lesson.[Deleted]
+]]></Definition>
+      <IdColumn>LessonID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_CourseDeskLesson_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[lesson.[LessonID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

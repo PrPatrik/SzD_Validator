@@ -1,0 +1,253 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_DonationDrive_EditForm.Donation_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_DonationDriveDonation</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_DonationDriveDonationEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_DonorName">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only donor name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.DonorName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_DonorName</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_DonorName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DonorName</Name>
+          <BindingName>DonorName</BindingName>
+          <MaxLength>100</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_AmountInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.AmountInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_AmountInput</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_Amount#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_AmountInput</Name>
+          <BindingName>AmountInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC5: digits with at most one '.'/',' and at most 2 decimals, 0.01..9999999.99 -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.AmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Amount DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Amount = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Amount IS NULL OR @Amount NOT BETWEEN 0.01 AND 9999999.99
+    THEN N'[#OEXP_DonationDrive_BusinessObject.InvalidAmount#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Currency">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Currency##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Currency</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_Currency#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Currency</Name>
+          <BindingName>Currency</BindingName>
+          <ComboDefinition>Combo_OEXP_DonationDriveCurrency</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Purpose">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Purpose##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Purpose</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_Purpose#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Purpose</Name>
+          <BindingName>Purpose</BindingName>
+          <ComboDefinition>Combo_OEXP_DonationDrivePurpose</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DonatedOn">
+      <Rules>
+        <!-- T-AC2: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.DonatedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_DonatedOn</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_DonatedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_DonatedOn</Name>
+          <BindingName>DonatedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_IsAnonymous">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_IsAnonymous</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_IsAnonymous#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC2/T-AC10: bound straight to the field; BO Field.DefaultValue supplies
+               false on new records -->
+          <Type>CheckBox</Type>
+          <Name>CheckBox_IsAnonymous</Name>
+          <BindingName>IsAnonymous</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Amount">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Amount</Name>
+          <BindingName>Amount</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.AmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Amount DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Amount = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Amount BETWEEN 0.01 AND 9999999.99 THEN @Amount END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_AmountHuf">
+      <!-- Derived value: visible, read-only; the server-saved value is the oracle, per spec -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_AmountHuf</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_AmountHuf#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_AmountHuf</Name>
+          <BindingName>AmountHuf</BindingName>
+          <Precision>2</Precision>
+          <!-- T-AC11-T-AC14: fixed HUF/EUR/USD multipliers, round-trip server-saved -->
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.AmountInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Amount DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Amount = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+IF @Amount IS NULL OR @Amount NOT BETWEEN 0.01 AND 9999999.99
+    SET @Amount = NULL
+DECLARE @Multiplier DECIMAL(9,2) = CASE N'[##Field.Currency##]'
+    WHEN N'HUF' THEN 1 WHEN N'EUR' THEN 400 WHEN N'USD' THEN 370 END
+SELECT CASE WHEN @Amount IS NOT NULL AND @Multiplier IS NOT NULL
+    THEN CONVERT(DECIMAL(18,2), ROUND(@Amount * @Multiplier, 2)) END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DonationID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DonationID</Name>
+          <BindingName>DonationID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_DonationDrive_EditForm.Donation_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

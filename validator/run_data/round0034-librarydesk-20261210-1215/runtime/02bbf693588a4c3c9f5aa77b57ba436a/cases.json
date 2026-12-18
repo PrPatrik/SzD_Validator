@@ -1,0 +1,125 @@
+[
+  {
+    "id": "T-AC1",
+    "criterion_id": "T-AC1",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC2",
+    "criterion_id": "T-AC2",
+    "status": "FAIL",
+    "message": "No visible validation evidence for the rejected input.",
+    "executed": true
+  },
+  {
+    "id": "T-AC3",
+    "criterion_id": "T-AC3",
+    "status": "BLOCKED",
+    "message": "Native QTB_BookID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC4",
+    "criterion_id": "T-AC4",
+    "status": "PASS",
+    "message": "Native UI and required committed SQL evidence verified.",
+    "executed": true
+  },
+  {
+    "id": "T-AC5",
+    "criterion_id": "T-AC5",
+    "status": "FAIL",
+    "message": "No visible validation evidence for the rejected input.",
+    "executed": true
+  },
+  {
+    "id": "T-AC6",
+    "criterion_id": "T-AC6",
+    "status": "FAIL",
+    "message": "No visible validation evidence for the rejected input.",
+    "executed": true
+  },
+  {
+    "id": "T-AC7",
+    "criterion_id": "T-AC7",
+    "status": "BLOCKED",
+    "message": "Native QTB_BookID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC8",
+    "criterion_id": "T-AC8",
+    "status": "BLOCKED",
+    "message": "Native QTB_BookID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+    "executed": true
+  },
+  {
+    "id": "T-AC9",
+    "criterion_id": "T-AC9",
+    "status": "ERROR",
+    "message": "Execution stopped at open_new_form: TimeoutError",
+    "executed": true
+  },
+  {
+    "id": "T-AC10",
+    "criterion_id": "T-AC10",
+    "status": "BLOCKED",
+    "message": "Visszav\u00e9tel ut\u00e1n a k\u00f6nyv \u00fajra k\u00f6lcs\u00f6n\u00f6zhet\u0151 (\u00faj akt\u00edv k\u00f6lcs\u00f6nz\u00e9s menthet\u0151)."
+  },
+  {
+    "id": "T-AC11",
+    "criterion_id": "T-AC11",
+    "status": "BLOCKED",
+    "message": "M\u00e1r lez\u00e1rt k\u00f6lcs\u00f6nz\u00e9sen a Visszav\u00e9tel vez\u00e9rl\u0151 nem \u00e9rhet\u0151 el vagy hat\u00e1stalan; a ReturnedOn nem m\u00f3dosul."
+  },
+  {
+    "id": "T-AC12",
+    "criterion_id": "T-AC12",
+    "status": "BLOCKED",
+    "message": "A Visszav\u00e9tel vez\u00e9rl\u0151 HU/EN felirattal l\u00e1tszik a k\u00f6lcs\u00f6nz\u00e9s \u0171rlapj\u00e1n vagy list\u00e1j\u00e1n, \u00e9s val\u00f3di kattint\u00e1ssal m\u0171k\u00f6dik (nem csak adatb\u00e1zis-m\u0171velet)."
+  },
+  {
+    "id": "T-AC13",
+    "criterion_id": "T-AC13",
+    "status": "BLOCKED",
+    "message": "A k\u00f6nyv Status mez\u0151je az \u0171rlapon nem szerkeszthet\u0151 (csak olvashat\u00f3); akt\u00edv k\u00f6lcs\u00f6nz\u00e9s mellett a Status SQL-ben is OnLoan marad az \u0171rlapi ment\u00e9sek ut\u00e1n."
+  },
+  {
+    "id": "T-AC14",
+    "criterion_id": "T-AC14",
+    "status": "BLOCKED",
+    "message": "Akt\u00edv k\u00f6lcs\u00f6nz\u00e9ssel rendelkez\u0151 k\u00f6nyv\u00f6n a val\u00f3di T\u00f6rl\u00e9s gomb (`DeleteButton`) l\u00e1that\u00f3 hiba\u00fczenettel elutas\u00edtja a t\u00f6rl\u00e9st; a k\u00f6nyv \u00e9s a k\u00f6lcs\u00f6nz\u00e9s megmarad (`Deleted = 0`). A t\u00f6rl\u00e9si v\u00e9delem mechanizmusa (ValidateRule a t\u00f6rl\u00e9s \u00fatj\u00e1n vagy t\u00e1rolt elj\u00e1r\u00e1s) groundingb\u00f3l sz\u00e1rmazzon; ha a platform nem t\u00e1mogatja, ez a felt\u00e9tel BLOCKED, \u00e9s ezt a jelent\u00e9sben ki kell mondani."
+  },
+  {
+    "id": "T-AC15",
+    "criterion_id": "T-AC15",
+    "status": "BLOCKED",
+    "message": "K\u00f6lcs\u00f6nz\u00e9s n\u00e9lk\u00fcli vagy csak lez\u00e1rt k\u00f6lcs\u00f6nz\u00e9s\u0171 k\u00f6nyv a T\u00f6rl\u00e9s gombbal t\u00f6r\u00f6lhet\u0151 (logikailag: `Deleted = 1`), a v\u00e9delem nem akad\u00e1lyoz."
+  },
+  {
+    "id": "T-AC16",
+    "criterion_id": "T-AC16",
+    "status": "BLOCKED",
+    "message": "OverdueDays akt\u00edv k\u00f6lcs\u00f6nz\u00e9sn\u00e9l: DueOn = ma \u2212 5 nap eset\u00e9n 5; DueOn = ma vagy j\u00f6v\u0151beli eset\u00e9n 0."
+  },
+  {
+    "id": "T-AC17",
+    "criterion_id": "T-AC17",
+    "status": "BLOCKED",
+    "message": "OverdueDays lez\u00e1rt k\u00f6lcs\u00f6nz\u00e9sn\u00e9l a ReturnedOn \u2212 DueOn alapj\u00e1n: hat\u00e1rid\u0151n bel\u00fcl visszav\u00e9tel eset\u00e9n 0; 3 nap k\u00e9s\u00e9ssel visszav\u00e9ve 3, \u00e9s a ma m\u00fal\u00e1s\u00e1val nem v\u00e1ltozik."
+  },
+  {
+    "id": "T-AC18",
+    "criterion_id": "T-AC18",
+    "status": "BLOCKED",
+    "message": "A k\u00f6nyvlista megny\u00edlik a megadott oszlopokkal (Title, Author, Status; BookID rejtett); a k\u00f6lcs\u00f6nz\u00e9slista a (Book, ReaderName, LoanedOn, DueOn, ReturnedOn, OverdueDays; LoanID rejtett) oszlopokkal, HU \u00e9s EN felirattal."
+  },
+  {
+    "id": "X-AC-LOCALIZATION",
+    "criterion_id": "X-AC-LOCALIZATION",
+    "status": "BLOCKED",
+    "message": "Every referenced HU and EN translation exists."
+  }
+]

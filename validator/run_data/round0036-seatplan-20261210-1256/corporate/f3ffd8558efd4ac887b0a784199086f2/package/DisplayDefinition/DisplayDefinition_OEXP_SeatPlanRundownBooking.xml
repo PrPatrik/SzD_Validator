@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownBooking_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_SeatPlanRundownBooking</DataDefinition>
+  <UniqueIDColumn>BookingID</UniqueIDColumn>
+  <OutFilterColumn>BookingID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">SeatNumber</By>
+    <By direction="Asc">BookingID</By>
+  </Order>
+  <Columns>
+    <Column name="GuestName">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownBooking_GuestName#]</Caption>
+    </Column>
+    <Column name="SeatNumber">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownBooking_SeatNumber#]</Caption>
+    </Column>
+    <Column name="StatusLabel">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownBooking_Status#]</Caption>
+    </Column>
+    <Column name="BookingID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="EventID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- Grounded verbatim on round-0018/0032's hidden master-context filter pattern -->
+      <Control>
+        <Type>TextSearch</Type>
+        <Name>FilterEventContext</Name>
+        <Caption>[#OEXP_SeatPlan_DisplayDefinition.RundownBooking_FilterEventContext#]</Caption>
+        <ConnectedColumnDefinition>booking.[EventID]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <DefaultValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_SeatPlanRundownEvent_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></DefaultValue>
+        <ComputedValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_SeatPlanRundownEvent_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></ComputedValue>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

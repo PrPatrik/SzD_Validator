@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect><![CDATA[
+    FROM OEXP_OrderPadOrder ord WITH(NOLOCK)
+    WHERE ord.Deleted=0 AND 1=1
+	]]></SqlSelect>
+  <Columns>
+    <Column name="OrderID">
+      <Definition>ord.OrderID</Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="OrderNumber">
+      <Definition>ord.OrderNumber</Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+    <Column name="CustomerName">
+      <Definition>ord.CustomerName</Definition>
+      <IdColumn>OrderID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

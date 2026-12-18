@@ -1,0 +1,37 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "BLOCKED",
+  "message": "Localized native caption is unavailable.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 4,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_db1ec486|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "SupplierName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "SupplierName",
+      "record_id": 4,
+      "committed_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Head/Step workflow chain root, grounded on round-0005/0006/0037's Head pattern. Per this
+     round's own spec (unlike round-0037's), full audit fields and Deleted ARE required
+     ("Az audit- es logikai torlesi mezok a celplatform igazolt semajat kovessek"), so
+     FillAuditFields/Created/CreatedByID/LastModified/LastModifiedByID/Deleted are included here
+     even though the bare round-0005/0006 corpus exemplars omit them. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <ParentBusinessObject />
+  <Caption>[#OEXP_PurchaseApproval_BusinessObject.Request#]</Caption>
+  <DataTable>OEXP_PurchaseApproval_Head</DataTable>
+  <UniqueIDColumn>RequestID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="RequestID" />
+    <Field name="Subject" />
+    <Field name="Amount" />
+    <Field name="AmountInput" />
+    <Field name="Currency">
+      <!-- T-AC1/T-AC6: fixed HUF currency -->
+      <DefaultValue type="Constant" return="string" default="">HUF</DefaultValue>
+    </Field>
+    <Field name="Justification" />
+    <Field name="Done" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_PurchaseApproval_BusinessObject.Request_Invalid#]"><![CDATA[
+DECLARE @Subject NVARCHAR(MAX) = N'[##Field.Subject##]'
+DECLARE @AmountRaw NVARCHAR(MAX) = N'[##Field.AmountInput##]'
+DECLARE @AmountNormalized NVARCHAR(MAX) = REPLACE(@AmountRaw, N',', N'.')
+DECLARE @Amount DECIMAL(12,2)
+IF @AmountRaw IS NOT NULL
+    AND DATALENGTH(@AmountRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@AmountRaw) = 2 * LEN(@AmountRaw)
+    AND @AmountNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@AmountNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@AmountNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@AmountNormalized) - LEN(REPLACE(@AmountNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @AmountNormalized) = 0
+        OR LEN(@AmountNormalized) - CHARINDEX(N'.', @AmountNormalized) BETWEEN 1 AND 2)
+    SET @Amount = TRY_CONVERT(DECIMAL(12,2), @AmountNormalized)
+DECLARE @Currency NVARCHAR(MAX) = N'[##Field.Currency##]'
+DECLARE @Justification NVARCHAR(MAX) = N'[##Field.Justification##]'
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@Subject)), N'') IS NULL OR DATALENGTH(@Subject) > 400
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.RequiredSubject#]'
+ELSE IF @Amount IS NULL OR @Amount NOT BETWEEN 1 AND 99999999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Amount##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Amount##]', N',', N'.')) <> @Amount
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.InvalidAmount#]'
+ELSE IF @Currency COLLATE Latin1_General_100_BIN2 <> N'HUF' OR DATALENGTH(@Currency) <> 6
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.InvalidCurrency#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@Justification)), N'') IS NULL OR DATALENGTH(@Justification) > 2000
+    SET @Message = N'[#OEXP_PurchaseApproval_BusinessObject.RequiredJustification#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

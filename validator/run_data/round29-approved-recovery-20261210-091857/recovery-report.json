@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scope": "approved_shared_fixture_recovery_retry",
+  "restore": "PASS",
+  "cases": [],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "approved_run_id": "171a041ae5484d70aabbf796b8fa301c",
+  "approved_package_sha256": "746a9ee0266b75c3834037a3ba72d9616d0b2e99498aba1007829ceddd7f0b71",
+  "approved_target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "approved_evidence_sha256": "d2f44f4a885ed5c0f3cb7589cd57360e8103753751b5e4d666553f9c2f43fe5d",
+  "full_acceptance": false,
+  "deployment_performed": true,
+  "lock_retained": false,
+  "business_writes_attempted": true,
+  "sql_uncertain": false,
+  "recovery_required": false,
+  "restored_sql_indices": [
+    2,
+    1,
+    0
+  ],
+  "restored_xml_resources": 32,
+  "env_unchanged": true,
+  "runtime_config_unchanged": true
+}

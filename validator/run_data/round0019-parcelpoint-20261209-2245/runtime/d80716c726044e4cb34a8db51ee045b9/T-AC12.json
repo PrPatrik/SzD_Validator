@@ -1,0 +1,23 @@
+{
+  "id": "T-AC12",
+  "criterion_id": "T-AC12",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 34,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_783c1261|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_783c1261|notes",
+        "Deleted": 0
+      }
+    }
+  ]
+}

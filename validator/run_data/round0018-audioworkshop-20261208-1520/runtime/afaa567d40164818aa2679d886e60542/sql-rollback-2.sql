@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_AudioWorkshop_BusinessObject',N'OEXP_AudioWorkshop_Component',N'OEXP_AudioWorkshop_DisplayDefinition',N'OEXP_AudioWorkshop_EditForm',N'OEXP_AudioWorkshop_Enum',N'OEXP_AudioWorkshop_MM',N'OEXP_AudioWorkshop_Screen');

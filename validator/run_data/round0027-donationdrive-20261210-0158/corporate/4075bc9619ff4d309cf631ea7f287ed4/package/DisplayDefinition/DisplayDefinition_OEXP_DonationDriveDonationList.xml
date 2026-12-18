@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_DonationDriveDonationList</DataDefinition>
+  <UniqueIDColumn>DonationID</UniqueIDColumn>
+  <OutFilterColumn>DonationID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">DonatedOn</By>
+    <By direction="Desc">DonationID</By>
+  </Order>
+  <Columns>
+    <Column name="DonorName">
+      <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_DonorName#]</Caption>
+    </Column>
+    <Column name="Amount">
+      <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_Amount#]</Caption>
+    </Column>
+    <Column name="Currency">
+      <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_Currency#]</Caption>
+    </Column>
+    <Column name="AmountHuf">
+      <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_AmountHuf#]</Caption>
+    </Column>
+    <Column name="PurposeLabel">
+      <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_Purpose#]</Caption>
+    </Column>
+    <Column name="DonatedOn">
+      <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_DonatedOn#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="IsAnonymous">
+      <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_IsAnonymous#]</Caption>
+    </Column>
+    <Column name="DonationID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="Purpose">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="DonorName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- T-AC15: Currency filter, round-0017-grounded ComboSearch grammar -->
+      <Control>
+        <Name>FilterCurrency</Name>
+        <Type>ComboSearch</Type>
+        <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_Currency#]</Caption>
+        <ComboDefinition>Combo_OEXP_DonationDriveCurrency</ComboDefinition>
+        <ConnectedColumnDefinition>donation.[Currency]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsMultiSelect>false</IsMultiSelect>
+      </Control>
+      <!-- T-AC16: Purpose filter -->
+      <Control>
+        <Name>FilterPurpose</Name>
+        <Type>ComboSearch</Type>
+        <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_Purpose#]</Caption>
+        <ComboDefinition>Combo_OEXP_DonationDrivePurpose</ComboDefinition>
+        <ConnectedColumnDefinition>donation.[Purpose]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsMultiSelect>false</IsMultiSelect>
+      </Control>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewDonation</Name>
+        <Caption>[#OEXP_DonationDrive_DisplayDefinition.DonationList_New#]</Caption>
+        <Screen>Screen_OEXP_DonationDriveDonationEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_DonationDriveDonation</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>DonorName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_DonationDriveDonationEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

@@ -1,0 +1,144 @@
+{
+  "id": "T-AC8",
+  "criterion_id": "T-AC8",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 18,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_62f59dfc|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_62f59dfc|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 19,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 19,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|description",
+        "Status": "New",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 20,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_29d4e496|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_29d4e496|description",
+        "Status": "InReview",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 19,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|description",
+        "Status": "InReview",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 21,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_b38b4dcf|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_b38b4dcf|description",
+        "Status": "Accepted",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 19,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|description",
+        "Status": "Accepted",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 22,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_96392664|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_96392664|description",
+        "Status": "Rejected",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "claim",
+      "sql_record": {
+        "ClaimID": 19,
+        "ProductName": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|product",
+        "PurchasedOn": "2026-06-01",
+        "ReportedOn": "2026-12-10",
+        "Description": "s4_66776767f2774f109a5d4d9f853235f1_43603b36|description",
+        "Status": "Rejected",
+        "EstimatedCost": "25000.00",
+        "EstimatedCostInput": "25000.00",
+        "Deleted": 0
+      }
+    }
+  ]
+}

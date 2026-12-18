@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.RundownSegment_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_AudioWorkshopRundownSegment</DataDefinition>
+  <UniqueIDColumn>SegmentID</UniqueIDColumn>
+  <OutFilterColumn>SegmentID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">Position</By>
+    <By direction="Asc">SegmentID</By>
+  </Order>
+  <Columns>
+    <Column name="Position">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.RundownSegment_Position#]</Caption>
+    </Column>
+    <Column name="Title">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.RundownSegment_Title#]</Caption>
+    </Column>
+    <Column name="SegmentTypeLabel">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.RundownSegment_SegmentTypeLabel#]</Caption>
+    </Column>
+    <Column name="DurationSeconds">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.RundownSegment_DurationSeconds#]</Caption>
+    </Column>
+    <Column name="Notes">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.RundownSegment_Notes#]</Caption>
+      <IsMultiline>true</IsMultiline>
+    </Column>
+    <Column name="SegmentID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="EpisodeID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>TextSearch</Type>
+        <Name>FilterEpisodeContext</Name>
+        <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.RundownSegment_FilterEpisodeContext#]</Caption>
+        <ConnectedColumnDefinition>segment.[EpisodeID]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <DefaultValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_AudioWorkshopEpisode_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></DefaultValue>
+        <ComputedValue type="Simple" return="int" default="0"><![CDATA[
+var value = '[##Filter.OEXP_AudioWorkshopEpisode_ID##]';
+/^[1-9][0-9]*$/.test(value) ? Number(value) : 0;
+]]></ComputedValue>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

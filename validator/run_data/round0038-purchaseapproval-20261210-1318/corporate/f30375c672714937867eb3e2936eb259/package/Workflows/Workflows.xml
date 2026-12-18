@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- This package's own copy of the Workflows.xml registry entry it needs; merging it into the
+     platform's SHARED, global Workflows.xml registry is a deployment step outside this
+     generation run's scope (no deployment authorized). See round-0037's identical caveat. -->
+<Workflows xmlns="http://effector.hu/schema/ns/workflows">
+  <Workflow>
+    <Caption>[#OEXP_PurchaseApproval_BusinessObject.WorkflowCaption#]</Caption>
+    <ObjectType>_OEXP_PurchaseApproval</ObjectType>
+  </Workflow>
+</Workflows>

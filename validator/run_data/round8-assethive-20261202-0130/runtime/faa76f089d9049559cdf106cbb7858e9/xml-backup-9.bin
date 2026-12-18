@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+    <SqlSelect><![CDATA[FROM OEXP_AssetAssignment aa WITH(NOLOCK) WHERE aa.Deleted=0 AND 1=1]]></SqlSelect>
+    <Columns>
+        <Column name="Id">
+            <Definition>aa.Id</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+        <Column name="AssetId">
+            <Definition>aa.AssetId</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+        <Column name="EmployeeName">
+            <Definition>aa.EmployeeName</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+        <Column name="IssuedAt">
+            <Definition>aa.IssuedAt</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+        <Column name="ReturnedAt">
+            <Definition>aa.ReturnedAt</Definition>
+            <IdColumn>Id</IdColumn>
+        </Column>
+    </Columns>
+</DataDefinition>

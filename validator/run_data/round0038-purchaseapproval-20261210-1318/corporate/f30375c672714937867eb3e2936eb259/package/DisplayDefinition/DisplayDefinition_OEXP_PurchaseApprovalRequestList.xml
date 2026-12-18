@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.RequestList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_PurchaseApprovalRequestList</DataDefinition>
+  <UniqueIDColumn>RequestID</UniqueIDColumn>
+  <OutFilterColumn>RequestID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">RequestID</By>
+  </Order>
+  <Columns>
+    <Column name="Subject">
+      <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.RequestList_Subject#]</Caption>
+    </Column>
+    <Column name="Amount">
+      <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.RequestList_Amount#]</Caption>
+    </Column>
+    <Column name="Currency">
+      <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.RequestList_Currency#]</Caption>
+    </Column>
+    <Column name="StatusLabel">
+      <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.RequestList_Status#]</Caption>
+    </Column>
+    <Column name="RequestID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewRequest</Name>
+        <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.RequestList_New#]</Caption>
+        <Screen>Screen_OEXP_PurchaseApprovalRequestEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_PurchaseApproval_Head</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

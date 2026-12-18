@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_TripPlanner_BusinessObject.Stop#]</Caption>
+  <Guid>315be716-98da-453a-bd91-6cf099d861c8</Guid>
+  <DataTable>OEXP_TripPlannerStop</DataTable>
+  <UniqueIDColumn>StopID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="StopID" />
+    <Field name="TripID" />
+    <Field name="Position" />
+    <Field name="PositionInput" />
+    <Field name="PlaceName" />
+    <Field name="Nights" />
+    <Field name="NightsInput" />
+    <Field name="Cost" />
+    <Field name="CostInput" />
+    <Field name="Transport" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_TripPlanner_BusinessObject.Stop_Invalid#]"><![CDATA[
+DECLARE @TripID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.TripID##]', N''))
+DECLARE @PositionRaw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@PositionRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@PositionRaw) = 2 * LEN(@PositionRaw)
+    AND @PositionRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Position = TRY_CONVERT(INT, @PositionRaw)
+DECLARE @PlaceName NVARCHAR(MAX) = N'[##Field.PlaceName##]'
+DECLARE @NightsRaw NVARCHAR(MAX) = N'[##Field.NightsInput##]'
+DECLARE @Nights INT
+IF DATALENGTH(@NightsRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@NightsRaw) = 2 * LEN(@NightsRaw)
+    AND @NightsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Nights = TRY_CONVERT(INT, @NightsRaw)
+DECLARE @CostRaw NVARCHAR(MAX) = N'[##Field.CostInput##]'
+DECLARE @CostNormalized NVARCHAR(MAX) = REPLACE(@CostRaw, N',', N'.')
+DECLARE @Cost DECIMAL(9,2)
+IF @CostRaw IS NOT NULL
+    AND DATALENGTH(@CostRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@CostRaw) = 2 * LEN(@CostRaw)
+    AND @CostNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@CostNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@CostNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@CostNormalized) - LEN(REPLACE(@CostNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @CostNormalized) = 0
+        OR LEN(@CostNormalized) - CHARINDEX(N'.', @CostNormalized) BETWEEN 1 AND 2)
+    SET @Cost = TRY_CONVERT(DECIMAL(9,2), @CostNormalized)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @TripID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_TripPlannerTrip] AS trip
+    WHERE trip.[TripID] = @TripID
+        AND trip.[Deleted] = 0
+)
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.InvalidTrip#]'
+ELSE IF @Position IS NULL OR @Position NOT BETWEEN 1 AND 99
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Position##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Position##]', N'')) <> @Position
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.InvalidPosition#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@PlaceName)), N'') IS NULL OR DATALENGTH(@PlaceName) > 240
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.RequiredPlaceName#]'
+ELSE IF @Nights IS NULL OR @Nights NOT BETWEEN 0 AND 60
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Nights##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Nights##]', N'')) <> @Nights
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.InvalidNights#]'
+ELSE IF @Cost IS NULL OR @Cost NOT BETWEEN 0.00 AND 9999999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Cost##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Cost##]', N',', N'.')) <> @Cost
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.InvalidCost#]'
+ELSE IF N'[##Field.Transport##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Train', N'Bus', N'Plane', N'Car')
+    OR DATALENGTH(N'[##Field.Transport##]') <> 2 * LEN(N'[##Field.Transport##]')
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.InvalidTransport#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

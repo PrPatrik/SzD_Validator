@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_AudioWorkshopSegmentList</DataDefinition>
+  <UniqueIDColumn>SegmentID</UniqueIDColumn>
+  <OutFilterColumn>SegmentID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">Position</By>
+    <By direction="Asc">SegmentID</By>
+  </Order>
+  <Columns>
+    <Column name="EpisodeTitle">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_EpisodeTitle#]</Caption>
+    </Column>
+    <Column name="RecordingDate">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_RecordingDate#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="Title">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_Title#]</Caption>
+    </Column>
+    <Column name="Position">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_Position#]</Caption>
+    </Column>
+    <Column name="SegmentTypeLabel">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_SegmentTypeLabel#]</Caption>
+    </Column>
+    <Column name="DurationSeconds">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_DurationSeconds#]</Caption>
+    </Column>
+    <Column name="SegmentID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="EpisodeID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="Title">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewSegment</Name>
+        <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.SegmentList_New#]</Caption>
+        <Screen>Screen_OEXP_AudioWorkshopSegmentEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_AudioWorkshopSegment</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>Title</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_AudioWorkshopSegmentEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

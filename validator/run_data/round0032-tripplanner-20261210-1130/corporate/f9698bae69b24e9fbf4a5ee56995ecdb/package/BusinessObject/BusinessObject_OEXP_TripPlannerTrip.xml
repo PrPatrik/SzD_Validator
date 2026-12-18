@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_TripPlanner_BusinessObject.Trip#]</Caption>
+  <Guid>403ae261-ca5f-4a10-acff-3ba70355b628</Guid>
+  <DataTable>OEXP_TripPlannerTrip</DataTable>
+  <UniqueIDColumn>TripID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="TripID" />
+    <Field name="TripName" />
+    <Field name="Budget" />
+    <Field name="BudgetInput" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_TripPlanner_BusinessObject.Trip_Invalid#]"><![CDATA[
+DECLARE @TripName NVARCHAR(MAX) = N'[##Field.TripName##]'
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.BudgetInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Budget DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Budget = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@TripName)), N'') IS NULL OR DATALENGTH(@TripName) > 240
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.RequiredTripName#]'
+ELSE IF @Budget IS NULL OR @Budget NOT BETWEEN 0.00 AND 9999999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Budget##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.Budget##]', N',', N'.')) <> @Budget
+    SET @Message = N'[#OEXP_TripPlanner_BusinessObject.InvalidBudget#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

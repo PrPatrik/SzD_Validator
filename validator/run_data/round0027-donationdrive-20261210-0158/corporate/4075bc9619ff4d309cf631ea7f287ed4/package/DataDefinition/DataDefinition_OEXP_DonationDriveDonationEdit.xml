@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_DonationDriveDonation] AS donation
+WHERE donation.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="DonationID">
+      <Definition><![CDATA[
+donation.[DonationID]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_DonationDriveDonation_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="DonorName">
+      <Definition><![CDATA[
+donation.[DonorName]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Amount">
+      <Definition><![CDATA[
+donation.[Amount]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="AmountInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), donation.[Amount]) AS [AmountInput]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Currency">
+      <Definition><![CDATA[
+donation.[Currency]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Purpose">
+      <Definition><![CDATA[
+donation.[Purpose]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="DonatedOn">
+      <Definition><![CDATA[
+donation.[DonatedOn]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="IsAnonymous">
+      <Definition><![CDATA[
+donation.[IsAnonymous]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="AmountHuf">
+      <Definition><![CDATA[
+donation.[AmountHuf]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+donation.[Created]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+donation.[CreatedByID]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+donation.[LastModified]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+donation.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+donation.[Deleted]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_DonationDriveDonation_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[donation.[DonationID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

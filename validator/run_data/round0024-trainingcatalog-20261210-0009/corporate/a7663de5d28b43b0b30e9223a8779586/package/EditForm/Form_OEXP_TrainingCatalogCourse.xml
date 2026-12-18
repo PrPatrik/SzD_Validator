@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_TrainingCatalog_EditForm.Course_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_TrainingCatalogCourse</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_TrainingCatalogCourseEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_Title">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only title -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Title##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Title</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_Title#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Title</Name>
+          <BindingName>Title</BindingName>
+          <MaxLength>150</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Level">
+      <Rules>
+        <!-- T-AC4/T-AC9: no default, three fixed codes via ComboDefinition -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Level##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Level</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_Level#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Level</Name>
+          <BindingName>Level</BindingName>
+          <ComboDefinition>Combo_OEXP_TrainingCatalogLevel</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Format">
+      <Rules>
+        <!-- T-AC5/T-AC10: no default, three fixed codes via ComboDefinition -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Format##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Format</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_Format#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Format</Name>
+          <BindingName>Format</BindingName>
+          <ComboDefinition>Combo_OEXP_TrainingCatalogFormat</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DurationMinutesInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.DurationMinutesInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_DurationMinutesInput</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_DurationMinutes#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DurationMinutesInput</Name>
+          <BindingName>DurationMinutesInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC7: digits only, 15..2400, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @DurationMinutes IS NULL OR @DurationMinutes NOT BETWEEN 15 AND 2400
+    THEN N'[#OEXP_TrainingCatalog_BusinessObject.InvalidDurationMinutes#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PriceInput">
+      <Rules>
+        <!-- T-AC8: '0' is a non-empty string, so Price=0.00 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PriceInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PriceInput</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_Price#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PriceInput</Name>
+          <BindingName>PriceInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Price DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Price = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Price IS NULL OR @Price NOT BETWEEN 0.00 AND 9999999.99
+    THEN N'[#OEXP_TrainingCatalog_BusinessObject.InvalidPrice#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_IsActive">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_IsActive</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_IsActive#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC2/T-AC11: bound straight to the field; BO Field.DefaultValue supplies
+               true on new records -->
+          <Type>CheckBox</Type>
+          <Name>CheckBox_IsActive</Name>
+          <BindingName>IsActive</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DurationMinutes">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DurationMinutes</Name>
+          <BindingName>DurationMinutes</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @DurationMinutes BETWEEN 15 AND 2400 THEN @DurationMinutes END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Price">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Price</Name>
+          <BindingName>Price</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PriceInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Price DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Price = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Price BETWEEN 0.00 AND 9999999.99 THEN @Price END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CourseID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CourseID</Name>
+          <BindingName>CourseID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_TrainingCatalog_EditForm.Course_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

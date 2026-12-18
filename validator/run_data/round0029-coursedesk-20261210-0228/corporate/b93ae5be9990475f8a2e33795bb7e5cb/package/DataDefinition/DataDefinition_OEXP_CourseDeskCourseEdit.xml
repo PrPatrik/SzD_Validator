@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_CourseDeskCourse] AS course
+WHERE course.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="CourseID">
+      <Definition><![CDATA[
+course.[CourseID]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_CourseDeskCourse_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="CourseName">
+      <Definition><![CDATA[
+course.[CourseName]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="CourseCode">
+      <Definition><![CDATA[
+course.[CourseCode]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="MaxParticipants">
+      <Definition><![CDATA[
+course.[MaxParticipants]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="MaxParticipantsInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), course.[MaxParticipants]) AS [MaxParticipantsInput]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+course.[Created]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+course.[CreatedByID]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+course.[LastModified]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+course.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+course.[Deleted]
+]]></Definition>
+      <IdColumn>CourseID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_CourseDeskCourse_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[course.[CourseID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

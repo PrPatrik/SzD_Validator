@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Available">[#OEXP_LibraryDesk_Enum.Available#]</Value>
+      <Value key="OnLoan">[#OEXP_LibraryDesk_Enum.OnLoan#]</Value>
+      <Value key="Lost">[#OEXP_LibraryDesk_Enum.Lost#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+<Caption>[#OEXP_BoardShelf_UI.Game#]</Caption>
+<Guid>d3643dd0-219a-4779-8eff-d7d87637a2f1</Guid>
+<DataTable>OEXP_BoardShelfGame</DataTable>
+<UniqueIDColumn>GameID</UniqueIDColumn>
+<FillAuditFields>true</FillAuditFields>
+<Fields>
+<Field name="GameID" />
+<Field name="Name" />
+<Field name="Category" />
+<Field name="MinPlayers" />
+<Field name="MinPlayersInput" />
+<Field name="MaxPlayers" />
+<Field name="MaxPlayersInput" />
+<Field name="DurationMinutes" />
+<Field name="DurationMinutesInput" />
+<Field name="Owned"><DefaultValue type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></DefaultValue></Field>
+<Field name="Notes" />
+<Field name="Created" />
+<Field name="CreatedByID" />
+<Field name="LastModified" />
+<Field name="LastModifiedByID" />
+</Fields>
+<Methods>
+<OnValidate type="SQL" return="string" default="[#OEXP_BoardShelf_Validation.InvalidGame#]"><![CDATA[
+DECLARE @MinPlayersRaw NVARCHAR(MAX) = N'[##Field.MinPlayersInput##]'
+DECLARE @MinPlayers INT
+IF DATALENGTH(@MinPlayersRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@MinPlayersRaw) = 2 * LEN(@MinPlayersRaw)
+    AND @MinPlayersRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MinPlayers = TRY_CONVERT(INT, @MinPlayersRaw)
+DECLARE @MaxPlayersRaw NVARCHAR(MAX) = N'[##Field.MaxPlayersInput##]'
+DECLARE @MaxPlayers INT
+IF DATALENGTH(@MaxPlayersRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@MaxPlayersRaw) = 2 * LEN(@MaxPlayersRaw)
+    AND @MaxPlayersRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MaxPlayers = TRY_CONVERT(INT, @MaxPlayersRaw)
+DECLARE @DurationMinutesRaw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@DurationMinutesRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@DurationMinutesRaw) = 2 * LEN(@DurationMinutesRaw)
+    AND @DurationMinutesRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @DurationMinutesRaw)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(N'[##Field.Name##]')), N'') IS NULL OR DATALENGTH(N'[##Field.Name##]') > 400
+    SET @Message = N'[#OEXP_BoardShelf_Validation.RequiredName#]'
+ELSE IF N'[##Field.Category##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Family', N'Strategy', N'Party')
+    OR DATALENGTH(N'[##Field.Category##]') <> 2 * LEN(N'[##Field.Category##]')
+    SET @Message = N'[#OEXP_BoardShelf_Validation.InvalidCategory#]'
+ELSE IF @MinPlayers IS NULL OR @MinPlayers NOT BETWEEN 1 AND 20
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.MinPlayers##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.MinPlayers##]', N'')) <> @MinPlayers
+    SET @Message = N'[#OEXP_BoardShelf_Validation.InvalidMinPlayers#]'
+ELSE IF @MaxPlayers IS NULL OR @MaxPlayers NOT BETWEEN 1 AND 20
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.MaxPlayers##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.MaxPlayers##]', N'')) <> @MaxPlayers
+    SET @Message = N'[#OEXP_BoardShelf_Validation.InvalidMaxPlayers#]'
+ELSE IF @DurationMinutes IS NULL OR @DurationMinutes NOT BETWEEN 1 AND 600
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationMinutes##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationMinutes##]', N'')) <> @DurationMinutes
+    SET @Message = N'[#OEXP_BoardShelf_Validation.InvalidDurationMinutes#]'
+ELSE IF @MinPlayers > @MaxPlayers SET @Message = N'[#OEXP_BoardShelf_Validation.InvalidPlayerRange#]'
+ELSE IF LOWER(N'[##Field.Owned##]') COLLATE Latin1_General_100_BIN2 NOT IN (N'false', N'true', N'0', N'1')
+    OR DATALENGTH(N'[##Field.Owned##]') <> 2 * LEN(N'[##Field.Owned##]')
+    SET @Message = N'[#OEXP_BoardShelf_Validation.InvalidOwned#]'
+SELECT @Message
+]]></OnValidate>
+</Methods>
+</BusinessObject>

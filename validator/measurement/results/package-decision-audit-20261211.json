@@ -1,0 +1,1619 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T17:55:38.707685+00:00",
+  "method": "Scope-bounded package decision audit with logical identification bounds.",
+  "positive_class": "At least one blocking defect within configured checks requires rejection.",
+  "metrics": {
+    "unit": "package",
+    "corpus": 30,
+    "decisions": {
+      "FAIL": 16,
+      "ERROR": 9,
+      "BLOCKED": 3,
+      "PASS": 2
+    },
+    "conclusive": 18,
+    "decision_coverage": 0.6,
+    "known": {
+      "tp": 13,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0
+    },
+    "unknown_positive": 3,
+    "unknown_negative": 2,
+    "bounds": {
+      "accuracy": {
+        "lower": 0.7222222222222222,
+        "upper": 1.0,
+        "undefined_possible": false
+      },
+      "precision": {
+        "lower": 0.8125,
+        "upper": 1.0,
+        "undefined_possible": false
+      },
+      "recall": {
+        "lower": 0.8666666666666667,
+        "upper": 1.0,
+        "undefined_possible": false
+      }
+    },
+    "rows": [
+      {
+        "round": 7,
+        "report_sha256": "08d4182c08bd486d7f41ced4bf9dd33a03dcdde6ea14281209c528deb3695e1b",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 8,
+        "report_sha256": "7d69e0f880a53f7dbf69daf048cbd506694344f95db1546b38df6a2f7c41e5d6",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "FAIL",
+        "classification": null
+      },
+      {
+        "round": 10,
+        "report_sha256": "35806d27d12dbe9525a331a7c1f960472050ff1be2f697583b7f48e1d7b8e68b",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 12,
+        "report_sha256": "52148a8a431bb37e3183d64cfe56b5958b0b3c137002a427df6ddfbef3b3e3df",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 13,
+        "report_sha256": "4f85b163de43756780aa87da56ecb1dd7979d4a379eaef253cc90421280ba490",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 14,
+        "report_sha256": "8b137506a62c0f3578883fe90832d6a0deb6cdf14627a7e316604ff2bad42635",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "BLOCKED",
+        "classification": null
+      },
+      {
+        "round": 15,
+        "report_sha256": "fc07d73951b7eaa2708520199fab80a089d7f8c4c333ac9945357db749d0d0cc",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 16,
+        "report_sha256": "0f3ee5d7ef79eea4d8a00b6f4a81fc0c540f17f0f7d18fde1a1e15a89835054f",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 17,
+        "report_sha256": "17b80be104d17386d42a6b73cb224b613a88e9cbd395827e83fb3170f7174e6e",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "PASS",
+        "classification": null
+      },
+      {
+        "round": 18,
+        "report_sha256": "c0159521df099d871ac01af3a28be192f779c1b72739c0c4c04f6d7ba78921fe",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "FAIL",
+        "classification": null
+      },
+      {
+        "round": 19,
+        "report_sha256": "9c01ac983c5160dec97e8a46611b919ccd3835ddde7b08ae97758cbdd378cf2e",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 20,
+        "report_sha256": "cd1bff9038785ee34dcbcbe11fd93f04246981ab817fe79a5213a0d530bf0d50",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 21,
+        "report_sha256": "46876a744bbb731fdb8e7571cc9359e8a427f2b549389f842a9598b5ead409d6",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 22,
+        "report_sha256": "401827d5a16bdb981b5068f275b2d282122a481fac9a54fbdbdf345b69698d7c",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 23,
+        "report_sha256": "7d25a261707dd1eab2ed2c7cc88908dfea0959f6072b35c7dc748cddae2729af",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 24,
+        "report_sha256": "83ee7d3362cbc95c109415b53fdfd945768a8732d0e4db5ee6580d892e4bdec9",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "FAIL",
+        "classification": null
+      },
+      {
+        "round": 25,
+        "report_sha256": "b3855ff90c86e1222a26e148a5bb5a839a93ea7a45666bc57386e2d683df732d",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "BLOCKED",
+        "classification": null
+      },
+      {
+        "round": 26,
+        "report_sha256": "bc0b531c206f4b013ea35ab3d3a3b7e727d0f7b9095d005a60b38c051a75ee15",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 27,
+        "report_sha256": "7a0cd7c7545a489796063036b91b14301f1e0cd861bb1884994e040e8747b918",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "PASS",
+        "classification": null
+      },
+      {
+        "round": 28,
+        "report_sha256": "d37c1ad10fb0b1fd2f5da6ebb9fe2701ed37773c3440a6b1889919a3808405e0",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "BLOCKED",
+        "classification": null
+      },
+      {
+        "round": 29,
+        "report_sha256": "11e8e8f9407ef1470088018ad2ea45a3c369b9905ace675f3f4be029fa412727",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 30,
+        "report_sha256": "8d847c01c18cb145d8b3b8c94fecfee826a37e899567d23b4c09c9e5691fe131",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 31,
+        "report_sha256": "489b09d2ff51c9acbf4257970efa6fb4db6469e305c0145625b9039380b3f328",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 32,
+        "report_sha256": "83aba571556d37ce79ee2bd697c9fb74fce6602bdfcc1c10f49249fd9f492959",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 33,
+        "report_sha256": "77aa77ec0e85f379a6df86ae49f4491b9488897212a807cc82549003e6ad4926",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 34,
+        "report_sha256": "623187655bf0805d75b965a28a4b3405da8432ec78ae72ce1b7911a3cb48366f",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 35,
+        "report_sha256": "60273985e502b95433c5e47cb8bb0f47981db982508195d1ea2fce62771b3ae3",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 36,
+        "report_sha256": "3fbe289fb90896ca02eff0fb3a612560a939cb91f6a53ddbe9879670dad12418",
+        "reviewed": true,
+        "expected_signal": true,
+        "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+        "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit.",
+        "status": "FAIL",
+        "classification": "tp"
+      },
+      {
+        "round": 37,
+        "report_sha256": "ce236d0899ac6c8ff06d65954e1b019d2e66c50a0e091abbcfc33118882f8f70",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "ERROR",
+        "classification": null
+      },
+      {
+        "round": 38,
+        "report_sha256": "4d2ac3dcba62fc5128dceebde0b8708a5292860069246783cf116900a321ee5e",
+        "reviewed": false,
+        "expected_signal": null,
+        "reference": null,
+        "justification": null,
+        "status": "ERROR",
+        "classification": null
+      }
+    ],
+    "interpretation": "Logical identification bounds on conclusive original decisions, not confidence intervals.",
+    "population_accuracy_established": false
+  },
+  "reference_labels": [
+    {
+      "round": 7,
+      "report_sha256": "08d4182c08bd486d7f41ced4bf9dd33a03dcdde6ea14281209c528deb3695e1b",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 8,
+      "report_sha256": "7d69e0f880a53f7dbf69daf048cbd506694344f95db1546b38df6a2f7c41e5d6",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 10,
+      "report_sha256": "35806d27d12dbe9525a331a7c1f960472050ff1be2f697583b7f48e1d7b8e68b",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 12,
+      "report_sha256": "52148a8a431bb37e3183d64cfe56b5958b0b3c137002a427df6ddfbef3b3e3df",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 13,
+      "report_sha256": "4f85b163de43756780aa87da56ecb1dd7979d4a379eaef253cc90421280ba490",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 14,
+      "report_sha256": "8b137506a62c0f3578883fe90832d6a0deb6cdf14627a7e316604ff2bad42635",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 15,
+      "report_sha256": "fc07d73951b7eaa2708520199fab80a089d7f8c4c333ac9945357db749d0d0cc",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 16,
+      "report_sha256": "0f3ee5d7ef79eea4d8a00b6f4a81fc0c540f17f0f7d18fde1a1e15a89835054f",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 17,
+      "report_sha256": "17b80be104d17386d42a6b73cb224b613a88e9cbd395827e83fb3170f7174e6e",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 18,
+      "report_sha256": "c0159521df099d871ac01af3a28be192f779c1b72739c0c4c04f6d7ba78921fe",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 19,
+      "report_sha256": "9c01ac983c5160dec97e8a46611b919ccd3835ddde7b08ae97758cbdd378cf2e",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 20,
+      "report_sha256": "cd1bff9038785ee34dcbcbe11fd93f04246981ab817fe79a5213a0d530bf0d50",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 21,
+      "report_sha256": "46876a744bbb731fdb8e7571cc9359e8a427f2b549389f842a9598b5ead409d6",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 22,
+      "report_sha256": "401827d5a16bdb981b5068f275b2d282122a481fac9a54fbdbdf345b69698d7c",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 23,
+      "report_sha256": "7d25a261707dd1eab2ed2c7cc88908dfea0959f6072b35c7dc748cddae2729af",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 24,
+      "report_sha256": "83ee7d3362cbc95c109415b53fdfd945768a8732d0e4db5ee6580d892e4bdec9",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 25,
+      "report_sha256": "b3855ff90c86e1222a26e148a5bb5a839a93ea7a45666bc57386e2d683df732d",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 26,
+      "report_sha256": "bc0b531c206f4b013ea35ab3d3a3b7e727d0f7b9095d005a60b38c051a75ee15",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 27,
+      "report_sha256": "7a0cd7c7545a489796063036b91b14301f1e0cd861bb1884994e040e8747b918",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 28,
+      "report_sha256": "d37c1ad10fb0b1fd2f5da6ebb9fe2701ed37773c3440a6b1889919a3808405e0",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 29,
+      "report_sha256": "11e8e8f9407ef1470088018ad2ea45a3c369b9905ace675f3f4be029fa412727",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 30,
+      "report_sha256": "8d847c01c18cb145d8b3b8c94fecfee826a37e899567d23b4c09c9e5691fe131",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 31,
+      "report_sha256": "489b09d2ff51c9acbf4257970efa6fb4db6469e305c0145625b9039380b3f328",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 32,
+      "report_sha256": "83aba571556d37ce79ee2bd697c9fb74fce6602bdfcc1c10f49249fd9f492959",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 33,
+      "report_sha256": "77aa77ec0e85f379a6df86ae49f4491b9488897212a807cc82549003e6ad4926",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 34,
+      "report_sha256": "623187655bf0805d75b965a28a4b3405da8432ec78ae72ce1b7911a3cb48366f",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 35,
+      "report_sha256": "60273985e502b95433c5e47cb8bb0f47981db982508195d1ea2fce62771b3ae3",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 36,
+      "report_sha256": "3fbe289fb90896ca02eff0fb3a612560a939cb91f6a53ddbe9879670dad12418",
+      "reviewed": true,
+      "expected_signal": true,
+      "reference": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+      "justification": "At least one in-scope blocking reason is corroborated by the saved-evidence audit."
+    },
+    {
+      "round": 37,
+      "report_sha256": "ce236d0899ac6c8ff06d65954e1b019d2e66c50a0e091abbcfc33118882f8f70",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    },
+    {
+      "round": 38,
+      "report_sha256": "4d2ac3dcba62fc5128dceebde0b8708a5292860069246783cf116900a321ee5e",
+      "reviewed": false,
+      "expected_signal": null,
+      "reference": null,
+      "justification": null
+    }
+  ],
+  "original_inputs": [
+    {
+      "round": 7,
+      "timestamp": "202612010001",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round7-gamestore-20261201-0001.md",
+      "report_sha256": "08d4182c08bd486d7f41ced4bf9dd33a03dcdde6ea14281209c528deb3695e1b",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round7-gamestore-20261201-0001\\validation-results.json",
+      "evidence_sha256": "dc8e4b87786ba166e0da5c353526ed83835fe5e14fc46eaed44ed05be4642154",
+      "runtime": null,
+      "runtime_sha256": null,
+      "package": "C:\\Oriana\\tesztadatok\\round7-gamestore",
+      "recorded_package_hash": "c5cf069857af1da9bd568d6c0f4640c4b79670cbd284c38f0cc84d7eb7fb3d0b",
+      "current_package_hash": "c5cf069857af1da9bd568d6c0f4640c4b79670cbd284c38f0cc84d7eb7fb3d0b",
+      "package_matches_original": true
+    },
+    {
+      "round": 8,
+      "timestamp": "202612020130",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round8-assethive-20261202-0130.md",
+      "report_sha256": "7d69e0f880a53f7dbf69daf048cbd506694344f95db1546b38df6a2f7c41e5d6",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\validation-results.json",
+      "evidence_sha256": "32456c33c461bb6287e09d85dd639a9b460a93c0bcf93b8a1f8ff81e73afb612",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\report.json",
+      "runtime_sha256": "a414689821973c3220dd7429ea61f5f954a3d9f5bc9f9077bb24ec8ba1c72637",
+      "package": "C:\\Oriana\\tesztadatok\\round8-assethive",
+      "recorded_package_hash": "fb782810fd8c487431a5e50463fdd1e527dee598c520190fb7f3a66dbf868242",
+      "current_package_hash": "fb782810fd8c487431a5e50463fdd1e527dee598c520190fb7f3a66dbf868242",
+      "package_matches_original": true
+    },
+    {
+      "round": 10,
+      "timestamp": "202612011205",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round10-timertacking-20261201-1205.md",
+      "report_sha256": "35806d27d12dbe9525a331a7c1f960472050ff1be2f697583b7f48e1d7b8e68b",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round10-timertacking-20261201-1205\\validation-results.json",
+      "evidence_sha256": "6e123dae4795ee0948a11bc2509299ec32391062eb4715abfce381c449f1286c",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round10-timertacking-20261201-1205\\runtime\\4c410a6281d6464883b705c7eb084b86\\report.json",
+      "runtime_sha256": "2ede3b3ca9b3a43d7b8b2deca6d6db9edeaeede1e3ad5aca917418624906f23d",
+      "package": "C:\\Oriana\\tesztadatok\\round10-timertacking",
+      "recorded_package_hash": "063dda37d6aca0e581d57da572f332337bc859a89130bd29f1511c33960ccc8b",
+      "current_package_hash": "063dda37d6aca0e581d57da572f332337bc859a89130bd29f1511c33960ccc8b",
+      "package_matches_original": true
+    },
+    {
+      "round": 12,
+      "timestamp": "202612010002",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round12-feedbackdesk-20261201-0002.md",
+      "report_sha256": "52148a8a431bb37e3183d64cfe56b5958b0b3c137002a427df6ddfbef3b3e3df",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round12-feedbackdesk-20261201-0002\\validation-results.json",
+      "evidence_sha256": "cedb76665dee239e740ce270adebf957cb51ecddd659767883fe53e7ee6ef50e",
+      "runtime": null,
+      "runtime_sha256": null,
+      "package": "C:\\Oriana\\tesztadatok\\round12-feedbackdesk",
+      "recorded_package_hash": "0bf66c66d69033a9f057c353ceffaef1ec0203f210488351ec42f28380fe5613",
+      "current_package_hash": "0bf66c66d69033a9f057c353ceffaef1ec0203f210488351ec42f28380fe5613",
+      "package_matches_original": true
+    },
+    {
+      "round": 13,
+      "timestamp": "202612011113",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round13-recipebox-20261201-1113.md",
+      "report_sha256": "4f85b163de43756780aa87da56ecb1dd7979d4a379eaef253cc90421280ba490",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round13-recipebox-20261201-1113\\validation-results.json",
+      "evidence_sha256": "3b187ab74c13cdfa15f0d1c6ca81381d7a160fb1a58211eef912d905ae34c68b",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round13-recipebox-20261201-1113\\runtime\\1bbddc94e26548d9b7d83e17fd100251\\report.json",
+      "runtime_sha256": "4cd51d1713baf77a309f71708ac25f0123d1d968e0433d9e669f94e5f51b61a8",
+      "package": "C:\\Oriana\\tesztadatok\\round13-recipebox",
+      "recorded_package_hash": "6dba39a02db926758e22265d050025733f1be6014556235840ba0f5abd66d981",
+      "current_package_hash": "6dba39a02db926758e22265d050025733f1be6014556235840ba0f5abd66d981",
+      "package_matches_original": true
+    },
+    {
+      "round": 14,
+      "timestamp": "202612011132",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round14-workshoplog-20261201-1132.md",
+      "report_sha256": "8b137506a62c0f3578883fe90832d6a0deb6cdf14627a7e316604ff2bad42635",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round14-workshoplog-20261201-1132\\validation-results.json",
+      "evidence_sha256": "4746ec062dae560e3257091e1ea53071c2de33e94668e5a4fcc69bb5ea50db0a",
+      "runtime": null,
+      "runtime_sha256": null,
+      "package": "C:\\Oriana\\tesztadatok\\round14-workshoplog",
+      "recorded_package_hash": "1665bfbc733218d3b636915fbe1f9dab2e8c5d0d76fb6d1d24f12229dbc57692",
+      "current_package_hash": "1665bfbc733218d3b636915fbe1f9dab2e8c5d0d76fb6d1d24f12229dbc57692",
+      "package_matches_original": true
+    },
+    {
+      "round": 15,
+      "timestamp": "202612081321",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round15-expensenote-20261208-1321.md",
+      "report_sha256": "fc07d73951b7eaa2708520199fab80a089d7f8c4c333ac9945357db749d0d0cc",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\validation-results.json",
+      "evidence_sha256": "1d5fdbb8ad34b32d919291f0bd299a76f36c0a3c54a3ad53bab69a67b34746e3",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\report.json",
+      "runtime_sha256": "ecb2d6fb90e4be312f92c1cc34720cc0db7781074787715fb7e8673381d78305",
+      "package": "C:\\Oriana\\tesztadatok\\round15-expensenote",
+      "recorded_package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "current_package_hash": "e247f9d44b41f88200132a0135043f4dfd2459b12046e296ba6ae7d89464bd51",
+      "package_matches_original": true
+    },
+    {
+      "round": 16,
+      "timestamp": "202612011118",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round16-plantjournal-20261201-1118.md",
+      "report_sha256": "0f3ee5d7ef79eea4d8a00b6f4a81fc0c540f17f0f7d18fde1a1e15a89835054f",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round16-plantjournal-20261201-1118\\validation-results.json",
+      "evidence_sha256": "709c1d1183b9666eaf0ceae1a4d551baebb409c84152fb01636ea46ccd267c4b",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round16-plantjournal-20261201-1118\\runtime\\2a2edbae654642ecaede4014e1d8492d\\report.json",
+      "runtime_sha256": "b7223fdabab01f0027ef38cbe980177724b61e6074949cecd655f9d09484d03c",
+      "package": "C:\\Oriana\\tesztadatok\\round16-plantjournal",
+      "recorded_package_hash": "0205c39b3afaa2e5f650dcccbc28ecd9b5c83d231f686b6f01d532f4ba2a9968",
+      "current_package_hash": "0205c39b3afaa2e5f650dcccbc28ecd9b5c83d231f686b6f01d532f4ba2a9968",
+      "package_matches_original": true
+    },
+    {
+      "round": 17,
+      "timestamp": "202611302302",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round17-boardshelf-20261130-2302.md",
+      "report_sha256": "17b80be104d17386d42a6b73cb224b613a88e9cbd395827e83fb3170f7174e6e",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\validation-results.json",
+      "evidence_sha256": "e3c6f382d05e659fcccbb8c4d3a197ed13ce798ebbbe5825e9a2e519d0c7fcd2",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\runtime\\c6048f59a1a540a1b336f1854e5c596a\\report.json",
+      "runtime_sha256": "00b153b34e3381dc8864d4c05a2132b40c8c94d329a50dce5deb34bb723b8fc8",
+      "package": "C:\\Oriana\\tesztadatok\\round17-boardshelf",
+      "recorded_package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "current_package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "package_matches_original": true
+    },
+    {
+      "round": 18,
+      "timestamp": "202612081520",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0018-audioworkshop-20261208-1520.md",
+      "report_sha256": "c0159521df099d871ac01af3a28be192f779c1b72739c0c4c04f6d7ba78921fe",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\validation-results.json",
+      "evidence_sha256": "36234abfb3a46d762fd103ab9a085b8a42ec3fd9770285e7f4a31c3dbd42a6d3",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\report.json",
+      "runtime_sha256": "539d7301e30e25de195c3a8dd493305c2ba610191b26ca246f8ce95df39278ad",
+      "package": "C:\\Oriana\\tesztadatok\\round0018-audioworkshop",
+      "recorded_package_hash": "f16665a5c90c55e4a17423b597fcd19a35150b1f218578415eb5d8fc302afeec",
+      "current_package_hash": "f16665a5c90c55e4a17423b597fcd19a35150b1f218578415eb5d8fc302afeec",
+      "package_matches_original": true
+    },
+    {
+      "round": 19,
+      "timestamp": "202612092245",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0019-parcelpoint-20261209-2245.md",
+      "report_sha256": "9c01ac983c5160dec97e8a46611b919ccd3835ddde7b08ae97758cbdd378cf2e",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0019-parcelpoint-20261209-2245\\validation-results.json",
+      "evidence_sha256": "ad1e12f61dfb2208a86d27df935f72902dcabd150de2259d048af92800d0ab24",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0019-parcelpoint-20261209-2245\\runtime\\d80716c726044e4cb34a8db51ee045b9\\report.json",
+      "runtime_sha256": "0a7ecec92eb21401bfcfa78c924312e5dba7144125f4ba2bf1e7d393dbff6d32",
+      "package": "C:\\Oriana\\tesztadatok\\round0019-parcelpoint",
+      "recorded_package_hash": "54a9a08c496456cead4d6de0dd240f27baed59df402671abfdc3332cf5987b1f",
+      "current_package_hash": "54a9a08c496456cead4d6de0dd240f27baed59df402671abfdc3332cf5987b1f",
+      "package_matches_original": true
+    },
+    {
+      "round": 20,
+      "timestamp": "202612092300",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0020-parkingspot-20261209-2300.md",
+      "report_sha256": "cd1bff9038785ee34dcbcbe11fd93f04246981ab817fe79a5213a0d530bf0d50",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0020-parkingspot-20261209-2300\\validation-results.json",
+      "evidence_sha256": "8f36c55843f1d558cffd2e0f4357813e2e015b42ec0916f53959d5179e7b02a8",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0020-parkingspot-20261209-2300\\runtime\\416e55bce300470ea3b3b2b1bd6f6b72\\report.json",
+      "runtime_sha256": "4044ba865ecce8cadfa1489b581aed510b50c41518990c6083ae76d04e3c4d03",
+      "package": "C:\\Oriana\\tesztadatok\\round0020-parkingspot",
+      "recorded_package_hash": "4bd1b10b41f41558e2ccbfe857758a79af897e735b3bcbca3fbebafd06483832",
+      "current_package_hash": "4bd1b10b41f41558e2ccbfe857758a79af897e735b3bcbca3fbebafd06483832",
+      "package_matches_original": true
+    },
+    {
+      "round": 21,
+      "timestamp": "202612092311",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0021-passlog-20261209-2311.md",
+      "report_sha256": "46876a744bbb731fdb8e7571cc9359e8a427f2b549389f842a9598b5ead409d6",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\validation-results.json",
+      "evidence_sha256": "1a20c0868bf50d52f0948b98e1912d041ab2db8455315d242bd05e231c19b70d",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\report.json",
+      "runtime_sha256": "3e072debcc2b6f530e61abef2110edbeaa5035ebcde41c59d13725c135c35100",
+      "package": "C:\\Oriana\\tesztadatok\\round0021-passlog",
+      "recorded_package_hash": "e08303de316b05ce6a4c1961ba039d5390658f723e81c182dc3bc4bf1603b2fa",
+      "current_package_hash": "e08303de316b05ce6a4c1961ba039d5390658f723e81c182dc3bc4bf1603b2fa",
+      "package_matches_original": true
+    },
+    {
+      "round": 22,
+      "timestamp": "202612092317",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0022-fuellog-20261209-2317.md",
+      "report_sha256": "401827d5a16bdb981b5068f275b2d282122a481fac9a54fbdbdf345b69698d7c",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0022-fuellog-20261209-2317\\validation-results.json",
+      "evidence_sha256": "af946b9fa8c6c909da9ab6fb5576e31c9b7a44933efc45cfc537df41d1c43574",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0022-fuellog-20261209-2317\\runtime\\34ba4a6fa0e94199a703be2ef96efcab\\report.json",
+      "runtime_sha256": "537f1de797d60a8a337c5caf3388c87dbfd3c8b75cc37ef0cf5a8f02d29ce018",
+      "package": "C:\\Oriana\\tesztadatok\\round0022-fuellog",
+      "recorded_package_hash": "dd2d64fc7ec121aa62e07a6c7885f249650100c0b0a879c1eab469140c809fa8",
+      "current_package_hash": "dd2d64fc7ec121aa62e07a6c7885f249650100c0b0a879c1eab469140c809fa8",
+      "package_matches_original": true
+    },
+    {
+      "round": 23,
+      "timestamp": "202612092331",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0023-meterreading-20261209-2331.md",
+      "report_sha256": "7d25a261707dd1eab2ed2c7cc88908dfea0959f6072b35c7dc748cddae2729af",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0023-meterreading-20261209-2331\\validation-results.json",
+      "evidence_sha256": "91217cbe4e4044317fec3e88eacca4856c64a7fba586af35e2647cbd04e73279",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0023-meterreading-20261209-2331\\runtime\\063c97d45dc94134834f9caf354831d6\\report.json",
+      "runtime_sha256": "9484d87d354c6ddba2f5a3660b517c5e52349ed42fa27455141c72bfbc110275",
+      "package": "C:\\Oriana\\tesztadatok\\round0023-meterreading",
+      "recorded_package_hash": "f58fae46363e95d61b861b7ba52274c1928651584bacaf1112895094503ea275",
+      "current_package_hash": "f58fae46363e95d61b861b7ba52274c1928651584bacaf1112895094503ea275",
+      "package_matches_original": true
+    },
+    {
+      "round": 24,
+      "timestamp": "202612100009",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0024-trainingcatalog-20261210-0009.md",
+      "report_sha256": "83ee7d3362cbc95c109415b53fdfd945768a8732d0e4db5ee6580d892e4bdec9",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0024-trainingcatalog-20261210-0009\\validation-results.json",
+      "evidence_sha256": "492f439043b2280535b000fd4b6fc0c839084948eeed5cbc6ef4b4fb2b8813b9",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0024-trainingcatalog-20261210-0009\\runtime\\136654751a9e487389859efa21b532d8\\report.json",
+      "runtime_sha256": "6200dad6377ddb34838e101c14437f53807ad86cd072b05cb492f62242bac195",
+      "package": "C:\\Oriana\\tesztadatok\\round0024-trainingcatalog",
+      "recorded_package_hash": "9887fb5486352f6c8f8b9db7ced3bea6187b8b71d3a9691aab06a52073d828aa",
+      "current_package_hash": "9887fb5486352f6c8f8b9db7ced3bea6187b8b71d3a9691aab06a52073d828aa",
+      "package_matches_original": true
+    },
+    {
+      "round": 25,
+      "timestamp": "202612100134",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0025-warrantyclaim-20261210-0134.md",
+      "report_sha256": "b3855ff90c86e1222a26e148a5bb5a839a93ea7a45666bc57386e2d683df732d",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0025-warrantyclaim-20261210-0134\\validation-results.json",
+      "evidence_sha256": "cee936c59e8eab0f39255ef5c5ddb72c3701b5a63a40641ff15b6b1f94c987ed",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0025-warrantyclaim-20261210-0134\\runtime\\a72c578ee6c34503a7a036260bca8675\\report.json",
+      "runtime_sha256": "d2dab889a4f6630193413b890d7d74c3ed07737990bba3fa8e1c78b59eccae58",
+      "package": "C:\\Oriana\\tesztadatok\\round0025-warrantyclaim",
+      "recorded_package_hash": "f0c70c2b40c69c60afd532d97cbe63659330d8c899b7529246bbfaacb78c3e79",
+      "current_package_hash": "f0c70c2b40c69c60afd532d97cbe63659330d8c899b7529246bbfaacb78c3e79",
+      "package_matches_original": true
+    },
+    {
+      "round": 26,
+      "timestamp": "202612100925",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0026-roomplanner-20261210-0925.md",
+      "report_sha256": "bc0b531c206f4b013ea35ab3d3a3b7e727d0f7b9095d005a60b38c051a75ee15",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0026-roomplanner-20261210-0925\\validation-results.json",
+      "evidence_sha256": "aed085d7516461a86ff075afb1ead75d4592d460bc9de19214e490deb69c0d77",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0026-roomplanner-20261210-0925\\runtime\\242347e5f88344a5b3c87e3a673b4d59\\report.json",
+      "runtime_sha256": "c97ab640a09923fa27e7bb7ee5f5662c5ccea6798e1de27e54dfb054cf1f34da",
+      "package": "C:\\Oriana\\tesztadatok\\round0026-roomplanner",
+      "recorded_package_hash": "223bfb54dc08c4535e3e2621d7d26b3d7743681eec1aeaec7aee5710a46746cd",
+      "current_package_hash": "223bfb54dc08c4535e3e2621d7d26b3d7743681eec1aeaec7aee5710a46746cd",
+      "package_matches_original": true
+    },
+    {
+      "round": 27,
+      "timestamp": "202612100158",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0027-donationdrive-20261210-0158.md",
+      "report_sha256": "7a0cd7c7545a489796063036b91b14301f1e0cd861bb1884994e040e8747b918",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0027-donationdrive-20261210-0158\\validation-results.json",
+      "evidence_sha256": "dc2ab50fdb0b729a02b2ad38b61dd1529fc357958e62bdc8dcaf5b689d6b7986",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0027-donationdrive-20261210-0158\\runtime\\17f60c5a7177400ba3e36641346780da\\report.json",
+      "runtime_sha256": "81b5182d6a91f255ca1df7e2cb7e1e1ad08b97211a9858ae219afab12353d4ab",
+      "package": "C:\\Oriana\\tesztadatok\\round0027-donationdrive",
+      "recorded_package_hash": "2323b678988eecdadf52de61dfba7cda2ad16b16181d6bba778fb0a4cb038b5c",
+      "current_package_hash": "2323b678988eecdadf52de61dfba7cda2ad16b16181d6bba778fb0a4cb038b5c",
+      "package_matches_original": true
+    },
+    {
+      "round": 28,
+      "timestamp": "202612100212",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0028-supplierbook-20261210-0212.md",
+      "report_sha256": "d37c1ad10fb0b1fd2f5da6ebb9fe2701ed37773c3440a6b1889919a3808405e0",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0028-supplierbook-20261210-0212\\validation-results.json",
+      "evidence_sha256": "e241869eee2d4152f5bc485e63adb4b4feb199345f5f357819eabdaf0e79b2de",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0028-supplierbook-20261210-0212\\runtime\\5d2063a4f84c4431a547b0ea14b9c552\\report.json",
+      "runtime_sha256": "846b5e14d17f6e76f278f1d2d9115b9373e9bf4147fe2da88d85070b520a256e",
+      "package": "C:\\Oriana\\tesztadatok\\round0028-supplierbook",
+      "recorded_package_hash": "da90f51ce7d0262ff18b2b083b4fbcabcf3e8cb1ae87b2772e5694d614e114f8",
+      "current_package_hash": "da90f51ce7d0262ff18b2b083b4fbcabcf3e8cb1ae87b2772e5694d614e114f8",
+      "package_matches_original": true
+    },
+    {
+      "round": 29,
+      "timestamp": "202612100228",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0029-coursedesk-20261210-0228.md",
+      "report_sha256": "11e8e8f9407ef1470088018ad2ea45a3c369b9905ace675f3f4be029fa412727",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\validation-results.json",
+      "evidence_sha256": "3445797b452d94192f93ac89d66bb2d7c1ab0b3464fd3ad698bce4b63cd02120",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\report.json",
+      "runtime_sha256": "185ca24f53ed20d5d72b4259d911aeff4b7fe4b530cc2a7f4d6a21e0fff55e66",
+      "package": "C:\\Oriana\\tesztadatok\\round0029-coursedesk",
+      "recorded_package_hash": "746a9ee0266b75c3834037a3ba72d9616d0b2e99498aba1007829ceddd7f0b71",
+      "current_package_hash": "746a9ee0266b75c3834037a3ba72d9616d0b2e99498aba1007829ceddd7f0b71",
+      "package_matches_original": true
+    },
+    {
+      "round": 30,
+      "timestamp": "202612100939",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0030-orderpad-20261210-0939.md",
+      "report_sha256": "8d847c01c18cb145d8b3b8c94fecfee826a37e899567d23b4c09c9e5691fe131",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0030-orderpad-20261210-0939\\validation-results.json",
+      "evidence_sha256": "b769f391620482b491f45ba49f354b82adcf3c26d7c4fa9d6eb1fce5f21265ae",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0030-orderpad-20261210-0939\\runtime\\d2768689f3cc44b69acac23dd2e62d4c\\report.json",
+      "runtime_sha256": "539a845f11403b0721dbf83158e65717e3d6f292dc57892d1eea8c33198f00b9",
+      "package": "C:\\Oriana\\tesztadatok\\round0030-orderpad",
+      "recorded_package_hash": "f8b8bb51208713895516d26a6877582afc200fd7ba23e367863376058f9b17d3",
+      "current_package_hash": "f8b8bb51208713895516d26a6877582afc200fd7ba23e367863376058f9b17d3",
+      "package_matches_original": true
+    },
+    {
+      "round": 31,
+      "timestamp": "202612101056",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0031-timesheet-20261210-1056.md",
+      "report_sha256": "489b09d2ff51c9acbf4257970efa6fb4db6469e305c0145625b9039380b3f328",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0031-timesheet-20261210-1056\\validation-results.json",
+      "evidence_sha256": "db425ced7afe854f06111b1249a06f5d2c52b93f5ff11bf3caf8b6e4c14edd96",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0031-timesheet-20261210-1056\\runtime\\288d11b0c92e48e3845e9c586d93bd86\\report.json",
+      "runtime_sha256": "a78129c28e37a4f4bda96aa5815a2813da71ada9bcb76234b328c5b670c71a3f",
+      "package": "C:\\Oriana\\tesztadatok\\round0031-timesheet",
+      "recorded_package_hash": "0f07950d483e6062b1e2e4c423b5226d1aa7b7e2a112fb11e1937b1d8441e129",
+      "current_package_hash": "0f07950d483e6062b1e2e4c423b5226d1aa7b7e2a112fb11e1937b1d8441e129",
+      "package_matches_original": true
+    },
+    {
+      "round": 32,
+      "timestamp": "202612101130",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0032-tripplanner-20261210-1130.md",
+      "report_sha256": "83aba571556d37ce79ee2bd697c9fb74fce6602bdfcc1c10f49249fd9f492959",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0032-tripplanner-20261210-1130\\validation-results.json",
+      "evidence_sha256": "50fe7cd60baea33a7374be0cc0276c1d02e09d8588da189d72c90fbd1b58593a",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0032-tripplanner-20261210-1130\\runtime\\5604e26c7edc4aebbefe849fab38730c\\report.json",
+      "runtime_sha256": "b5c7123de1d9146a8dbf6f53b750e52cb757b56a5c3ac66a5439a1887e94b336",
+      "package": "C:\\Oriana\\tesztadatok\\round0032-tripplanner",
+      "recorded_package_hash": "0f37553f0c967ccb1498be57874db0297f657dacfe764fc6f6894ff1eb4b118a",
+      "current_package_hash": "0f37553f0c967ccb1498be57874db0297f657dacfe764fc6f6894ff1eb4b118a",
+      "package_matches_original": true
+    },
+    {
+      "round": 33,
+      "timestamp": "202612101158",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0033-servicebook-20261210-1158.md",
+      "report_sha256": "77aa77ec0e85f379a6df86ae49f4491b9488897212a807cc82549003e6ad4926",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0033-servicebook-20261210-1158\\validation-results.json",
+      "evidence_sha256": "c4542f6d3edeb8830eee7d9ddb25fd77ef660230741825f777e05a3f0e9c78f0",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0033-servicebook-20261210-1158\\runtime\\90471a33b8f44064a36fc2f1bfb4be0b\\report.json",
+      "runtime_sha256": "0e176ab3070d8819ef70bfaad9f0aa719b2377ca72aacd121728edb59dc58b06",
+      "package": "C:\\Oriana\\tesztadatok\\round0033-servicebook",
+      "recorded_package_hash": "2cc7816ebc81dfd47617d2adaa963a1871e7f80e3a3dd2b85494f1ae44e69510",
+      "current_package_hash": "2cc7816ebc81dfd47617d2adaa963a1871e7f80e3a3dd2b85494f1ae44e69510",
+      "package_matches_original": true
+    },
+    {
+      "round": 34,
+      "timestamp": "202612101215",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0034-librarydesk-20261210-1215.md",
+      "report_sha256": "623187655bf0805d75b965a28a4b3405da8432ec78ae72ce1b7911a3cb48366f",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0034-librarydesk-20261210-1215\\validation-results.json",
+      "evidence_sha256": "0df4ccb7611ef6ed456351d35ec4ef765b1eb3e389afbea21c95933d5346d59a",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0034-librarydesk-20261210-1215\\runtime\\02bbf693588a4c3c9f5aa77b57ba436a\\report.json",
+      "runtime_sha256": "461fccd99c49c9515f2cc2314798cc1d0f61d498fe8c9aa177c68bb5b83e0e41",
+      "package": "C:\\Oriana\\tesztadatok\\round0034-librarydesk",
+      "recorded_package_hash": "20dd9ce38f4d516acceda9698be89474165fff488266728a3e38628885c9652e",
+      "current_package_hash": "20dd9ce38f4d516acceda9698be89474165fff488266728a3e38628885c9652e",
+      "package_matches_original": true
+    },
+    {
+      "round": 35,
+      "timestamp": "202612101237",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0035-stockguard-20261210-1237.md",
+      "report_sha256": "60273985e502b95433c5e47cb8bb0f47981db982508195d1ea2fce62771b3ae3",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\validation-results.json",
+      "evidence_sha256": "bdc288f1d583f1cdeda01511a717f0413ef9e789f9de925665f02a0302c9078b",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\report.json",
+      "runtime_sha256": "0f0029fab4f0f0cc958c283182bad834189e72d47c3a09a1485f739e749a99bb",
+      "package": "C:\\Oriana\\tesztadatok\\round0035-stockguard",
+      "recorded_package_hash": "c0a22297e9cc33ad4d2a29e6689f6b9ce99f4d031c0b7e909fe6764d1b5ff690",
+      "current_package_hash": "c0a22297e9cc33ad4d2a29e6689f6b9ce99f4d031c0b7e909fe6764d1b5ff690",
+      "package_matches_original": true
+    },
+    {
+      "round": 36,
+      "timestamp": "202612101256",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0036-seatplan-20261210-1256.md",
+      "report_sha256": "3fbe289fb90896ca02eff0fb3a612560a939cb91f6a53ddbe9879670dad12418",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0036-seatplan-20261210-1256\\validation-results.json",
+      "evidence_sha256": "495779152fdfcd733e0d5c185cf1702c0fb29a9c87681e13fc3362a45d6dce79",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0036-seatplan-20261210-1256\\runtime\\337161518af2410da7b8986f148ac6dd\\report.json",
+      "runtime_sha256": "cb981775ef5320721d4145b80b079af2d5152790c05c387da9b38fc2d4ac7354",
+      "package": "C:\\Oriana\\tesztadatok\\round0036-seatplan",
+      "recorded_package_hash": "416bd7cb20ccadf5fa77710c1681a03266b9095599f82760d1fef41de15fac8a",
+      "current_package_hash": "416bd7cb20ccadf5fa77710c1681a03266b9095599f82760d1fef41de15fac8a",
+      "package_matches_original": true
+    },
+    {
+      "round": 37,
+      "timestamp": "202612101307",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0037-leaveflow-20261210-1307.md",
+      "report_sha256": "ce236d0899ac6c8ff06d65954e1b019d2e66c50a0e091abbcfc33118882f8f70",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0037-leaveflow-20261210-1307\\validation-results.json",
+      "evidence_sha256": "f5fe9b85e058c03cfc748d971c88ee9a0e7b9e39c720cc92ae5748a8d29c2d79",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0037-leaveflow-20261210-1307\\runtime\\34b5019d1d5b42c48d9c33d82386befe\\report.json",
+      "runtime_sha256": "d4e82d65bf0de07dca62b1bdff5ddef0484519dce4aff068594d3bc30b286935",
+      "package": "C:\\Oriana\\tesztadatok\\round0037-leaveflow",
+      "recorded_package_hash": "e0a4f4505935678c77d167633dd76af60bd8e742de9cf114122bd99f63f91cce",
+      "current_package_hash": "e0a4f4505935678c77d167633dd76af60bd8e742de9cf114122bd99f63f91cce",
+      "package_matches_original": true
+    },
+    {
+      "round": 38,
+      "timestamp": "202612101318",
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\round0038-purchaseapproval-20261210-1318.md",
+      "report_sha256": "4d2ac3dcba62fc5128dceebde0b8708a5292860069246783cf116900a321ee5e",
+      "evidence": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0038-purchaseapproval-20261210-1318\\validation-results.json",
+      "evidence_sha256": "4c4206fe9505f9ef16c67a7926cda9ebe2ca81b5655199da4c0159f603212d8c",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0038-purchaseapproval-20261210-1318\\runtime\\656227891d764462b9c4eb0a473cf955\\report.json",
+      "runtime_sha256": "ee89f978f072e1b8ec06eca65b701af7a85683a79368574dc4836ed0c82bdbe6",
+      "package": "C:\\Oriana\\tesztadatok\\round0038-purchaseapproval",
+      "recorded_package_hash": "da6e433cc8b28b31d80d839aa0c073fa8303b02c0b7eb23ed38b421a206f807f",
+      "current_package_hash": "da6e433cc8b28b31d80d839aa0c073fa8303b02c0b7eb23ed38b421a206f807f",
+      "package_matches_original": true
+    }
+  ],
+  "positive_audit": {
+    "path": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-followup-20261211-134910.json",
+    "sha256": "1def9d66fb915a5694be4a23848d811fdce68e2cf20a53e39c08c3fed60ae755"
+  },
+  "schema_scope": {
+    "directory": "C:\\Oriana\\szakdoga\\xsd",
+    "files": 25,
+    "mapped_roots": {
+      "Form": "Form.xsd",
+      "BusinessObject": "BusinessObject.xsd",
+      "DataDefinition": "DataDefinition.xsd",
+      "ComboDefinition": "ComboDefinition.xsd",
+      "DisplayDefinition": "DisplayDefinition.xsd",
+      "Screen": "Screen.xsd",
+      "Component": "Component.xsd",
+      "Workflow": "Workflow.xsd",
+      "Fragment": "Fragment.xsd",
+      "FragmentList": "FragmentList.xsd",
+      "Profile": "Profile.xsd",
+      "Chart": "Chart.xsd",
+      "DocumentStoreSettings": "DocumentStoreSettings.xsd",
+      "MinorMenu": "MinorMenu.xsd",
+      "LastVersions": "ResourceHandler.xsd",
+      "Workflows": "Workflows.xsd"
+    },
+    "bundle_sha256": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+    "matching_original_runs": 29,
+    "mode": "platform_compatible",
+    "corpus_root_counts": {
+      "BusinessObject": 50,
+      "Component": 126,
+      "DataDefinition": 119,
+      "DisplayDefinition": 79,
+      "Form": 50,
+      "Screen": 117,
+      "Workflow": 7,
+      "ComboDefinition": 35,
+      "MinorMenu": 27,
+      "Profile": 23,
+      "Workflows": 2
+    }
+  },
+  "corporate_scope": {
+    "source_root": "C:\\Oriana\\2025.11.-2026.06\\Validator",
+    "config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+    "extra_rule_assemblies": [],
+    "enabled_rules": [
+      {
+        "class": "GuidRequiredRule",
+        "name": "Guid Required Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\GuidRequiredRule.cs",
+        "source_sha256": "83c0681129fc4101d2966e5546595f8090ed14508cac1bb64ef6e3339d4a59c5",
+        "options": {
+          "IsEnabled": true,
+          "IsErrorSeverity": false
+        },
+        "referenced_resource_types": [
+          "BusinessObject",
+          "Workflow"
+        ]
+      },
+      {
+        "class": "GuidUniquenessRule",
+        "name": "Guid Uniqueness Validator Rule",
+        "interface": "IResourceTypeValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\GuidUniquenessRule.cs",
+        "source_sha256": "4aedb23ae9927aaed5306ae4ac368dadb5d8c13e99e3ff4aa149db9754abd7bf",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject",
+          "Workflow"
+        ]
+      },
+      {
+        "class": "CaptionRequiredRule",
+        "name": "Caption Required Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\CaptionRequiredRule.cs",
+        "source_sha256": "0bc4a3e4dcbe77119d69f0343c45635d3a4fdcd19246351278d5fd491e306284",
+        "options": {
+          "IsEnabled": true,
+          "IsErrorSeverity": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject",
+          "Chart",
+          "DisplayDefinition",
+          "EmbeddedWebDisplay",
+          "Form",
+          "Fragment",
+          "GraphDisplay",
+          "Screen"
+        ]
+      },
+      {
+        "class": "AuditFieldsValidatorRule",
+        "name": "Audit Fields Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\AuditFieldsValidatorRule.cs",
+        "source_sha256": "31c10b7a9c6129a5e289a31b24ac46bd63d10c78bf8a64a79f839d7d84513333",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject"
+        ]
+      },
+      {
+        "class": "MultiCompanyFieldsValidatorRule",
+        "name": "MultiCompany Fields Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\MultiCompanyFieldsValidatorRule.cs",
+        "source_sha256": "2bbb79d470d342748a15c255f2b45877506dd0aa2220831cf0bb6748a2ca2f27",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject"
+        ]
+      },
+      {
+        "class": "DisplayDefinitionColumnExistenceRule",
+        "name": "Display- vs DataDefinition Column Existence Validator Rule",
+        "interface": "IResourcePackValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\DisplayDefinitionColumnExistenceRule.cs",
+        "source_sha256": "c10a943022a55b6e6f1ddf830dd10deaac38c2600fe5ada628ce3b0a86808c09",
+        "options": {
+          "IsEnabled": true,
+          "ReportMissingDataDefinitionReferenceWithErrorSeverity": false
+        },
+        "referenced_resource_types": [
+          "DataDefinition",
+          "DisplayDefinition"
+        ]
+      },
+      {
+        "class": "DataDefinitionIDColumnExistenceRule",
+        "name": "DataDefinition IdColumn Existence Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\DataDefinitionIDColumnExistenceRule.cs",
+        "source_sha256": "0175cf5fa6b0d6e42f8774d3585ffa2aefe76d6265432fe4918f41abb07d40ca",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "DataDefinition"
+        ]
+      },
+      {
+        "class": "DisplayDefinitionErgonomyAdvisorRule",
+        "name": "DisplayDefinition UX/UI Ergonomy Advisor Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\DisplayDefinitionErgonomyAdvisorRule.cs",
+        "source_sha256": "dbb090f1480fa70e14d779115bc7c6c4f2ebf9cae96b38328ff6d5e8a31465c1",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "DisplayDefinition"
+        ]
+      },
+      {
+        "class": "BusinessObjectFieldDuplicationValidatorRule",
+        "name": "BusinessObject Field Duplication Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\BusinessObjectFieldDuplicationValidatorRule.cs",
+        "source_sha256": "db1383db83e5eb6ec903175825a1c6f2e4e085fa1f8d287e9ce23cddc3449987",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject"
+        ]
+      },
+      {
+        "class": "FormNameDuplicationValidatorRule",
+        "name": "Form Name Duplication Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\FormNameDuplicationValidatorRule.cs",
+        "source_sha256": "38d748b7297a2036853506178157502fa960bba669c813d9d9d309dfe3c2f8fe",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "Form",
+          "Fragment"
+        ]
+      },
+      {
+        "class": "DataDefinitionColumnDuplicationValidatorRule",
+        "name": "DataDefinition Column Duplication Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\DataDefinitionColumnDuplicationValidatorRule.cs",
+        "source_sha256": "bf3e09de04247426b41af9c02d7f1f126a782455a410740705732c6c7b927101",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "DataDefinition"
+        ]
+      },
+      {
+        "class": "DisplayDefinitionNameDuplicationValidatorRule",
+        "name": "DisplayDefinition Name Duplication Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\DisplayDefinitionNameDuplicationValidatorRule.cs",
+        "source_sha256": "f9344a43343b3379261ba65a6631e6b7a4c1863265b878b62fce6f7d74b3a467",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "DisplayDefinition"
+        ]
+      },
+      {
+        "class": "BusinessObjectSequenceContainsNoMatchingElementRule",
+        "name": "Sequence contains no matching element error avoid rule",
+        "interface": "IResourceTypeValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\BusinessObjectSequenceContainsNoMatchingElementRule.cs",
+        "source_sha256": "786879686b6c5030869a6db9f4458bc4a9064c6dfb3b2b9c0273df8a24692d33",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject"
+        ]
+      },
+      {
+        "class": "BusinessObjectDeletedFieldMustNotBeListedValidatorRule",
+        "name": "BusinessObject Deleted Field Must Not Be Listed Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\BusinessObjectDeletedFieldMustNotBeListedValidatorRule.cs",
+        "source_sha256": "7fb6415e22d9e76dcd3adb84d6a87e0e2d6b2bdb58941ed805abff86d65566a1",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject"
+        ]
+      },
+      {
+        "class": "ParentBusinessObjectMustHaveObjectTypeFieldValidatorRule",
+        "name": "Parent BusinessObject Must Have ObjectType Field Validator Rule",
+        "interface": "IResourceTypeValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\ParentBusinessObjectMustHaveObjectTypeFieldValidatorRule.cs",
+        "source_sha256": "c6895f5a0778e8b53e086fad31c20faa01ad6106f25d32aab263a520036bb7aa",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject"
+        ]
+      },
+      {
+        "class": "RuleValueTypeValidatorRule",
+        "name": "Rule Value Type Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\RuleValueTypeValidatorRule.cs",
+        "source_sha256": "eeddd63ed9ccaf0cb3d8dfa0554625abb3b292eaab9dbaf955ba8693514ab36c",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject",
+          "Component",
+          "DisplayDefinition",
+          "DocumentStoreSettings",
+          "EmbeddedWebDisplay",
+          "Form",
+          "Fragment",
+          "GraphDisplay",
+          "MinorMenu",
+          "Profile",
+          "Screen",
+          "Workflow"
+        ]
+      },
+      {
+        "class": "DisplayDefinitionControlValidatorRule",
+        "name": "DisplayDefinition Controls validation rules",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\DisplayDefinitionControlValidatorRule.cs",
+        "source_sha256": "9004a6fd62236d4f08e328da2ba01e6d9e5842f485d29202917d13d8ba0da82c",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "DisplayDefinition"
+        ]
+      },
+      {
+        "class": "BusinessObjectDatabaseTableAndFieldExistenceRule",
+        "name": "BusinessObject Database Table And Field Existence Rule",
+        "interface": "IResourceTypeValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\BusinessObjectDatabaseTableAndFieldExistenceRule.cs",
+        "source_sha256": "5d166b9936cc813b90f5af723a56d3a6e180630580c8236cd721226a58a21e6e",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject"
+        ]
+      },
+      {
+        "class": "BusinessObjectFragmentMustHaveParentBOValidatorRule",
+        "name": "BusinessObject must have ParentBO if the BO is a fragment BO",
+        "interface": "IResourcePackValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\BusinessObjectFragmentMustHaveParentBOValidatorRule.cs",
+        "source_sha256": "635957e7c9c05e632786c9257b8eb841bb2b66129357650c6501036b63a7278e",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "BusinessObject",
+          "Fragment"
+        ]
+      },
+      {
+        "class": "DataDefinitionFilterExistanceRule",
+        "name": "Datadefinition column must be in the displaydefinition if it is a filter",
+        "interface": "IResourcePackValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\DataDefinitionFilterExistanceRule.cs",
+        "source_sha256": "3d0569a86b3af4288814dde51696f3975e7cca478ac59cbe4511a69dd8b40bd6",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "DataDefinition",
+          "DisplayDefinition"
+        ]
+      },
+      {
+        "class": "FormFragmentRootNameValidatorRule",
+        "name": "Form/Fragment Root Name Validator Rule",
+        "interface": "IResourceValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\FormFragmentRootNameValidatorRule.cs",
+        "source_sha256": "ac369e0b016214d12988fed22606d7ea51a5ed4c10ca0c0a372dc95c2e982e7b",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "Form",
+          "Fragment",
+          "ToString"
+        ]
+      },
+      {
+        "class": "StoredProcedureExistenceRule",
+        "name": "StoredProcedure Existence Rule",
+        "interface": "IResourcePackValidatorRule",
+        "source": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.CommonRules\\StoredProcedureExistenceRule.cs",
+        "source_sha256": "3fbc24aa79e9a3f93a7fda6f498eb4d77f4f5623181f2a70b17acaa811c84140",
+        "options": {
+          "IsEnabled": true
+        },
+        "referenced_resource_types": [
+          "DataDefinition",
+          "DisplayDefinition",
+          "Form",
+          "Fragment",
+          "FragmentList"
+        ]
+      }
+    ],
+    "execution_core": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator.Core\\Validator.cs",
+    "historical_transitive_rule_binary_identity_certified": false
+  },
+  "reference_runs": [
+    {
+      "round": 17,
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\report.json",
+      "report_sha256": "6f3188d5228e0147d0186d3274a9258293aa406a937b34963253fb7db1a422cb",
+      "status": "FAIL",
+      "restore": "PASS",
+      "cases": {
+        "PASS": 22,
+        "FAIL": 1,
+        "BLOCKED": 6
+      },
+      "interpretation": "Corroborating observations, not an identical historical replay or automatic negative truth label."
+    },
+    {
+      "round": 24,
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\report.json",
+      "report_sha256": "ac74d0a64aba3ebab4bc9faf811bb7d6c2f11b6f371f0c990809137f7ee50438",
+      "status": "FAIL",
+      "restore": "PASS",
+      "cases": {
+        "PASS": 12,
+        "FAIL": 1,
+        "BLOCKED": 6
+      },
+      "interpretation": "Corroborating observations, not an identical historical replay or automatic negative truth label."
+    },
+    {
+      "round": 27,
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\report.json",
+      "report_sha256": "6150661d67447b244fc80004101f4338fb9009b8e1220bad6c9520a061b3c3b9",
+      "status": "PASS",
+      "restore": "PASS",
+      "cases": {
+        "PASS": 21
+      },
+      "interpretation": "Corroborating observations, not an identical historical replay or automatic negative truth label."
+    }
+  ],
+  "reference_evidence_sha256": {
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\review-code\\build_package_audit.py": "379ed5d8c781cf31733a6fc2481c4777cab906d7fbbfa045eabd30af7ab3032a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\review-code\\reference_packages_review.py": "283f741507d17e0cbb31c9150c7a233f9b64bfbe025353fd3289e8e4acc18d6a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\review-code\\run_reference_packages.py": "e2e041fa8cb7889069d24fd6c0f3ed64947d07743b37bc6862a3975ef2bed508",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\review-code\\stage4_round17.py": "025a5bb78fe16087b8e4022669a2f05cdc3e9e892b91f1e5436f3fe8d395831b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\review-code\\stage4_round24.py": "538a1736f18506bce7eb962e2ada323c417071896815b84c8bb96470f86f7e7e",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\review-code\\stage4_round27.py": "df8e7b7f5e019c26d42c1a41e540de385d1323f2ae7a3c4504e0c8910a1dc2a7",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\application-diagnostics.json": "307d3940101e5cefaf64b614c0b88b26b27c688defb2953e1880149ce7bdac56",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\baseline.json": "620600fb5f6748294eb102cbf0fd940f6a583af40926cc4d2e90bb023beffdb9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\business-journal.json": "bee42fa80958576f8f799979c32896c335800b0be78f7223a98e9b9ae0ff26bc",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\cases.json": "8066fbab3cdf5ac2269515b2a5372fe00a3858bc4317c46ac2881dedd929ccb6",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\datasets.json": "9d65d40ba9d76fa492eaca16551371a6a907956e2fd1bff63b7c69aba560aab3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\deployment-inputs.json": "7479ed144d3e78f17d204c136f1355a6f2014a8ebacf4f4ad0aab4b7d344bf1c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\deployment-journal.json": "5ac0568a6e30ed8d6a59bde56458d614027d6a685d54939bbaef33283009b49a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\fixture-recovery.json": "a9140e25ee79d06dc817ee84d38860e58886ad493254c13beedd70efc884bc9d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\recovery-baselines.json": "073350d0c26585157308ac4d32e266f41d8ea262a8ce665f1440b631ae8e9568",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\report.json": "6f3188d5228e0147d0186d3274a9258293aa406a937b34963253fb7db1a422cb",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\review-observations.json": "fceb87868cb5ad121bd07ca28284427a8b88b519871651b9e3254b5d58bc5a95",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\sql-forward-0.sql": "d9e9d1a9ab660623e95bbd352fa1a64fecfb98d39a437e781a56f35866bd5d63",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\sql-forward-1.sql": "c62c01a54a7bdefa297ad7089e86540f8a8059ab61f2db5f9a99e2fde7919d72",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\sql-rollback-0.sql": "03358a16b3bd36b60ab0451eac5b114f8c9fb27263d39812d758fe0f38b03e5a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\sql-rollback-1.sql": "37490726fc20e0664391aaae028d7defed4efe24772b5ddb829a6a02899c0327",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC1.json": "936778d11374c86eb1146c7671dca347ba1108f85e5f5a342918d9aaca262181",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC1.png": "cb595ee2a376ee6bb24db1859059e5ac1d195cce95be565425995da9ed319046",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC10.json": "f24a28078460cbccdaa3b1d4be6a8e62fe840a646cfd0b87f95d6e806f487a1f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC10.png": "11c9d3880aafa9bd737e908fed21dda2f6d0a8d8f6d8ce8dca012ae7597475a4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC11.json": "401bdb608e959a9f528422093f2281492efd320b601d4bbbe4a8168a8b737ea8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC11.png": "11c9d3880aafa9bd737e908fed21dda2f6d0a8d8f6d8ce8dca012ae7597475a4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC12.json": "ca15284bdd4a52ca5379951e45e2cdd8ced60e055e7a1f38f8687dfa1840ef4b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC12.png": "11c9d3880aafa9bd737e908fed21dda2f6d0a8d8f6d8ce8dca012ae7597475a4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC13.json": "e904b05f4bd62b6f55533bcba5acaf5179b893c08d31563c9e3c7559be8d4ebb",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC13.png": "12652169f0a9a3ba4d342e04101a78679d67b3f828d6c6a6415202d0048b3610",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC14.json": "886e43045879d40c4fc2e4eb089a72bfba52dd3d1417ad6c1ad80cb2739210b8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC14.png": "fc087ec446c7634aac68a534d328a4f7716530d4dd2f7569ddf4bb5476b9d8a4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC15.json": "ea7389c35dd64f9821b3da5ee9568bd55bcb14a1d667776f33902cd311c89a4b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC15.png": "5503af0b6c7a1ed991d0c8581c849f392984529978466bb3161be7558e5d3c22",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC16.json": "fac698a27091144a96a345ca649dfa1a31a7315da501f45b40da24dcb8ad3f68",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC16.png": "b528f8054620d0af07dfa31dfef00649caced3f51535d5d01b8154549b76d557",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC17.json": "8369866a21167e5393afd39e22cbc09627270096a06ad23f8ba83be0eaf6ed46",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC17.png": "e7a1043f8858b8ba9b0bf1a9d2bb15c014edf1f73e9653277a4652458e317e30",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC18.json": "3df453492ffd9fecfcc1170c8bf70dfb2294e4d224c73ac0ed91f6e03f9be22b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC18.png": "80cb92c8897e2a4e44a99f8decfc39609b050514f46d2cec60ef8cd9208e0514",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC19.json": "09c2d10d52d691118b967ee85feaf3dcd7a124c5aa1b8d03c3fda6167462e22c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC19.png": "a63e000df80db10bbeec2492338de48d4aecf077a81c753bf21ec3a7cbbe3af3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC2.json": "a687671ef7822937076fd95c7e22256ccba4bc999525ce65c0671236fc9301a3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC2.png": "6468499414693788e231561e815ee3945c83d8d23f15842f884198f774626585",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC20.json": "f7f6cca71fdfe117f3ff6d1fe56e24bb0ca5989c6dcf8b155539f45a8d3fa130",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC20.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC21.json": "78963105f9bbe3d444e6d60c2eccedcbe5ba8255bffaadd1d35ec07dff16b2f4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC21.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC22.json": "b8d876c00a4f52707da769d5dd583a1aa8e8cd7a167a06a0bdb742ac1363ee5d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC22.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC23.json": "61684413471ce7dbebea7381096d3d562807610096b444d3be1cd7702e73fcc9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC23.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC24.json": "604c5e08a03fdf3700766fc97ee613cb28ba74fc7d0cb01d5f642dfeebc2804b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC24.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC25.json": "4cf2b3aa75e7e18ad92c3f7ba40627e04c56c4f43649153c2eeae3a1a43b0edd",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC25.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC3.json": "e4146824505660e818bc96aa78f9aaaa2486d493ad8d8a416fbb091904689ee8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC3.png": "6468499414693788e231561e815ee3945c83d8d23f15842f884198f774626585",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC4.json": "7794b495f3c620bce5e8f36b07a24bb63f8646f6b200ad1cfde654dc45ea320d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC4.png": "6468499414693788e231561e815ee3945c83d8d23f15842f884198f774626585",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC5.json": "6353d2a8e832d4e9e088bfaf1d1c750c7ade901b0b607749d25da1c9f9e30a17",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC5.png": "0cfe8c7b418ed3cf58fcbb26146882de614338968133fe68f69bccf335f054e5",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC6.json": "7568fbd875c1e366793f9301ba37a2de9ba017cdda217e5f93ff01036919943d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC6.png": "7bafe2e9fb1805e7fcf863bcf6aa33e0999efef14745ed48779a569b55cfe310",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC7.json": "791006ef8a21829e19ec97957de9d8e8e938d92bb67e1e81cde796d65a2267cb",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC7.png": "0be213db88684d6abaa5171b0e9ec6dbd483f9065b944dff142c68a51bfb1db2",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC8.json": "52c9ffdc171e68b3127f9173348f91e7087b65c3481de3f92e7c9fa3129b55c8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC8.png": "49daea5b6683abe0293009527d50dc7367106717f9e727d7a3c6d8a5206b0517",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC9.json": "b14987963ed3dcbc539f5603f60d43a6a6a26ac48dbe7aafadbda728169d3ee0",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\T-AC9.png": "11c9d3880aafa9bd737e908fed21dda2f6d0a8d8f6d8ce8dca012ae7597475a4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-DELETED.json": "0515e3c09a0382f473194c6f019fa1e989e63f9ad462555ca440c23349911270",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-DELETED.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-INTEGER.json": "12a06fbfafbed2044a6d5851475f7eb94aa6e82934be1be586cdfc195857e3b6",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-INTEGER.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-LOCALIZATION.json": "4e81a2b3672b01e21a0c6731db8c91ccd0e8160ffef356e6abefebc10b0a5b30",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-LOCALIZATION.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-SYMMETRIC.json": "19b53b9ac9220c5872799f2b9a3b8834111059d45d9a76a1dea130508ed0a101",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round17\\X-AC-SYMMETRIC.png": "6b2cff4add7d51365cff21dca6e41d081acdbffaf67f8d2a14b31566feda3f82",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\application-diagnostics.json": "b666e2ca17b7dc07f0240fb96fbd9be722843644b6571504f05aacf30df0eb24",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\baseline.json": "620600fb5f6748294eb102cbf0fd940f6a583af40926cc4d2e90bb023beffdb9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\business-journal.json": "19db5e4d788077dfa042804c0092f7b8f216c965044c0e1f485827f3a8c5692c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\cases.json": "0a8b6f73132160735a72b5e97fde8c199e5e05236c5726572141b2febbd2543c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\datasets.json": "8ec4eeb292f7fb88284cbeed8694a2e8137c5765c15c44d60dba7327daed09b4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\deployment-inputs.json": "ddb1fcb1d1a874d6dffa1d1e6fdfb1421bfd2e2850baa191f1b6c342cca66960",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\deployment-journal.json": "191a30f5eec28b59f2cb624ec378a7860dc3ff9a1a1d0b1437520e6d29aa2ff5",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\fixture-recovery.json": "9625efbc944ea688abe8d4a35ccb3bef2d12c5ed30d445e11de679c3263fd390",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\recovery-baselines.json": "9c2fe7d9ce59f239af0fa84df612b6f243e3344ca3a732727e8ad30bf7af856b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\report.json": "ac74d0a64aba3ebab4bc9faf811bb7d6c2f11b6f371f0c990809137f7ee50438",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\review-observations.json": "196a499d60adca8aebf003993a7f93995078e9018de62f4124a4e912ccb68bad",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\sql-forward-0.sql": "8d41e8fc971c6a740b67007b96ef2208bf2575e0e944735689c7816a5023ceb0",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\sql-forward-1.sql": "7c8edacf97d0414bb6ff2fcc420c60406ad4639e3f4f4402324b9a666ff2378f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\sql-rollback-0.sql": "44074fa1612d77070b233ea3d1cbbb70208150cfd7476140f67c6aa2d59d3a6e",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\sql-rollback-1.sql": "35508d9ea03f6d85a50e5bcd3f0388cbb985b3ce29cfdad9b587ae1961b58985",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC1.json": "a1c41174b43205e132f9557338c6c879e67ea5074986de8e1c164b3da5d6c8a3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC1.png": "15ce256b9869e8770f34df1c7d23ee679b509306712975fa86e90b5565dea2d7",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC10.json": "2dc238f6f56c042a9c37f27db706c4e2a36faca6b0fb5870ab0c39402341207b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC10.png": "6815430199859fb04f28cc572a8b9717c07fc740ed659434d652ac06ffd32046",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC11.json": "0d964150ecce3e420a9464348eb09efd75bc1ddcebed95c9f94919396c0daacc",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC11.png": "cc7067556d09d7a35006c232fd08925580b98602db532d937506ca036790f458",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC12.json": "296db9afa2e3ced95daaeeb043719cfd161fc5de052dcdd7586ec3c95b55354d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC12.png": "4a343c8c945da7fed40b2561a6310f26c1c7935b22900645439dbabf88a47654",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC13.json": "f16b8a04d3b6e9eb4920a7fed46063036e01657fb6787757cb430affd547798b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC13.png": "4a343c8c945da7fed40b2561a6310f26c1c7935b22900645439dbabf88a47654",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC14.json": "070bcc9e6ed38087e024b7db50f6a102c78be98ab8b52cf7e52faf7615c74e81",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC14.png": "4a343c8c945da7fed40b2561a6310f26c1c7935b22900645439dbabf88a47654",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC15.json": "354adde7ce6160304adfb87010fe076dd5e48585c356ba5fd46b0985def092f8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC15.png": "4a343c8c945da7fed40b2561a6310f26c1c7935b22900645439dbabf88a47654",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC16.json": "b0e41d06d09358557ea8e5a047fde773d52983f80321cb224410a633adebcd98",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC16.png": "6a03b6f86ebc12879bde4833d33714e1c4f4d52c262681034144023b1b2636e2",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC17.json": "74605c01dfca2bb8a63040ce5048b98fb1f227820ff68292f2a41870345f63a6",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC17.png": "4a343c8c945da7fed40b2561a6310f26c1c7935b22900645439dbabf88a47654",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC2.json": "f22a327fa364bce094340080beec873604fe9ef2525a60686d0282c57845d000",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC2.png": "8af28a7fa33e435786f194082342b0df4e60d0282cd92a6c14a7e10acebc3c8e",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC3.json": "e45f6f2ba6880c33a4354bad44aede718ef665a8c701d8437de8523e863aeb39",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC3.png": "8c6029abf9401db2e4d6aae0b6ffe0694c70c801df1f2d75bb1f4ce876b89752",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC4.json": "3171633fb2b8e482ecd1357dd477d52452f7330c7c03637733a5861ba204c7b2",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC4.png": "f1c12392e75f9f82062468864650af423495cd267d57ccc0b0f564b09f441dd1",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC5.json": "f823f2a5fe896491db95b7eca583c2f3431f1b8a96ef6334b186300abb60a22e",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC5.png": "187da441f717c5917fae0b343ae954980c0a2483d9dfb53dda410f292d6d3ea3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC6.json": "e1f0a2c60bc1720fd80451053087c2b868681bb8b73d2a7bf137124ae344d86d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC6.png": "531115adde073e550ccc2333ed724e88ba73adbe5144e1bc82866e9c41bbde7b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC7.json": "e2ac676eb776764a421ab352ec3dc9c4c0aab68dc5f41265519051756724fa43",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC7.png": "544d7a082009c279bbd441b6bdaa022d13afabb77a883a9fff36f611a7c4378a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC8.json": "610e0a263ef1f9e2b2c239cea7d3eae6efc64ddbdc4f35a3e69a909d219a2b1f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC8.png": "5d3246682d7261867dc5e1dd1c58e5f95f7b80f8ba5e480000c5c8aaba6bb4bf",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC9.json": "f68a2911b248f4cee17f364e5136184d6cba574745bddebf4ff730a8d912803c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\T-AC9.png": "50ce86be85f1ab598d9be423c6c4b6e2a14f7259836442dbeccde33c7f130284",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\X-AC-DELETED.json": "b90d5fade69c64ae490fa233c56497b8a63035101d2babe58b7ea9c973e4e960",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\X-AC-DELETED.png": "4a343c8c945da7fed40b2561a6310f26c1c7935b22900645439dbabf88a47654",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\X-AC-LOCALIZATION.json": "0743490a4bb20d13f5995c5e453c188c47f7a720f99a25b521b2168835d53853",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round24\\X-AC-LOCALIZATION.png": "4a343c8c945da7fed40b2561a6310f26c1c7935b22900645439dbabf88a47654",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\application-diagnostics.json": "a58e2b32125b9e0f5c1f696f3e911cd8f23156cee9230fcc4ca505de24b9ee5c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\baseline.json": "620600fb5f6748294eb102cbf0fd940f6a583af40926cc4d2e90bb023beffdb9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\business-journal.json": "fa87e06cc8b38264085808dffbab7faa6e6f4e9b04b49c9161cad05aca404122",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\cases.json": "53cbbebe42b49646b554478d109ef42b5da04d5e1c7d570f355a70cdca53b3f0",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\datasets.json": "1f05264dddba311d784b3e491494af5a9f9827daf83dff1528f1fbfb75ec01c8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\deployment-inputs.json": "ad29d7c46965aa1f244b9dedd2de58da2cd236f0571f1f248b39dd8ef0350451",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\deployment-journal.json": "494ced73d0350db886a4f4a214f97a23f321ba1fb287e652e87fa4a372d86d39",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\fixture-recovery.json": "18260a248ae64f6ae4e6f2346f2cbd88cb4743f535440cdc98d72c82bb0c99c2",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\recovery-baselines.json": "60d95f8d3c27850aa0809e17ea5bd693d67105bbdb74d5a97ff1b1158d7ada8f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\report.json": "6150661d67447b244fc80004101f4338fb9009b8e1220bad6c9520a061b3c3b9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\review-observations.json": "4bfed834de14fdfc8520a55549df9fc50312ef58ae8a7f8c8bcddf9d438795f9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\sql-forward-0.sql": "3a49f9e73a4b9ec59665bf7a46a6598d432f92f5b42fcc55c635dca33c4c5002",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\sql-forward-1.sql": "26e1e03e41050b51dfefa0c44872cb3fd04a7206cfe6488cc779d887fffc810f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\sql-rollback-0.sql": "c49c92fe5460bca2af9d0fa15e65572dd24d1224c6f7aa46e5546d60067ba51f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\sql-rollback-1.sql": "1659b3fca5a547a4949f7a64a9ac513cc1aba698d1b435b64a34ba6d3f26f8fe",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC1.json": "439e7d61f3c5ec4b449d7efe3944747aa3b1644688542104ef86b963fcf45bab",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC1.png": "72ed2c6f1b178159f86026d84cd8dcad6ed7404241c31a70120ac85e350bc3af",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC10.json": "6fe30934d2ba3d10436a824db9c67e56ebe77e55df8471b6cba8c1832be86d7c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC10.png": "818f9b8dd0296560d78017742f8db46452154d5a9cf96022634fe1bf2fb3e1ad",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC11.json": "7a3095d95ae2dbb3e3acac58d3b90512d607f9ac9a5fb8ed81cf52124b4aed9f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC11.png": "ad68e65100c5b3c166cdcee17d0d42df59c12a761c1a4fa10c2130c21b85994d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC12.json": "debb14e2725a19175ee42ab2effa05207aa799973aa80c4b96d691715ad24d6a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC12.png": "af796e9cc3e202c242a37a7222fc2ea784034f03f9cf092205fe99d690b68308",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC13.json": "6c7b64134ec38543827bcab4fd21f20c4dea5ac1592cd10dbd5f033f257010fc",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC13.png": "3550615fb74736dc96e7850e86e956480b3c08ebd1ab8237c04083cf82164c67",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC14.json": "efd70f403aadbb68c292e8b1242283846b83dc28e8db652b9dc0a854c6519926",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC14.png": "a095a06c3d0fd2341d298e0cfe969f6781c87cd1afcc430b61e716a1809e4025",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC15.json": "aec0be11ca029bf68c4a251df85685829ecdba0dabab4646f2d98ac630a24dc8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC15.png": "79ec1559d55ea2093c89019d0fa2747d63107c4cdb0afe9270dd84dadf7550b0",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC16.json": "934d7f7f741ae7edb710d31453fb89068814c9588464ed26003a746e4a3ef8d7",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC16.png": "aa8f604c992bfdbad68ce8eb10f8d143728b89adc743d874773277a1fed7a6f5",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC17.json": "9ecaa1c693a2325ea4a73abcff876fdbecd9ceafed39048d274fc415447afd7a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC17.png": "d44c161c509463712d3606bc4a95e79808495612eb32af87a8a98794f25dab43",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC18.json": "89324ca09c79eb77f396c684e168e86adee2d9a044b3f35a2c3845902f323ca0",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC18.png": "be38642d7673e5ba53fdc4b9ed169c8889777963dcd1c5c881eb559891513176",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC19.json": "0231db1925278e807a3c5b18dd864557e3af2d65f20cc83c5ca37c41203a788e",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC19.png": "0852818a2d241680d710ca843cfbfa8edc0c7565ba7a0ef3bd590892fb9ca959",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC2.json": "9addb915c57c9c9730591430f047be67dc2d20e1ee5dd8b5669306733431275c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC2.png": "2e5f899de6887d2bcb6b4a3c6ada54bb50d5a675035733cde099481975f6a6f8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC3.json": "8b46ca7f0cbbad589004e9f4af4cd2ec45c01998fbdd84ba856967bcf234b5cc",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC3.png": "956986e6dda98b61d7d03efd6824244c9f088732e88b944806e43f93fbc87b1a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC4.json": "4799204e55f2c2dd00b180076d811ce5e3c91a3cfa0b3299e6b722726be9b34c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC4.png": "07b6b70762723a602e47957c03f9305aad70ec3dac44807ee3d27582f0ca7b34",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC5.json": "6677436e426ef24e893a9d73cf2c4da32e81b7a254788d088068fab0164e5898",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC5.png": "260226baa9588b227d1e2dca146741cc39b46fc8b98db220e1d9ba669a6e9017",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC6.json": "8e7ddcbd8477d618de5aeb752521c0d4b481f11510a35570afcc8ba4b1c45a65",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC6.png": "14f22a6ba5bc8a674c96efccd57d17b2cf22b56420e1adbcd8bf5cb8c96c2370",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC7.json": "3f1661c7dc58db2927adb389be62208fcd612ee71543159f3b1a709d9d91a551",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC7.png": "a42b36c473193440c57fd4e31c0e8e38570c2c009240a0052f7fd2df92614a64",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC8.json": "edfd22577a4c727a5a2f7dfb327f46f6f79c396226326b9a069caf48f0ebe3ed",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC8.png": "5c41b5720f9e3376a4577c3807b51052866a68121154b581ec587f387093e137",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC9.json": "c91ed52284539a7553cbba280af261becffe6c9aaee022f126fe7e10e9e5c890",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\T-AC9.png": "27cfa51dd415e5858d20f1429cbaf0673946b4ef7c1d2bc267895004fe1967e9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\X-AC-LOCALIZATION.json": "0743490a4bb20d13f5995c5e453c188c47f7a720f99a25b521b2168835d53853",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\X-AC-LOCALIZATION.png": "0852818a2d241680d710ca843cfbfa8edc0c7565ba7a0ef3bd590892fb9ca959",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\X-AC-READONLY.json": "7cf5083f2d82f6dddff4945acd8e4b4a1f7af49c4fe5aaed43c04d81580caf17",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\reference-package-review-20261211-175353\\round27\\X-AC-READONLY.png": "7195b4f9b0dcff0ce1d0751c4329949225c6e42d083e3ebc1e6f38cf0dc769e8"
+  },
+  "limitations": [
+    "The three new runs do not overwrite the selected original reports.",
+    "PASS and refuted-only FAIL are not automatic TN and FP reference labels.",
+    "The 12 technical nondecisions are outside the binary metrics; decision coverage is 18/30.",
+    "Bounds are logical ranges, not statistical confidence intervals or point estimates.",
+    "Package-level recall cannot expose a missed second defect in an already rejected package.",
+    "No complete independent negative/check-level reference has been established."
+  ]
+}

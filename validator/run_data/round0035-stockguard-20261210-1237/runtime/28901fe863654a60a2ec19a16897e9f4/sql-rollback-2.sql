@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_StockGuard_BusinessObject',N'OEXP_StockGuard_Component',N'OEXP_StockGuard_DisplayDefinition',N'OEXP_StockGuard_EditForm',N'OEXP_StockGuard_Enum',N'OEXP_StockGuard_MM',N'OEXP_StockGuard_Screen');

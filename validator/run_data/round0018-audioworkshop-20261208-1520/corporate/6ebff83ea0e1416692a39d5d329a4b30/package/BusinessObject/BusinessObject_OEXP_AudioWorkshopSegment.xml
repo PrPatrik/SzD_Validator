@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_AudioWorkshop_BusinessObject.Segment#]</Caption>
+  <Guid>f1d65f9b-53c8-4fda-8439-67bf0ca11bbb</Guid>
+  <DataTable>OEXP_AudioWorkshopSegment</DataTable>
+  <UniqueIDColumn>SegmentID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="SegmentID" />
+    <Field name="EpisodeID" />
+    <Field name="Title" />
+    <Field name="Position" />
+    <Field name="PositionInput" />
+    <Field name="SegmentType" />
+    <Field name="DurationSeconds" />
+    <Field name="DurationSecondsInput" />
+    <Field name="Notes" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_AudioWorkshop_BusinessObject.Segment_Invalid#]"><![CDATA[
+DECLARE @PositionRaw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@PositionRaw) BETWEEN 2 AND 128
+    AND @PositionRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@PositionRaw) = 2 * LEN(@PositionRaw)
+    SET @Position = TRY_CONVERT(INT, @PositionRaw)
+DECLARE @DurationSecondsRaw NVARCHAR(MAX) = N'[##Field.DurationSecondsInput##]'
+DECLARE @DurationSeconds INT
+IF DATALENGTH(@DurationSecondsRaw) BETWEEN 2 AND 128
+    AND @DurationSecondsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@DurationSecondsRaw) = 2 * LEN(@DurationSecondsRaw)
+    SET @DurationSeconds = TRY_CONVERT(INT, @DurationSecondsRaw)
+DECLARE @Title NVARCHAR(MAX) = N'[##Field.Title##]'
+DECLARE @EpisodeID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.EpisodeID##]', N''))
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @EpisodeID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_AudioWorkshopEpisode] AS episode
+    WHERE episode.[EpisodeID] = @EpisodeID
+        AND episode.[Deleted] = 0
+)
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.InvalidEpisode#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@Title)), N'') IS NULL OR DATALENGTH(@Title) > 400
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.RequiredTitle#]'
+ELSE IF @Position IS NULL OR @Position NOT BETWEEN 1 AND 999
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Position##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Position##]', N'')) <> @Position
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.InvalidPosition#]'
+ELSE IF N'[##Field.SegmentType##]' COLLATE Latin1_General_100_BIN2
+        NOT IN (N'Intro', N'Discussion', N'Music', N'Outro')
+    OR DATALENGTH(N'[##Field.SegmentType##]') <> 2 * LEN(N'[##Field.SegmentType##]')
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.InvalidSegmentType#]'
+ELSE IF @DurationSeconds IS NULL OR @DurationSeconds NOT BETWEEN 1 AND 7200
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationSeconds##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.DurationSeconds##]', N'')) <> @DurationSeconds
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.InvalidDurationSeconds#]'
+ELSE IF DATALENGTH(N'[##Field.Notes##]') > 2000
+    SET @Message = N'[#OEXP_AudioWorkshop_BusinessObject.InvalidNotes#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

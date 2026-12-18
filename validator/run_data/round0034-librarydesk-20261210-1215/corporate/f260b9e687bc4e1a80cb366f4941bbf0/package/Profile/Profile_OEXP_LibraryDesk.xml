@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Profile xmlns="http://effector.hu/schema/ns/profile">
+  <DefaultScreen type="Constant" return="string" default=""><![CDATA[
+MM_OEXP_LibraryDesk/Screen_OEXP_LibraryDeskBookList
+]]></DefaultScreen>
+  <Menu>
+    <Item>
+      <ResourceName>MM_OEXP_LibraryDesk</ResourceName>
+      <Caption>[#OEXP_LibraryDesk_MM.Application#]</Caption>
+    </Item>
+  </Menu>
+</Profile>

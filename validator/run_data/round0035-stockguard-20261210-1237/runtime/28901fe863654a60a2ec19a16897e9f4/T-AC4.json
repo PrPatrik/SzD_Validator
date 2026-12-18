@@ -1,0 +1,23 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 4,
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": null,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

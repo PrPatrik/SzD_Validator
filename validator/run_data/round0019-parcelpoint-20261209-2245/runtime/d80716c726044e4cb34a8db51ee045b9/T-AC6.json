@@ -1,0 +1,223 @@
+{
+  "id": "T-AC6",
+  "criterion_id": "T-AC6",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 11,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_bfc71929|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 1,
+        "WeightGramsInput": "1",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_bfc71929|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 11,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_bfc71929|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_bfc71929|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 11,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_bfc71929|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 1,
+        "WeightGramsInput": "1",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_bfc71929|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 12,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_6390ecf7|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 50000,
+        "WeightGramsInput": "50000",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_6390ecf7|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 12,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_6390ecf7|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 1,
+        "WeightGramsInput": "1",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_6390ecf7|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 12,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_6390ecf7|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 50000,
+        "WeightGramsInput": "50000",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_6390ecf7|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "WeightGrams",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 14,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_6bc9d3d1|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_6bc9d3d1|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WeightGrams",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "WeightGrams",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 16,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_c9fec995|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_c9fec995|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WeightGrams",
+      "record_id": 16,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "WeightGrams",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 18,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_143cddd9|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_143cddd9|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WeightGrams",
+      "record_id": 18,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "WeightGrams",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 20,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_009d9403|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_009d9403|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WeightGrams",
+      "record_id": 20,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "WeightGrams",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "parcel",
+      "sql_record": {
+        "ParcelID": 22,
+        "TrackingNumber": "s4_5d659cee89544d22bbecf50e947b21b0_P1",
+        "RecipientName": "s4_5d659cee89544d22bbecf50e947b21b0_9c4f4581|recipient",
+        "ReceivedOn": "2026-12-10",
+        "WeightGrams": 500,
+        "WeightGramsInput": "500",
+        "Notes": "s4_5d659cee89544d22bbecf50e947b21b0_9c4f4581|notes",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WeightGrams",
+      "record_id": 22,
+      "committed_unchanged": true
+    }
+  ]
+}

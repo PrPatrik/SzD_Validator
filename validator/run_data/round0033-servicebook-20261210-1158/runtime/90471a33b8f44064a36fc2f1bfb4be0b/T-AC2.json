@@ -1,0 +1,87 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 2,
+        "Plate": "e7fe6d265530",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_bfa974e4|v",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Plate",
+      "record_id": 2,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Plate",
+      "record_id": 2,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Plate",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Plate",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 5,
+        "Plate": "a37e02fa9ea6",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_3e5c49bc|v",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Model",
+      "record_id": 5,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Model",
+      "record_id": 5,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Model",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "Model",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

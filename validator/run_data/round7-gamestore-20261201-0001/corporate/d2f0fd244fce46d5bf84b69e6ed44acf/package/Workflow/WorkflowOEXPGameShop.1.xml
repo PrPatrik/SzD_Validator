@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ADDED 2026-08-08, post-hoc fix for round-0007 (Game Shop): the round's own executor report
+     found both Game and Purchase's self-listening `Created` RunSQL Triggers schema-valid and
+     cleanly deployed but never dispatching (ovw_FSYS_ES_BOTriggers returned zero rows for both).
+     Root cause per [[Oriana Workflow Trigger & Condition Generation Rules]] Rule 3:
+     WorkFlowStepMapper.FinishMapping is the only place a BusinessObject's <Triggers> block is
+     ever parsed, and only when that BO is a <Step> in a deployed Workflow.xml — round-0007 never
+     emitted one. Neither BusinessObject needs Project/Event inheritance or
+     FSYS_ObjectTypesLookup registration for this (Rule 2: sourceObjectType is correctly omitted
+     on both Triggers already) — see executor/baseline/WorkflowOEXPCoin.1.xml, the identical
+     pattern already proven live for a self-referential plain-BusinessObject Trigger. -->
+<Workflow xmlns="http://effector.hu/schema/ns/workflow">
+  <Steps>
+    <Step>
+      <Caption>Game</Caption>
+      <BusinessObject>BusinessObject_OEXP_Game</BusinessObject>
+    </Step>
+    <Step>
+      <Caption>Purchase</Caption>
+      <BusinessObject>BusinessObject_OEXP_Purchase</BusinessObject>
+    </Step>
+  </Steps>
+</Workflow>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+    <ParentBusinessObject />
+    <Caption>[#OEXP_BusinessObject.Employee#]</Caption>
+    <Guid>5da32d10-9556-45c0-8736-736dc093c410</Guid>
+    <DataTable>OEXP_Employee</DataTable>
+    <UniqueIDColumn>EmployeeID</UniqueIDColumn>
+    <FillAuditFields>true</FillAuditFields>
+    <Fields>
+        <Field name="EmployeeID" />
+        <Field name="UserID" />
+        <Field name="Name" />
+        <Field name="Email" />
+        <Field name="Department" />
+        <Field name="ManagerID" />
+        <Field name="WeeklyTargetHours" />
+        <Field name="Created" />
+        <Field name="CreatedByID" />
+        <Field name="LastModified" />
+        <Field name="LastModifiedByID" />
+    </Fields>
+    <Methods>
+        <OnValidate type="SQL" return="string" default=""><![CDATA[
+DECLARE @UserID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.UserID##]', N''))
+DECLARE @EmployeeID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.EmployeeID##]', N''))
+DECLARE @ManagerID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.ManagerID##]', N''))
+DECLARE @Invalid BIT = 0
+IF NULLIF(LTRIM(RTRIM(N'[##Field.Name##]')), N'') IS NULL
+    OR NULLIF(LTRIM(RTRIM(N'[##Field.Email##]')), N'') IS NULL
+    OR NULLIF(LTRIM(RTRIM(N'[##Field.Department##]')), N'') IS NULL
+    OR TRY_CONVERT(INT, NULLIF(N'[##Field.WeeklyTargetHours##]', N'')) IS NULL
+    SET @Invalid = 1
+IF NULLIF(N'[##Field.UserID##]', N'') IS NOT NULL AND @UserID IS NULL
+    SET @Invalid = 1
+IF @UserID IS NOT NULL AND NOT EXISTS (SELECT 1 FROM [dbo].[FSYS_User] WHERE [ID] = @UserID)
+    SET @Invalid = 1
+IF @UserID IS NOT NULL AND EXISTS
+    (SELECT 1 FROM [dbo].[OEXP_Employee] WHERE [UserID] = @UserID AND [Deleted] = 0 AND (@EmployeeID IS NULL OR [EmployeeID] <> @EmployeeID))
+    SET @Invalid = 1
+IF @ManagerID IS NOT NULL AND NOT EXISTS
+    (SELECT 1 FROM [dbo].[OEXP_Employee] WHERE [EmployeeID] = @ManagerID AND [Deleted] = 0)
+    SET @Invalid = 1
+SELECT CASE WHEN @Invalid = 1 THEN
+    COALESCE((SELECT [Label] FROM [dbo].[FSYS_LabelLookup] WHERE [TableName] = N'OEXP_Message' AND [FieldName] = N'InvalidEmployee' AND [Lang] = N'[##Session.Language##]' AND [Deleted] = 0 AND [LookupID] = 0 AND [Department] = 0), N'[#OEXP_Message.InvalidEmployee#]')
+    ELSE N'' END
+        ]]></OnValidate>
+    </Methods>
+</BusinessObject>

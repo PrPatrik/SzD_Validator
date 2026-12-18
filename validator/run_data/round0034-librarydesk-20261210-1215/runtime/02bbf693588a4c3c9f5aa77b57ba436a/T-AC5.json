@@ -1,0 +1,41 @@
+{
+  "id": "T-AC5",
+  "criterion_id": "T-AC5",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "book",
+      "sql_record": {
+        "BookID": 4,
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|a",
+        "Status": "OnLoan",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "loan",
+      "sql_record": {
+        "LoanID": 3,
+        "BookID": 4,
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "2026-12-01",
+        "DueOn": "2026-12-20",
+        "ReturnedOn": null,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ReaderName",
+      "record_id": 3,
+      "committed_unchanged": true
+    }
+  ]
+}

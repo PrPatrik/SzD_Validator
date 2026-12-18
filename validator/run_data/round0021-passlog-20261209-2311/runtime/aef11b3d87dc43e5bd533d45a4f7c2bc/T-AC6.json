@@ -1,0 +1,36 @@
+{
+  "id": "T-AC6",
+  "criterion_id": "T-AC6",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "ValidTo",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 12,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_5822e464|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ValidTo",
+      "record_id": 12,
+      "committed_unchanged": true
+    }
+  ]
+}

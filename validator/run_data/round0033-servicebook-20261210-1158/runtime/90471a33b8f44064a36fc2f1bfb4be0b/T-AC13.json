@@ -1,0 +1,193 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 36,
+        "Plate": "887e6efc67aa",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_rule",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 14,
+        "VehicleID": 36,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 60000,
+        "OdometerKmInput": "60000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ServicedOn",
+      "record_id": 14,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 37,
+        "Plate": "ceb40bee0208",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_rule",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 15,
+        "VehicleID": 37,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 60000,
+        "OdometerKmInput": "60000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "WorkType",
+      "record_id": 15,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 38,
+        "Plate": "a49d1f51d792",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_rule",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 16,
+        "VehicleID": 38,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 60000,
+        "OdometerKmInput": "60000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 16,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 16,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 16,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 16,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 39,
+        "Plate": "9cf4f62d080d",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_rule",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 17,
+        "VehicleID": 39,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 60000,
+        "OdometerKmInput": "60000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Cost",
+      "record_id": 17,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Cost",
+      "record_id": 17,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Cost",
+      "record_id": 17,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Cost",
+      "record_id": 17,
+      "committed_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+    <Caption>Asset assignment</Caption>
+    <BusinessObject>BusinessObject_OEXP_AssetAssignment</BusinessObject>
+    <DataDefinition>DataDefinition_OEXP_AssetAssignment</DataDefinition>
+    <ControlGroups>
+        <ControlGroup name="asset">
+            <Rules>
+                <Required type="Simple" return="boolean" default="false">'[##Field.AssetId##]' == ''</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>AssetId</Name>
+                    <BindingName>AssetId</BindingName>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="employee">
+            <Rules>
+                <Required type="Simple" return="boolean" default="false">'[##Field.EmployeeName##]' == ''</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>EmployeeName</Name>
+                    <BindingName>EmployeeName</BindingName>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="actions">
+            <Controls>
+                <Control>
+                    <Type>SaveButton</Type>
+                    <Name>Save</Name>
+                    <Caption>Save</Caption>
+                </Control>
+                <Control>
+                    <Type>CancelButton</Type>
+                    <Name>Cancel</Name>
+                    <Caption>Cancel</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+    </ControlGroups>
+</Form>

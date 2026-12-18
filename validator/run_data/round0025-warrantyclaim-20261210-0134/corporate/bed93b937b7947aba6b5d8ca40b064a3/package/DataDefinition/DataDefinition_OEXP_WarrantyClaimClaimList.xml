@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_WarrantyClaimClaim] AS claim
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS statusLabel
+    ON statusLabel.[TableName] = N'OEXP_WarrantyClaim_Enum'
+    AND statusLabel.[FieldName] = claim.[Status]
+    AND statusLabel.[Lang] = N'[##Session.Language##]'
+    AND statusLabel.[Deleted] = 0
+WHERE claim.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ProductName">
+      <Definition><![CDATA[
+claim.[ProductName]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="PurchasedOn">
+      <Definition><![CDATA[
+claim.[PurchasedOn]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="ReportedOn">
+      <Definition><![CDATA[
+claim.[ReportedOn]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+claim.[Status]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="StatusLabel">
+      <Definition><![CDATA[
+ISNULL(statusLabel.[Label], claim.[Status]) AS [StatusLabel]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="EstimatedCost">
+      <Definition><![CDATA[
+claim.[EstimatedCost]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+    </Column>
+    <Column name="ClaimID">
+      <Definition><![CDATA[
+claim.[ClaimID]
+]]></Definition>
+      <IdColumn>ClaimID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_WarrantyClaimClaim_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

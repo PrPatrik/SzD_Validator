@@ -1,0 +1,24 @@
+{
+  "id": "T-AC13",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "entry",
+      "sql_record": {
+        "EntryID": 13,
+        "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8ac9255f|expense",
+        "ExpenseDate": "2027-01-15",
+        "Category": "Travel",
+        "NetAmount": "1.50",
+        "NetAmountInput": "1,50",
+        "VatRate": 27,
+        "VatAmount": "0.41",
+        "GrossAmount": "1.91",
+        "Notes": null,
+        "Deleted": 0
+      }
+    }
+  ]
+}

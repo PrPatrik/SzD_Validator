@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_DonationDriveDonation] AS donation
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS purposeLabel
+    ON purposeLabel.[TableName] = N'OEXP_DonationDrive_Enum'
+    AND purposeLabel.[FieldName] = donation.[Purpose]
+    AND purposeLabel.[Lang] = N'[##Session.Language##]'
+    AND purposeLabel.[Deleted] = 0
+WHERE donation.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="DonorName">
+      <Definition><![CDATA[
+donation.[DonorName]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Amount">
+      <Definition><![CDATA[
+donation.[Amount]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Currency">
+      <Definition><![CDATA[
+donation.[Currency]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="AmountHuf">
+      <Definition><![CDATA[
+donation.[AmountHuf]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="Purpose">
+      <Definition><![CDATA[
+donation.[Purpose]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="PurposeLabel">
+      <Definition><![CDATA[
+ISNULL(purposeLabel.[Label], donation.[Purpose]) AS [PurposeLabel]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="DonatedOn">
+      <Definition><![CDATA[
+donation.[DonatedOn]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="IsAnonymous">
+      <Definition><![CDATA[
+donation.[IsAnonymous]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+    </Column>
+    <Column name="DonationID">
+      <Definition><![CDATA[
+donation.[DonationID]
+]]></Definition>
+      <IdColumn>DonationID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_DonationDriveDonation_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

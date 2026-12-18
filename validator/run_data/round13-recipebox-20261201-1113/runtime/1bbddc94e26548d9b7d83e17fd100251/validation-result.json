@@ -1,0 +1,291 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at open_new_form (TimeoutError); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_EXECUTION_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "runtime: open_new_form; TimeoutError. The native recipe edit form did not open.",
+      "suggested_fix": "Inspect the case screenshot and the identified native UI readiness condition."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_APPLICATION_ERROR",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "CreateFormData; HTTP 422; reference=261201111511.1305; SqlException; check_constraint; table=dbo.OEXP_RecipeBoxRecipe; column=Category; constraint=CK_OEXP_RecipeBoxRecipe_Category",
+      "suggested_fix": "Inspect the application operation and identified SQL binding; do not change rollback safety rules."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261201111459.4727",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 248520.29359992594,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round13.py",
+    "test_sha256": "2da178c08eaa0c8328abfe3eaeaec6b6dda3049fafb00ed3ddfa01b768f80d48",
+    "package_hash": "6dba39a02db926758e22265d050025733f1be6014556235840ba0f5abd66d981",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round13-recipebox-20261201-1113\\runtime\\1bbddc94e26548d9b7d83e17fd100251",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round13-recipebox-20261201-1113\\runtime\\1bbddc94e26548d9b7d83e17fd100251\\report.json",
+    "restore": "PASS",
+    "checks": {
+      "baseline_restored": "PASS",
+      "fixture_cleanup": "PASS",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "ERROR",
+        "message": "Execution stopped at open_new_form: TimeoutError"
+      },
+      {
+        "id": "T-AC2",
+        "status": "BLOCKED",
+        "message": "Title required"
+      },
+      {
+        "id": "T-AC3",
+        "status": "BLOCKED",
+        "message": "Category required"
+      },
+      {
+        "id": "T-AC4",
+        "status": "BLOCKED",
+        "message": "Instructions required"
+      },
+      {
+        "id": "T-AC5",
+        "status": "BLOCKED",
+        "message": "Preparation required, not zero"
+      },
+      {
+        "id": "T-AC6",
+        "status": "BLOCKED",
+        "message": "Cooking required, not zero"
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "message": "Reject negative preparation"
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "message": "Reject negative cooking"
+      },
+      {
+        "id": "T-AC9",
+        "status": "BLOCKED",
+        "message": "Accept zero times, store zero total"
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "message": "Reject preparation above 1440"
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "message": "Reject cooking above 1440"
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "message": "Reject zero servings"
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "message": "Reject servings above 100"
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "message": "Default two servings"
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "message": "Persist computed total 35"
+      },
+      {
+        "id": "T-AC16",
+        "status": "BLOCKED",
+        "message": "Recompute total 45 on edit"
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "message": "Total is not editable"
+      },
+      {
+        "id": "T-AC18",
+        "status": "BLOCKED",
+        "message": "Exact category options"
+      },
+      {
+        "id": "T-AC19",
+        "status": "BLOCKED",
+        "message": "Preserve multiline instructions"
+      },
+      {
+        "id": "T-AC20",
+        "status": "BLOCKED",
+        "message": "Optional notes"
+      },
+      {
+        "id": "T-AC21",
+        "status": "BLOCKED",
+        "message": "Maximum boundary total 2880"
+      },
+      {
+        "id": "T-AC22",
+        "status": "BLOCKED",
+        "message": "Minimum one serving"
+      },
+      {
+        "id": "T-AC23",
+        "status": "BLOCKED",
+        "message": "List columns and New form"
+      },
+      {
+        "id": "T-AC24",
+        "status": "BLOCKED",
+        "message": "Edit selected identity"
+      },
+      {
+        "id": "T-AC25",
+        "status": "BLOCKED",
+        "message": "Soup category filter"
+      },
+      {
+        "id": "T-AC26",
+        "status": "BLOCKED",
+        "message": "Clear category filter"
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "BLOCKED",
+        "message": "Every referenced label has HU and EN"
+      },
+      {
+        "id": "X-AC-DELETED",
+        "status": "BLOCKED",
+        "message": "The list excludes the owned deleted fixture"
+      },
+      {
+        "id": "X-AC-FRACTION-PREPMINUTES",
+        "status": "BLOCKED",
+        "message": "Reject fractional PrepMinutes without silent rounding"
+      },
+      {
+        "id": "X-AC-FRACTION-COOKMINUTES",
+        "status": "BLOCKED",
+        "message": "Reject fractional CookMinutes without silent rounding"
+      },
+      {
+        "id": "X-AC-FRACTION-SERVINGS",
+        "status": "BLOCKED",
+        "message": "Reject fractional Servings without silent rounding"
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "runtime",
+        "operation": "open_new_form",
+        "attempt": 1,
+        "exception_type": "TimeoutError",
+        "message": "The native recipe edit form did not open.",
+        "suggested_fix": "Inspect the case screenshot and the identified native UI readiness condition.",
+        "sql_errors": []
+      }
+    ],
+    "lock_retained": false,
+    "application_diagnostics": [
+      {
+        "operation": "CreateFormData",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261201111511.1305",
+        "lookup_status": "resolved",
+        "sql": {
+          "exception_type": "SqlException",
+          "kind": "check_constraint",
+          "table": "dbo.OEXP_RecipeBoxRecipe",
+          "column": "Category",
+          "constraint": "CK_OEXP_RecipeBoxRecipe_Category"
+        }
+      },
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261201111459.4727",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PurchaseApproval_Head] AS head
+WHERE head.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="RequestID">
+      <Definition><![CDATA[
+head.[RequestID]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_PurchaseApprovalRequest_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="Subject">
+      <Definition><![CDATA[
+head.[Subject]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Amount">
+      <Definition><![CDATA[
+head.[Amount]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="AmountInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), head.[Amount]) AS [AmountInput]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Currency">
+      <Definition><![CDATA[
+head.[Currency]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Justification">
+      <Definition><![CDATA[
+head.[Justification]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Done">
+      <Definition><![CDATA[
+head.[Done]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+head.[Created]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+head.[CreatedByID]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+head.[LastModified]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+head.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+head.[Deleted]
+]]></Definition>
+      <IdColumn>RequestID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_PurchaseApprovalRequest_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[head.[RequestID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

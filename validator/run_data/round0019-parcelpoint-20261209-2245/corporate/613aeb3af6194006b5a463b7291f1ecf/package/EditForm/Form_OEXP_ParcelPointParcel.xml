@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_ParcelPointParcel</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_ParcelPointParcelEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_TrackingNumber">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only tracking numbers -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.TrackingNumber##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_TrackingNumber</Name>
+          <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_TrackingNumber#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TrackingNumber</Name>
+          <BindingName>TrackingNumber</BindingName>
+          <!-- T-AC8: 40 is the hard client-side limit; no silent truncation beyond it -->
+          <MaxLength>40</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_RecipientName">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.RecipientName##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_RecipientName</Name>
+          <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_RecipientName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_RecipientName</Name>
+          <BindingName>RecipientName</BindingName>
+          <MaxLength>100</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ReceivedOn">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ReceivedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ReceivedOn</Name>
+          <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_ReceivedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ReceivedOn</Name>
+          <BindingName>ReceivedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_WeightGramsInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.WeightGramsInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_WeightGramsInput</Name>
+          <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_WeightGrams#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_WeightGramsInput</Name>
+          <BindingName>WeightGramsInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC6: digits only, 1-50000, no silent rounding of decimals -->
+          <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_ParcelPoint_BusinessObject.InvalidWeightGrams#]"><![CDATA[
+/^[0-9]+$/.test('[##Field.WeightGramsInput##]') && Number('[##Field.WeightGramsInput##]') >= 1 && Number('[##Field.WeightGramsInput##]') <= 50000
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_WeightGrams">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_WeightGrams</Name>
+          <BindingName>WeightGrams</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @WeightGramsRaw NVARCHAR(MAX) = N'[##Field.WeightGramsInput##]'
+DECLARE @WeightGrams INT
+IF DATALENGTH(@WeightGramsRaw) BETWEEN 2 AND 128
+    AND @WeightGramsRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    AND DATALENGTH(@WeightGramsRaw) = 2 * LEN(@WeightGramsRaw)
+    SET @WeightGrams = TRY_CONVERT(INT, @WeightGramsRaw)
+SELECT CASE WHEN @WeightGrams BETWEEN 1 AND 50000 THEN @WeightGrams END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Notes">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Notes</Name>
+          <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_Notes#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Notes</Name>
+          <BindingName>Notes</BindingName>
+          <IsMultiline>true</IsMultiline>
+          <MaxLength>500</MaxLength>
+          <CharacterCounterType>Remaining</CharacterCounterType>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ParcelID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ParcelID</Name>
+          <BindingName>ParcelID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_ParcelPoint_EditForm.Parcel_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

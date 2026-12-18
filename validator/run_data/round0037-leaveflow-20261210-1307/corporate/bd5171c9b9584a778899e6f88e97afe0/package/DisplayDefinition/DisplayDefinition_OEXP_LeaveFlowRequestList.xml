@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_LeaveFlow_DisplayDefinition.RequestList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_LeaveFlowRequestList</DataDefinition>
+  <UniqueIDColumn>HeadID</UniqueIDColumn>
+  <OutFilterColumn>HeadID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">HeadID</By>
+  </Order>
+  <Columns>
+    <Column name="EmployeeName">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.RequestList_EmployeeName#]</Caption>
+    </Column>
+    <Column name="FromDate">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.RequestList_FromDate#]</Caption>
+    </Column>
+    <Column name="ToDate">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.RequestList_ToDate#]</Caption>
+    </Column>
+    <Column name="StepLabel">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.RequestList_Step#]</Caption>
+    </Column>
+    <Column name="HRDecisionLabel">
+      <Caption>[#OEXP_LeaveFlow_DisplayDefinition.RequestList_HRDecision#]</Caption>
+    </Column>
+    <Column name="HeadID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible>false</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- T-AC1: the only write path for a request is the Submission form; the engine's own
+           Head/Step advancement subsequently owns ManagerApproval/HRFinalization row creation
+           (see BusinessObject_OEXP_LeaveFlowRequest_ManagerApproval.xml) -->
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewRequest</Name>
+        <Caption>[#OEXP_LeaveFlow_DisplayDefinition.RequestList_New#]</Caption>
+        <Screen>Screen_OEXP_LeaveFlowRequestHeadEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_LeaveFlowRequest_Head</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+</DisplayDefinition>

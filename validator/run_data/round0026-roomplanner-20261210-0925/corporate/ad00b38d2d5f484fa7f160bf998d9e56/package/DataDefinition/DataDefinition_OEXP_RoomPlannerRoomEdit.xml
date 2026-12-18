@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_RoomPlannerRoom] AS room
+WHERE room.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="RoomID">
+      <Definition><![CDATA[
+room.[RoomID]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_RoomPlannerRoom_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="RoomName">
+      <Definition><![CDATA[
+room.[RoomName]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Floor">
+      <Definition><![CDATA[
+room.[Floor]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="FloorInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), room.[Floor]) AS [FloorInput]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Capacity">
+      <Definition><![CDATA[
+room.[Capacity]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="CapacityInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), room.[Capacity]) AS [CapacityInput]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Equipment">
+      <Definition><![CDATA[
+room.[Equipment]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="IsAccessible">
+      <Definition><![CDATA[
+room.[IsAccessible]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+room.[Status]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+room.[Created]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+room.[CreatedByID]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+room.[LastModified]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+room.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+room.[Deleted]
+]]></Definition>
+      <IdColumn>RoomID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_RoomPlannerRoom_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[room.[RoomID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- T-AC9/T-AC11/T-AC12: the "Visszavetel" (return) action is a NEW RECORD on this tiny,
+     plain, action-only BusinessObject rather than a Modify/Done-event trigger on the Loan
+     itself, because only "Created" and "Done" are proven/schema TriggerEventTypes
+     (CommonTypes.xsd), and "Done" is proven only inside the Head/Step workflow-advancement
+     chain used by round-0005/0006/0010's multi-step approval case model — a materially
+     different, ungrounded-for-this-shape pattern this round does not rely on. Creating one
+     OEXP_LibraryDeskReturn row per return click reuses 100% already-proven grammar (a
+     NewObjectButton opening a Form, a QueryTextBox lookup restricted to active loans, and the
+     same Created/RunSQL self-referencing Trigger grammar as the Loan BO above), with zero
+     invented event/control types. Same grounding caveat as the Loan BO applies: schema-valid
+     here; live firing additionally needs this BO wrapped in its own Workflow.xml (done, see
+     WorkflowOEXPLibraryDeskReturn.1.xml) AND a matching platform-global Workflows.xml registry
+     entry, which is out of this generation run's scope. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_LibraryDesk_BusinessObject.Return#]</Caption>
+  <Guid>9d3e7a52-4c81-4f6e-8a2d-7f1b6c3e9a08</Guid>
+  <DataTable>OEXP_LibraryDeskReturn</DataTable>
+  <UniqueIDColumn>ReturnID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="ReturnID" />
+    <Field name="LoanID" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Triggers>
+    <Trigger action="RunSQL" sourceBusinessObject="_OEXP_LibraryDeskReturn" event="Created">
+      <Condition type="SQL" return="boolean" default="false"><![CDATA[
+SELECT 'true'
+]]></Condition>
+      <SQL><![CDATA[
+DECLARE @LoanID INT = CAST('[##Field.LoanID##]' AS INT)
+DECLARE @BookID INT =
+(
+    SELECT loan.[BookID]
+    FROM [dbo].[OEXP_LibraryDeskLoan] AS loan
+    WHERE loan.[LoanID] = @LoanID
+        AND loan.[Deleted] = 0
+        AND loan.[ReturnedOn] IS NULL
+)
+IF @BookID IS NOT NULL
+BEGIN
+    UPDATE [dbo].[OEXP_LibraryDeskLoan]
+    SET [ReturnedOn] = CONVERT(DATE, GETDATE())
+    WHERE [LoanID] = @LoanID
+
+    UPDATE [dbo].[OEXP_LibraryDeskBook]
+    SET [Status] = N'Available'
+    WHERE [BookID] = @BookID
+END
+]]></SQL>
+      <ForeignKey>ReturnID</ForeignKey>
+    </Trigger>
+  </Triggers>
+  <Methods>
+    <!-- T-AC11: rejects (no row created, no trigger side effect) when the chosen loan no longer
+         exists or is already returned, so an already-closed loan's Visszavetel has no effect and
+         ReturnedOn is left unchanged -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_LibraryDesk_BusinessObject.Return_Invalid#]"><![CDATA[
+DECLARE @LoanID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.LoanID##]', N''))
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @LoanID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_LibraryDeskLoan] AS loan
+    WHERE loan.[LoanID] = @LoanID
+        AND loan.[Deleted] = 0
+        AND loan.[ReturnedOn] IS NULL
+)
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.InvalidActiveLoan#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

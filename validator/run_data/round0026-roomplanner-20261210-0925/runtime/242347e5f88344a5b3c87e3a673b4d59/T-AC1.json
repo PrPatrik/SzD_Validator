@@ -1,0 +1,25 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "room",
+      "sql_record": {
+        "RoomID": 1,
+        "RoomName": "s4_cf95d286fc0c4a0b80b798221faa3ca6_3ba0a72a|r",
+        "Floor": -2,
+        "FloorInput": "-2",
+        "Capacity": 8,
+        "CapacityInput": "8",
+        "Equipment": "None",
+        "IsAccessible": false,
+        "Status": "Occupied",
+        "Deleted": 0
+      }
+    }
+  ]
+}

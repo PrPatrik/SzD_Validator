@@ -1,0 +1,107 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['OrderNumber', 'ProductName', 'Quantity', 'UnitPrice', 'LineTotal'], observed ['OrderNumber', 'ProductName', 'Quantity', 'UnitPrice', 'LineTotal', 'LineID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_fixture",
+      "entity": "line",
+      "id": 14,
+      "provenance": "SQL INSERT identity, not a native UI save"
+    },
+    {
+      "operation": "update",
+      "entity": "line",
+      "sql_record": {
+        "LineID": 14,
+        "OrderID": 20,
+        "ProductName": "s4_3c86858639444c308860c5c3d2a592df_331fab04",
+        "Quantity": 3,
+        "QuantityInput": "3",
+        "UnitPrice": "1500.00",
+        "UnitPriceInput": "1500.00",
+        "LineTotal": "4500.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "OrderNumber",
+        "ProductName",
+        "Quantity",
+        "UnitPrice",
+        "LineTotal"
+      ],
+      "observed": [
+        "OrderNumber",
+        "ProductName",
+        "Quantity",
+        "UnitPrice",
+        "LineTotal",
+        "LineID"
+      ],
+      "defined": [
+        "OrderNumber",
+        "ProductName",
+        "Quantity",
+        "UnitPrice",
+        "LineTotal",
+        "LineID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "OrderNumber",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "ProductName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Quantity",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "UnitPrice",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "LineTotal",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "LineID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

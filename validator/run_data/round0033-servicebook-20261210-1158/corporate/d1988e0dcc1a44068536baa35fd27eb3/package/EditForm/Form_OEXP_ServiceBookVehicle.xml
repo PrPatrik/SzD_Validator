@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_ServiceBook_EditForm.Vehicle_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_ServiceBookVehicle</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_ServiceBookVehicleEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_Plate">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only plate -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Plate##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Plate</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Vehicle_Plate#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Plate</Name>
+          <BindingName>Plate</BindingName>
+          <MaxLength>15</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Model">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only model -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Model##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Model</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Vehicle_Model#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Model</Name>
+          <BindingName>Model</BindingName>
+          <MaxLength>80</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ManufactureYearInput">
+      <Rules>
+        <!-- T-AC3: reject empty ManufactureYear -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ManufactureYearInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ManufactureYearInput</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Vehicle_ManufactureYear#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ManufactureYearInput</Name>
+          <BindingName>ManufactureYearInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC4: digits only, 1950..2100, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.ManufactureYearInput##]'
+DECLARE @Year INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Year = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Year IS NULL OR @Year NOT BETWEEN 1950 AND 2100
+    THEN N'[#OEXP_ServiceBook_BusinessObject.InvalidManufactureYear#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ManufactureYear">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ManufactureYear</Name>
+          <BindingName>ManufactureYear</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.ManufactureYearInput##]'
+DECLARE @Year INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Year = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Year BETWEEN 1950 AND 2100 THEN @Year END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_OdometerKmInput">
+      <Rules>
+        <!-- T-AC5: '0' is a non-empty string, so OdometerKm=0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.OdometerKmInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_OdometerKmInput</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Vehicle_OdometerKm#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OdometerKmInput</Name>
+          <BindingName>OdometerKmInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC6: digits only, 0..2000000, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @Odo INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Odo = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Odo IS NULL OR @Odo NOT BETWEEN 0 AND 2000000
+    THEN N'[#OEXP_ServiceBook_BusinessObject.InvalidVehicleOdometerKm#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_OdometerKm">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OdometerKm</Name>
+          <BindingName>OdometerKm</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @Odo INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Odo = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Odo BETWEEN 0 AND 2000000 THEN @Odo END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_VehicleID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_VehicleID</Name>
+          <BindingName>VehicleID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Vehicle_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Vehicle_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

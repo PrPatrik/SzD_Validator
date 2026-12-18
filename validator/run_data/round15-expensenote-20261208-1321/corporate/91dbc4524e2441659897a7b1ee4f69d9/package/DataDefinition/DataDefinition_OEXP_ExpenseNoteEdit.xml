@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ExpenseNoteEntry] AS entry
+WHERE entry.[Deleted] = 0
+    AND 1=1
+  ]]></SqlSelect>
+  <Columns>
+    <Column name="EntryID">
+      <Definition><![CDATA[entry.[EntryID]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ExpenseNoteEntry_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[entry.[Title]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="ExpenseDate">
+      <Definition><![CDATA[entry.[ExpenseDate]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Category">
+      <Definition><![CDATA[entry.[Category]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="NetAmount">
+      <Definition><![CDATA[entry.[NetAmount]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="NetAmountInput">
+      <Definition><![CDATA[entry.[NetAmountInput]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="VatRate">
+      <Definition><![CDATA[entry.[VatRate]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="VatAmount">
+      <Definition><![CDATA[entry.[VatAmount]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="GrossAmount">
+      <Definition><![CDATA[entry.[GrossAmount]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Notes">
+      <Definition><![CDATA[entry.[Notes]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[entry.[Created]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[entry.[CreatedByID]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[entry.[LastModified]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[entry.[LastModifiedByID]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[entry.[Deleted]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_ExpenseNoteEntry_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[entry.[EntryID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

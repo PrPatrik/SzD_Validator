@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_ServiceBookVehicleList</ResourceName>
+      <Caption>[#OEXP_ServiceBook_MM.VehicleList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_ServiceBookRecordList</ResourceName>
+      <Caption>[#OEXP_ServiceBook_MM.RecordList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_ServiceBookRundown</ResourceName>
+      <Caption>[#OEXP_ServiceBook_MM.Rundown#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

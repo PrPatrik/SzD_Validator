@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+    <Caption>Eszközlista</Caption>
+    <DataDefinition>DataDefinition_OEXP_Asset</DataDefinition>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <UniqueBusinessObject>BusinessObject_OEXP_Asset</UniqueBusinessObject>
+    <OutFilterColumn>Id</OutFilterColumn>
+    <MultipleSelectionMode>AllElementsCanBeDeselected</MultipleSelectionMode>
+    <Order>
+        <By>Name</By>
+    </Order>
+    <ViewType>Table</ViewType>
+    <TableViewOptions>
+        <IsSimpleFilterEnabled>true</IsSimpleFilterEnabled>
+        <IsEditToolVisible>true</IsEditToolVisible>
+    </TableViewOptions>
+    <Columns>
+        <Column name="Id">
+            <Visible type="Constant" return="boolean" default="false">false</Visible>
+        </Column>
+        <Column name="CategoryId">
+            <Caption>Kategória</Caption>
+            <InplaceEditControl>
+                <Type>ComboBox</Type>
+                <ComboDefinition>ComboDefinition_OEXP_AssetCategory</ComboDefinition>
+            </InplaceEditControl>
+        </Column>
+        <Column name="Name">
+            <Caption>Eszköz</Caption>
+            <InplaceEditControl>
+                <Type>TextBox</Type>
+            </InplaceEditControl>
+        </Column>
+        <Column name="Manufacturer">
+            <Caption>Gyártó</Caption>
+            <InplaceEditControl>
+                <Type>TextBox</Type>
+            </InplaceEditControl>
+        </Column>
+        <Column name="Status">
+            <Caption>Státusz</Caption>
+            <InplaceEditControl>
+                <Type>ComboBox</Type>
+                <ComboDefinition>ComboDefinition_OEXP_AssetStatus</ComboDefinition>
+            </InplaceEditControl>
+        </Column>
+        <Column name="LicenseQuantity">
+            <Caption>Licenc darabszám</Caption>
+            <InplaceEditControl>
+                <Type>TextBox</Type>
+            </InplaceEditControl>
+        </Column>
+    </Columns>
+    <ControlPanel>
+        <Controls>
+            <Control>
+                <Name>ManufacturerFilter</Name>
+                <Type>TextSearch</Type>
+                <Caption>Gyártó</Caption>
+                <ConnectedColumnDefinition>a.Manufacturer</ConnectedColumnDefinition>
+                <Operator>%like%</Operator>
+            </Control>
+            <Control>
+                <Name>StatusFilter</Name>
+                <Type>TextSearch</Type>
+                <Caption>Státusz</Caption>
+                <ConnectedColumnDefinition>a.Status</ConnectedColumnDefinition>
+                <Operator>like%</Operator>
+            </Control>
+        </Controls>
+    </ControlPanel>
+</DisplayDefinition>

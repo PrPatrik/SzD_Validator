@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PassLogPass] AS pass
+WHERE pass.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="HolderName">
+      <Definition><![CDATA[
+pass.[HolderName]
+]]></Definition>
+      <IdColumn>PassID</IdColumn>
+    </Column>
+    <Column name="PassName">
+      <Definition><![CDATA[
+pass.[PassName]
+]]></Definition>
+      <IdColumn>PassID</IdColumn>
+    </Column>
+    <Column name="ValidFrom">
+      <Definition><![CDATA[
+pass.[ValidFrom]
+]]></Definition>
+      <IdColumn>PassID</IdColumn>
+    </Column>
+    <Column name="ValidTo">
+      <Definition><![CDATA[
+pass.[ValidTo]
+]]></Definition>
+      <IdColumn>PassID</IdColumn>
+    </Column>
+    <Column name="Price">
+      <Definition><![CDATA[
+pass.[Price]
+]]></Definition>
+      <IdColumn>PassID</IdColumn>
+    </Column>
+    <Column name="ValidDays">
+      <Definition><![CDATA[
+pass.[ValidDays]
+]]></Definition>
+      <IdColumn>PassID</IdColumn>
+    </Column>
+    <Column name="PassID">
+      <Definition><![CDATA[
+pass.[PassID]
+]]></Definition>
+      <IdColumn>PassID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_PassLogPass_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

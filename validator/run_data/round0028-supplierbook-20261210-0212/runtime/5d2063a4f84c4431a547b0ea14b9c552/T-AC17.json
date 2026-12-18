@@ -1,0 +1,31 @@
+{
+  "id": "T-AC17",
+  "criterion_id": "T-AC17",
+  "status": "BLOCKED",
+  "message": "Localized native caption is unavailable.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 53,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_5b92c588|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "SupplierName",
+      "record_id": 53,
+      "committed_unchanged": true
+    }
+  ]
+}

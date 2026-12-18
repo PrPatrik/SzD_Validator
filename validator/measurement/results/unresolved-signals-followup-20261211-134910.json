@@ -1,0 +1,1577 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T13:49:10.321683",
+  "original_audit": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\reported-signals-review-20261211-090910.json",
+  "original_audit_sha256": "0d977bd80f0a4fb119955c9b4364401ab7ce711e48f00726c9ae6c1df83cdabd",
+  "scope": "23 originally unresolved positive claims; original reports and classifications preserved.",
+  "method": "Original evidence plus actual platform replay and four explicitly approved targeted live runs.",
+  "summary": {
+    "unresolved": 13,
+    "confirmed": 52,
+    "refuted": 16
+  },
+  "conditional_precision": 0.7647058823529411,
+  "false_discovery_proportion": 0.23529411764705882,
+  "adjudication_coverage": 0.8395061728395061,
+  "logical_precision_bounds": [
+    0.6419753086419753,
+    0.8024691358024691
+  ],
+  "runtime_only": {
+    "confirmed": 49,
+    "refuted": 16,
+    "unresolved": 13,
+    "conditional_precision": 0.7538461538461538
+  },
+  "followup_runs": [
+    {
+      "round": 15,
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\reported-signals-followup\\round15-expensenote-20261211-1320.md",
+      "parent": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\validation-results.json",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\report.json",
+      "status": "FAIL",
+      "selected_counts": {
+        "FAIL": 2
+      },
+      "cases": [
+        {
+          "id": "T-AC14",
+          "status": "FAIL",
+          "message": "Acceptance assertion failed."
+        },
+        {
+          "id": "T-AC19",
+          "status": "FAIL",
+          "message": "Acceptance assertion failed."
+        }
+      ],
+      "restore": "PASS",
+      "checks": {
+        "baseline_restored": "PASS",
+        "fixture_cleanup": "PASS",
+        "deployment_close": "PASS",
+        "connection_close": "PASS",
+        "package_unchanged": "PASS"
+      },
+      "lock_retained": false,
+      "recovery_required": false
+    },
+    {
+      "round": 18,
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\reported-signals-followup\\round0018-audioworkshop-20261211-1324.md",
+      "parent": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\validation-results.json",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json",
+      "status": "FAIL",
+      "selected_counts": {
+        "FAIL": 12
+      },
+      "cases": [
+        {
+          "id": "T-AC7",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC13",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC14",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC15",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC17",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC18",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC19",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC27",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC28",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC29",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC30",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        },
+        {
+          "id": "T-AC31",
+          "status": "FAIL",
+          "message": "Valid UI save did not create exactly one active identity."
+        }
+      ],
+      "restore": "PASS",
+      "checks": {
+        "baseline_restored": "PASS",
+        "fixture_cleanup": "PASS",
+        "deployment_close": "PASS",
+        "connection_close": "PASS",
+        "package_unchanged": "PASS"
+      },
+      "lock_retained": false,
+      "recovery_required": false
+    },
+    {
+      "round": 21,
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\reported-signals-followup\\round0021-passlog-20261211-1337.md",
+      "parent": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\validation-results.json",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\report.json",
+      "status": "FAIL",
+      "selected_counts": {
+        "FAIL": 2
+      },
+      "cases": [
+        {
+          "id": "T-AC16",
+          "criterion_id": "T-AC16",
+          "status": "FAIL",
+          "message": "Visible columns differ from the specification: expected ['HolderName', 'PassName', 'ValidFrom', 'ValidTo', 'Price', 'ValidDays'], observed ['HolderName', 'PassName', 'ValidFrom', 'ValidTo', 'Price', 'ValidDays', 'PassID'].",
+          "executed": true
+        },
+        {
+          "id": "X-AC-DELETED",
+          "criterion_id": "X-AC-DELETED",
+          "status": "FAIL",
+          "message": "Visible columns differ from the specification: expected ['HolderName', 'PassName', 'ValidFrom', 'ValidTo', 'Price', 'ValidDays'], observed ['HolderName', 'PassName', 'ValidFrom', 'ValidTo', 'Price', 'ValidDays', 'PassID'].",
+          "executed": true
+        }
+      ],
+      "restore": "PASS",
+      "checks": {
+        "baseline_restored": "PASS",
+        "fixture_cleanup": "PASS",
+        "deployment_close": "PASS",
+        "connection_close": "PASS",
+        "package_unchanged": "PASS"
+      },
+      "lock_retained": false,
+      "recovery_required": false
+    },
+    {
+      "round": 29,
+      "report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\reported-signals-followup\\round0029-coursedesk-20261211-1339.md",
+      "parent": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\validation-results.json",
+      "runtime": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\report.json",
+      "status": "FAIL",
+      "selected_counts": {
+        "FAIL": 5
+      },
+      "cases": [
+        {
+          "id": "T-AC16",
+          "criterion_id": "T-AC16",
+          "status": "FAIL",
+          "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+          "executed": true
+        },
+        {
+          "id": "T-AC17",
+          "criterion_id": "T-AC17",
+          "status": "FAIL",
+          "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+          "executed": true
+        },
+        {
+          "id": "T-AC18",
+          "criterion_id": "T-AC18",
+          "status": "FAIL",
+          "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+          "executed": true
+        },
+        {
+          "id": "T-AC20",
+          "criterion_id": "T-AC20",
+          "status": "FAIL",
+          "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+          "executed": true
+        },
+        {
+          "id": "X-AC-DELETED",
+          "criterion_id": "X-AC-DELETED",
+          "status": "FAIL",
+          "message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+          "executed": true
+        }
+      ],
+      "restore": "PASS",
+      "checks": {
+        "baseline_restored": "PASS",
+        "fixture_cleanup": "PASS",
+        "deployment_close": "PASS",
+        "connection_close": "PASS",
+        "package_unchanged": "PASS"
+      },
+      "lock_retained": false,
+      "recovery_required": false
+    }
+  ],
+  "earlier_diagnostic_attempt": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\reported-signals-followup\\queue-summary.json",
+  "claims": [
+    {
+      "round": 8,
+      "unit": "T-AC2.1",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Required UI action is absent or ambiguous: new",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\T-AC2.1.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\business-cases.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "justification": "A csomag kategórianézetében nincs explicit létrehozó vezérlő, és az eredeti képernyőkép sem mutat Új gombot. Ez erős hiánytünet, de a történeti natív nézet-/jogosultság-/akciókötéshez nincs új, független állapotmentés. Round8 újrafuttatása nem része a négy roundra adott engedélynek; ezért nem változtatjuk bizonyított alkalmazáshibává a korábbi bizonytalanságot.",
+      "proof_scope": "Offline package inspection; no additional live run approved for this round."
+    },
+    {
+      "round": 15,
+      "unit": "T-AC14",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Acceptance assertion failed.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC14.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC14.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\T-AC14.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "Az eredeti képernyőkép és a változatlan csomag célzott új futása ugyanazt mutatja: a SQL-ben mentett numerikus ÁFA=0 mellett újranyitáskor a natív ComboBox értéke null. A tényleges platformvezérlő offline végrehajtása a 0 kulcsot törli, a 27-et megtartja. Ez visszatöltési/megjelenítési hiba, nem hibás ÁFA-számítás; T-AC19 listafeltételét a sikertelen előfeltétel miatt nem minősítjük hibásnak.",
+      "proof_scope": "Reproduced UI zero-key defect corroborating the historical failure; not the full criterion.",
+      "extracted": {
+        "expected_vat_rate": 0,
+        "native_combo_value": null,
+        "persisted": [
+          {
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91"
+          },
+          {
+            "VatRate": 0,
+            "VatAmount": "0.00",
+            "GrossAmount": "1.50"
+          }
+        ]
+      }
+    },
+    {
+      "round": 15,
+      "unit": "T-AC19",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Acceptance assertion failed.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC19.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC19.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\T-AC19.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "Az eredeti képernyőkép és a változatlan csomag célzott új futása ugyanazt mutatja: a SQL-ben mentett numerikus ÁFA=0 mellett újranyitáskor a natív ComboBox értéke null. A tényleges platformvezérlő offline végrehajtása a 0 kulcsot törli, a 27-et megtartja. Ez visszatöltési/megjelenítési hiba, nem hibás ÁFA-számítás; T-AC19 listafeltételét a sikertelen előfeltétel miatt nem minősítjük hibásnak.",
+      "proof_scope": "Reproduced UI zero-key defect corroborating the historical failure; not the full criterion.",
+      "extracted": {
+        "expected_vat_rate": 0,
+        "native_combo_value": null,
+        "persisted": [
+          {
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00"
+          },
+          {
+            "VatRate": 0,
+            "VatAmount": "0.00",
+            "GrossAmount": "100.00"
+          }
+        ]
+      }
+    },
+    {
+      "round": 18,
+      "unit": "T-AC7",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC7.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC13",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC13.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC13.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC13.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC14",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC14.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC14.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC14.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC15",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC15.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC15.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC15.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC17",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC17.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC17.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC17.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC18",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC18.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC18.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC18.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC19",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC19.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC19.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC19.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC27",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC27.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC27.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC27.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC28",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC28.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC28.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC28.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC29",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC29.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC29.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC29.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC30",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC30.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC30.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC30.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 18,
+      "unit": "T-AC31",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "unresolved",
+      "original_message": "Valid UI save did not create exactly one active identity.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC31.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC31.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC31.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A célzott futás részletesebben rögzíti a kitöltést. T-AC7-ben a cím és a pozíció megmarad, de a DurationSecondsInput már a Mentés előtt üres; a mentés ilyen állapotban valóban nem érvényes. A közvetlen fill és a későbbi Tab/újraszámítás közti azonnali állapot nincs meg, ezért az automatizálás és a mezőt kiürítő alkalmazás felelőssége nem különíthető el bizonyosan. Az eredeti round18 tesztforrás hash-e sem azonos a jelenlegiével. Az előfeltételben elakadt lista/összesítő/módosítási esetek önálló üzleti hibája továbbra sem bizonyított.",
+      "proof_scope": "Narrower current pre-save diagnosis, not proof of the original historical fill branch."
+    },
+    {
+      "round": 21,
+      "unit": "T-AC16",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Visible columns differ from the specification.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\T-AC16.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\T-AC16.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\T-AC16.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A változatlan csomag célzott futásában a tiltott PassID fejléc ténylegesen megjelenik: látható stílus, pozitív szélesség és magasság. A natív definíció értéktípusa és a rács oszlopállapota is mentve van, nem csak egy DOM-név. Az eredeti oszlopeltérési jelzés ezzel alátámasztott. Az offline platformkód a sortörésekkel körülvett false konstanst stringként kezeli; a történeti pontos végrehajtási ág külön nem rekonstruálható.",
+      "proof_scope": "Rendered unexpected technical-key column, corroborated by an unchanged-package rerun.",
+      "extracted": {
+        "field": "PassID",
+        "headers": [
+          {
+            "field": "PassID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          },
+          {
+            "field": "PassID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          },
+          {
+            "field": "PassID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          }
+        ],
+        "native_definitions": [
+          {
+            "name": "PassID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          },
+          {
+            "name": "PassID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          },
+          {
+            "name": "PassID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "round": 21,
+      "unit": "X-AC-DELETED",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Visible columns differ from the specification.",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\X-AC-DELETED.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\X-AC-DELETED.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\X-AC-DELETED.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A változatlan csomag célzott futásában a tiltott PassID fejléc ténylegesen megjelenik: látható stílus, pozitív szélesség és magasság. A natív definíció értéktípusa és a rács oszlopállapota is mentve van, nem csak egy DOM-név. Az eredeti oszlopeltérési jelzés ezzel alátámasztott. Az offline platformkód a sortörésekkel körülvett false konstanst stringként kezeli; a történeti pontos végrehajtási ág külön nem rekonstruálható.",
+      "proof_scope": "Rendered unexpected technical-key column, corroborated by an unchanged-package rerun.",
+      "extracted": {
+        "field": "PassID",
+        "headers": [
+          {
+            "field": "PassID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          },
+          {
+            "field": "PassID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          },
+          {
+            "field": "PassID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          }
+        ],
+        "native_definitions": [
+          {
+            "name": "PassID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          },
+          {
+            "name": "PassID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          },
+          {
+            "name": "PassID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "round": 29,
+      "unit": "T-AC16",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC16.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC16.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC16.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A változatlan csomag célzott futásában a tiltott CourseID fejléc ténylegesen megjelenik: látható stílus, pozitív szélesség és magasság. A natív definíció értéktípusa és a rács oszlopállapota is mentve van, nem csak egy DOM-név. Az eredeti oszlopeltérési jelzés ezzel alátámasztott. Az offline platformkód a sortörésekkel körülvett false konstanst stringként kezeli; a történeti pontos végrehajtási ág külön nem rekonstruálható.",
+      "proof_scope": "Rendered unexpected technical-key column, corroborated by an unchanged-package rerun.",
+      "extracted": {
+        "field": "CourseID",
+        "headers": [
+          {
+            "field": "CourseID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          }
+        ],
+        "native_definitions": [
+          {
+            "name": "CourseID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "round": 29,
+      "unit": "T-AC17",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC17.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC17.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC17.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A változatlan csomag célzott futásában a tiltott CourseID fejléc ténylegesen megjelenik: látható stílus, pozitív szélesség és magasság. A natív definíció értéktípusa és a rács oszlopállapota is mentve van, nem csak egy DOM-név. Az eredeti oszlopeltérési jelzés ezzel alátámasztott. Az offline platformkód a sortörésekkel körülvett false konstanst stringként kezeli; a történeti pontos végrehajtási ág külön nem rekonstruálható.",
+      "proof_scope": "Rendered unexpected technical-key column, corroborated by an unchanged-package rerun.",
+      "extracted": {
+        "field": "CourseID",
+        "headers": [
+          {
+            "field": "CourseID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          }
+        ],
+        "native_definitions": [
+          {
+            "name": "CourseID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "round": 29,
+      "unit": "T-AC18",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC18.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC18.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC18.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A változatlan csomag célzott futásában a tiltott CourseID fejléc ténylegesen megjelenik: látható stílus, pozitív szélesség és magasság. A natív definíció értéktípusa és a rács oszlopállapota is mentve van, nem csak egy DOM-név. Az eredeti oszlopeltérési jelzés ezzel alátámasztott. Az offline platformkód a sortörésekkel körülvett false konstanst stringként kezeli; a történeti pontos végrehajtási ág külön nem rekonstruálható.",
+      "proof_scope": "Rendered unexpected technical-key column, corroborated by an unchanged-package rerun.",
+      "extracted": {
+        "field": "CourseID",
+        "headers": [
+          {
+            "field": "CourseID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          }
+        ],
+        "native_definitions": [
+          {
+            "name": "CourseID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "round": 29,
+      "unit": "T-AC20",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC20.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC20.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC20.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A változatlan csomag célzott futásában a tiltott CourseID fejléc ténylegesen megjelenik: látható stílus, pozitív szélesség és magasság. A natív definíció értéktípusa és a rács oszlopállapota is mentve van, nem csak egy DOM-név. Az eredeti oszlopeltérési jelzés ezzel alátámasztott. Az offline platformkód a sortörésekkel körülvett false konstanst stringként kezeli; a történeti pontos végrehajtási ág külön nem rekonstruálható.",
+      "proof_scope": "Rendered unexpected technical-key column, corroborated by an unchanged-package rerun.",
+      "extracted": {
+        "field": "CourseID",
+        "headers": [
+          {
+            "field": "CourseID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          }
+        ],
+        "native_definitions": [
+          {
+            "name": "CourseID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "round": 29,
+      "unit": "X-AC-DELETED",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Visible columns differ from the specification: expected ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount'], observed ['CourseName', 'CourseCode', 'MaxParticipants', 'LessonCount', 'TotalMinutes', 'ExamCount', 'Cours",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\X-AC-DELETED.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\X-AC-DELETED.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\X-AC-DELETED.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\report.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "current_case_status": "FAIL",
+      "justification": "A változatlan csomag célzott futásában a tiltott CourseID fejléc ténylegesen megjelenik: látható stílus, pozitív szélesség és magasság. A natív definíció értéktípusa és a rács oszlopállapota is mentve van, nem csak egy DOM-név. Az eredeti oszlopeltérési jelzés ezzel alátámasztott. Az offline platformkód a sortörésekkel körülvett false konstanst stringként kezeli; a történeti pontos végrehajtási ág külön nem rekonstruálható.",
+      "proof_scope": "Rendered unexpected technical-key column, corroborated by an unchanged-package rerun.",
+      "extracted": {
+        "field": "CourseID",
+        "headers": [
+          {
+            "field": "CourseID",
+            "display": "inline-block",
+            "visibility": "visible",
+            "width": 200,
+            "height": 28,
+            "x": 1313
+          }
+        ],
+        "native_definitions": [
+          {
+            "name": "CourseID",
+            "visible": {
+              "Type": 3,
+              "ReturnType": "System.Boolean",
+              "DefaultValue": "false",
+              "Expression": "\nfalse\n",
+              "Message": "",
+              "EvalParameters": null,
+              "Evaluated": true,
+              "Value": "\nfalse\n"
+            },
+            "value_type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "round": 35,
+      "unit": "T-AC1",
+      "old_adjudication": "unresolved",
+      "new_adjudication": "confirmed",
+      "original_message": "Persisted field mismatch: CurrentStock",
+      "evidence": [
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\T-AC1.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\T-AC1.png",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\business-journal.json",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\fixture-recovery.json"
+      ],
+      "claim_scope": "The recorded failure reason, not the entire compound acceptance criterion.",
+      "justification": "Az eredeti mentett natív adatválasz ItemID=1 során CurrentStock=null, a várt érték 0. A DataDefinition közvetlenül a tárolt CurrentStock mezőt vetíti ki. A naplók igazolják, hogy ezt az első rekordot natív CreateFormData hozta létre; a későbbi SQL függőségi fixture előtt már létezett. A tényleges dekóder kontrollja megőrzi a 0 és null különbségét. Ehhez nem kellett új StockGuard-telepítés.",
+      "proof_scope": "Newly located evidence from the original run.",
+      "extracted": {
+        "record": {
+          "ItemCode": "33263fad1ef8",
+          "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+          "MinStock": 10,
+          "CurrentStock": null,
+          "NeedsReorder": false,
+          "ItemID": 1
+        },
+        "event_index": 1,
+        "datasets": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\datasets.json",
+        "datasets_sha256": "078ee753ce5dc11dae557d922aafbce95a2942b290916028740754144f2a4d08",
+        "decoder_control": [
+          {
+            "ItemID": 1,
+            "CurrentStock": null
+          },
+          {
+            "ItemID": 2,
+            "CurrentStock": 0
+          }
+        ]
+      }
+    }
+  ],
+  "effective_adjudications": [
+    {
+      "round": 8,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC2.1",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 10,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC8",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 10,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC10",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 10,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC12",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 10,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC13",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 15,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC14",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 15,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC19",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC7",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC13",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC14",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC15",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC17",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC18",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC19",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC27",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC28",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC29",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC30",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 18,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC31",
+      "adjudication": "unresolved"
+    },
+    {
+      "round": 19,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC2",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 19,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC12",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 19,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 20,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC3",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 20,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC13",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 20,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 21,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 21,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 22,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 22,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 23,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 23,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 24,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC3",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 29,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC2",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 29,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC3",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 29,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 29,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC17",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 29,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC18",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 29,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC20",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 29,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC3",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC4",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC13",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC14",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC17",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC18",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC20",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 30,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 31,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC13",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 31,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC14",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 31,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC15",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 31,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 31,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC18",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 31,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-DELETED",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 31,
+      "layer": "runtime_acceptance",
+      "unit": "X-AC-BUDGET-EDIT",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 32,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC2",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 32,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC13",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 33,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC14",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 33,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC15",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 33,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 33,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC17",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 33,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC18",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 34,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC2",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 34,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC5",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 34,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC6",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 35,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC1",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 35,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC2",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 35,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC3",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 35,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC4",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 35,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC6",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 35,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC13",
+      "adjudication": "refuted"
+    },
+    {
+      "round": 35,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC16",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 36,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC14",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 36,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC15",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 36,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC17",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 36,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC18",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 36,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC19",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 36,
+      "layer": "runtime_acceptance",
+      "unit": "T-AC20",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 7,
+      "layer": "corporate_validator",
+      "unit": "CaptionRequiredRule:BusinessObject_OEXP_Game",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 7,
+      "layer": "corporate_validator",
+      "unit": "CaptionRequiredRule:BusinessObject_OEXP_Purchase",
+      "adjudication": "confirmed"
+    },
+    {
+      "round": 12,
+      "layer": "static_integrity",
+      "unit": "STATIC_DELETED_FIELD_LISTED:BusinessObject_OEXP_FeedbackDeskEntry",
+      "adjudication": "confirmed"
+    }
+  ],
+  "evidence_sha256": {
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\T-AC2.1.png": "94b910385eb57b6a8226ca8e415f9c0f5b9571a3a2b1fce9786fa3b050fe29d4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\business-cases.json": "05c48cacae4012a927e365dcd76a3c88517bf2196ceb0592177cea1c7d30c7ad",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round8-assethive-20261202-0130\\runtime\\faa76f089d9049559cdf106cbb7858e9\\report.json": "a414689821973c3220dd7429ea61f5f954a3d9f5bc9f9077bb24ec8ba1c72637",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\measurement\\results\\unresolved-signals-offline-proof-20261211.json": "6352201d1fffb25810ecc49af9da6a79e6348f872457b8a60d5053c4363f8ede",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC14.json": "684162b008bf386c3def2e21f7d8aeb5841f0d2dfba2fcf3cb1322f7fbd82d5c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC14.png": "2493ca0a755fa4309436ff09be649225d66c3d7ed24573bdaad39949a4174238",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\T-AC14.json": "c3061bdc9a4ecb8fbb1cf2cfda2a198ab459adf03b2781289581604aefce12a7",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\report.json": "e77824d5eeeb03bffe806479c8b47791fd83243ec115b5be12219693ca2f0999",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC19.json": "d17f44369fc9f4db7ba61e85468e4c84d4f377289f3904f254c657d08993c746",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261208-1321\\runtime\\b256ee34cda0423b80a5185e7271939f\\T-AC19.png": "0b20876b16eeff3ea749c813700593a86ed508f5b3ac246cec808dc5fb5b8362",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round15-expensenote-20261211-1320\\runtime\\db5aaf123af84619a6ff18dcfe08895c\\T-AC19.json": "f8a195744240f76844822dd4337c71c8f25c61687405c10af0ead7c0b0236cf0",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC7.json": "17de306418f436341483585bce391cb1b0b7c064374d8ae5e843f778c6b9f8ed",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC7.png": "94a597ad5073197bce869f7b5036d2ac6c3564d36316f1c7d3f57831a9cf0631",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC7.json": "4976d2927a3c23989c637760d8edd665f510e4d3d44f6ccf0bea98ee5c2b544d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\report.json": "d3b5f36c445d43b1e3f233ee7ff6593a05e3407f473385ea0c6df910b37b2bc7",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC13.json": "57e06822e4b7f0a18300060d094c29b33675b37589ba6d821735f27736f3c038",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC13.png": "04c2c59fd8026a4207b274e9fbda4c36959c3822556c96381befc51629226203",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC13.json": "38bf238652de63b38b4f979e8958b015eab86a7f4c1e9343feb5abc937bd83dc",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC14.json": "4b896db586b5d5f671d534812f4fdec155c3ad3ece129d5b8465845e4064fe29",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC14.png": "94a597ad5073197bce869f7b5036d2ac6c3564d36316f1c7d3f57831a9cf0631",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC14.json": "9300bdeeee5a25c68adf8b11c725855774851b94b8591fa57eee694672fcd0fc",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC15.json": "eb822f36921036b3ba071e76c1c90a3e3bbdaff187ada94cfec9718a40f50daf",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC15.png": "94a597ad5073197bce869f7b5036d2ac6c3564d36316f1c7d3f57831a9cf0631",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC15.json": "771eb26790002207f21ede7c8e480158ff97fa2c69822355326615e4a9001137",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC17.json": "6ba0cc31959d89475c69322cebb392de66a3fcc8b5cc4df6dbabc9eeb4a7c908",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC17.png": "65fe48154a83f29dacb67e0eba5e70091c99c1a51a523799f9b72c1665eeac53",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC17.json": "0cba4e09abe1710855dad6985fd319841645d222ef8c810aa27121786e7e6c61",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC18.json": "193f593bbfb03483833be4502c9bc413dc85f36e5dc4c8d11bf5b3518c08f0c8",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC18.png": "53ef7a69b349b0145394d944618ac6210bb3da7c28ac35d2b6f5a1eb02fe4f51",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC18.json": "35b649fdff059199a5f000e358bd6a976f40f655fc7d0008b84d762d084d23db",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC19.json": "b40869cf31dd1210636082796364e960ed03222e0d1b48dc660320e400aac25a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC19.png": "3ff313b90ed4aa7193e6aa6a86ecb1be351af7135973c7be3f60a35c8fa39328",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC19.json": "3564b09c3c0217acdd6f6be9f7556ebd381fffa48b0ba8743da5c6e5169a586f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC27.json": "475252582ff8b3d82bba5b79f5ef2fd4c372f0ba1fa4671dd4816022e4135fb4",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC27.png": "a2612b2e214c86bf7460d12ed4ad0baf0b2279a06c09827f28630df5a7a4ed69",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC27.json": "8b166fca83fccc9119056022ecf53e9863fe5e6c6254733388eab6b95202221f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC28.json": "d0c00e61bf32131ea02b7004b26260678b7e6af4705c16c8fe4e769f3557e5cd",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC28.png": "5f24fdcb923e6ac6b48d1c0658fda0cb41654fec416f1feb62be5256185f6dc5",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC28.json": "b772ee1ec5841a90b45034cbe0b5961e916bceb3da1946507b2f5c1b2de7b5a7",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC29.json": "15d167429e8f61e4f7e2e5c4b39a99aad68808bd24730795a062fd0adcf3a056",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC29.png": "aa59f431bf494d333fb25b0992a24f249277d250d60d2c2cd3f37d9d3bb0d7a1",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC29.json": "bef13ad8bc3fcb879ad457e0ec9ea63a5adf862255710b170df91863d81800a2",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC30.json": "e59fc8a9a2281f20480b9433eb6f2fae43e202eadc557568ea5df961812a0cb5",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC30.png": "8fb759bb6fc76d64b81a9ffd4e6ff10baea21854a6477f6bc63544640ee50aaf",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC30.json": "a17a33ca985535773caa39c40c2fe88cf8e333cdd0594e90d3409de4b5ff1e50",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC31.json": "6e973c8b25341ff111df33cc47f50641d47d3ab7afe7b8471eca093fbf505e08",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261208-1520\\runtime\\afaa567d40164818aa2679d886e60542\\T-AC31.png": "25ffb0f034e37577f5a1d5ee11fe6c8268a189076e734707ba68f5c4a4a82c42",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0018-audioworkshop-20261211-1324\\runtime\\350db37c8d5a4cbc96612aac27d73ed7\\T-AC31.json": "a4e600b480d2230ebda97d9f97ad0a181e3cb5b6df2f125e1376f2607b3ca4dd",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\T-AC16.json": "b699f281d8838cb2ad62bb823da6f0796ad95617ff31fd54a2e3cc191a1f675c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\T-AC16.png": "1a7399ad9baf23a2e14a57b4db89441ec3fcc4833f73b6a71c04c5a148a9425d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\T-AC16.json": "4d5cc688ba6288366bf21c00098b1f64e489ee27e42c060bea02710e2df716c6",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\report.json": "d488ae025dec8f5eee109c056125f27db1327996282434dfbe9ee9134920b905",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\X-AC-DELETED.json": "d3886c4c4d591852cd2f9b9be2fad279e68a23d08f16fbbdcb5108b8914e79b6",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261209-2311\\runtime\\aef11b3d87dc43e5bd533d45a4f7c2bc\\X-AC-DELETED.png": "1a7399ad9baf23a2e14a57b4db89441ec3fcc4833f73b6a71c04c5a148a9425d",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0021-passlog-20261211-1337\\runtime\\628d06d2f57e46d1905ad4e7bc46bd01\\X-AC-DELETED.json": "5ac83bcf1e3746b554e96739614542117cef801400ff97e2196def3d53603650",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC16.json": "fa1d44b9b79df210ed954320b07eb8274581f8ede3f5a013b0c4f81386d7284f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC16.png": "a01c8adf41ac2e74ca3346a0a521aca611d68c4462adadef13a23e10406670b1",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC16.json": "a8e63e282638c6907f3630bda2c9d23414b39ecbcdbcb97068131bd04b125692",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\report.json": "cc826d540eb61550a9e6f2cc9f5900dfd5ab1eaf39acb5ec6624516dcfade3b3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC17.json": "aca3856a41114277af680d0cd0e51934a6a2d98791e13550b3da4ab0e357e838",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC17.png": "cdbb66bd378717b8a2f8a8e332cebc21ac8c085b5b3aa9f4c0b7e5ed96fc4e1b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC17.json": "eb0bc6a20f0daca074b1c26bb32dfbe1ab481b3add83406fead85558ca62b303",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC18.json": "2fc27b3aed7bd58677ec4e1caba6fbc4cfb0781ca4ef29f8c15d4aeb01cb9e0a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC18.png": "73a8fdb1d056341beb20adbbfa4a73a6da40e15c324e72f00e1be1f249567a21",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC18.json": "a03b3993c9c9fc5fb33ad271149f9b3824b9a4ba7c678e18ca4b1d63ff445e52",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC20.json": "4d8a4745f47183c65e3ed324374630d5d57190d5d4cf31e9aaff218e5b8138dd",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\T-AC20.png": "064e7d91e9c7751fa95d8ddcee06d3b9a3bd4de976eb77ff8071abd48ca42717",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\T-AC20.json": "d47892d2f7024b494df1160c8a3bd79daa594b2b9c8f86258c4663cc3ce3171f",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\X-AC-DELETED.json": "54d3dc9835f69d4a9845f5ba3fe69e8099472dbb5b02154b86484d1648b89174",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261210-0228\\runtime\\5ea84cbd2f384436a44094b65019a482\\X-AC-DELETED.png": "7637f10cfc63c3bf8d65420f98daad841d0653a3f11d024d4f9ece9530b17974",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0029-coursedesk-20261211-1339\\runtime\\84ebf58713d548938e99dab3bd595bb5\\X-AC-DELETED.json": "541e85b5e1d346497b0a4131cdf50fde171a0b5ecba943fc223c5f3d11ac4521",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\T-AC1.json": "c02d921878b317114a14f2524ee67f397d6363428c146ec32f7cb332947147ed",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\T-AC1.png": "9f02d0ed019200978e0ff2303f327ff8ead1ce005ee482c25ea70ba704e2ea51",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\business-journal.json": "d11cebca93c31bcc64c000cb37874c4e9f8e9c367c7989440a786b68a32a315c",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0035-stockguard-20261210-1237\\runtime\\28901fe863654a60a2ec19a16897e9f4\\fixture-recovery.json": "ff92a16604238fadfe358e9e5f390a7cd5575784ac2a823b8c37c4fb03500def"
+  },
+  "protected_input_sha256": {
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\.env": "4769cf219b8b07a0133a3819cfdeb48f5bf4b1ee211b1198e933a2d1a9daac59",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\runtime\\runtime.local.json": "c1739acb5cc25d9ba65b8a39426dc870234103a7e9d687ef2fc204c6c39e53fa",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_signal_review.py": "cc48e0652a1f6aeade8fb301d5a775e56b8fbcbb5e1c3fc3f727e8287b75dee3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round14.py": "e75239a96445eac75731e2be4cdf5fb38fbf9803aec5f2ac3bf3b923cc9fa54e",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round15.py": "e5a33576545b917c087f1f62b659d236b306e077d6c72982a63143a64655fcf9",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round17.py": "025a5bb78fe16087b8e4022669a2f05cdc3e9e892b91f1e5436f3fe8d395831b",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round18.py": "441cb885f143ec09422f57bc795d8c19756734a5790df95d5959f1bea6f00436",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round21.py": "8d3f3a24874968a6dc7f918a4cb557284d1a1be4157bf4d0881132f9a2ecaf8a",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round29.py": "94b81af6e487639fc0119518dd9ab2e409cc3cb50adfd1ee390ad08f1ea88de3",
+    "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\round_runtime.py": "0c9a68f7b97485e34500feab55b8cab15bc4210dc15d5d1130af79b49a53fd23"
+  },
+  "limitations": [
+    "Positive-only assistant review, not blind independent human adjudication.",
+    "Correlated occurrences are not independent defects.",
+    "Reruns corroborate original claims but do not prove every historical branch or transitive-helper identity.",
+    "Recall, FPR, TN and FN cannot be estimated from this positive-only review.",
+    "Original30 runtime/report counts and illustrated thesis snapshot are not silently rewritten."
+  ]
+}

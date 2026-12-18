@@ -1,0 +1,1 @@
+SET XACT_ABORT ON; BEGIN TRANSACTION; IF OBJECT_ID(N'dbo.OEXP_LeaveFlowRequest_ManagerApproval',N'U') IS NOT NULL BEGIN IF EXISTS(SELECT 1 FROM dbo.[OEXP_LeaveFlowRequest_ManagerApproval] WITH(TABLOCKX,HOLDLOCK)) THROW 51000,'Acceptance table is not empty',1; DROP TABLE dbo.[OEXP_LeaveFlowRequest_ManagerApproval]; END; COMMIT;

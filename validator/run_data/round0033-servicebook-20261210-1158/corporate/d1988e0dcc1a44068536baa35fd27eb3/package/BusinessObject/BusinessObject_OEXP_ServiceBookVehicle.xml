@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_ServiceBook_BusinessObject.Vehicle#]</Caption>
+  <Guid>7c44bb3a-9e35-4e8b-a8d3-0d4d8d5e2f61</Guid>
+  <DataTable>OEXP_ServiceBookVehicle</DataTable>
+  <UniqueIDColumn>VehicleID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="VehicleID" />
+    <Field name="Plate" />
+    <Field name="Model" />
+    <Field name="ManufactureYear" />
+    <Field name="ManufactureYearInput" />
+    <Field name="OdometerKm" />
+    <Field name="OdometerKmInput" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_ServiceBook_BusinessObject.Vehicle_Invalid#]"><![CDATA[
+DECLARE @Plate NVARCHAR(MAX) = N'[##Field.Plate##]'
+DECLARE @Model NVARCHAR(MAX) = N'[##Field.Model##]'
+DECLARE @YearRaw NVARCHAR(MAX) = N'[##Field.ManufactureYearInput##]'
+DECLARE @Year INT
+IF DATALENGTH(@YearRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@YearRaw) = 2 * LEN(@YearRaw)
+    AND @YearRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Year = TRY_CONVERT(INT, @YearRaw)
+DECLARE @OdoRaw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @Odo INT
+IF DATALENGTH(@OdoRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@OdoRaw) = 2 * LEN(@OdoRaw)
+    AND @OdoRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Odo = TRY_CONVERT(INT, @OdoRaw)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@Plate)), N'') IS NULL OR DATALENGTH(@Plate) > 30
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.RequiredPlate#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@Model)), N'') IS NULL OR DATALENGTH(@Model) > 160
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.RequiredModel#]'
+ELSE IF @Year IS NULL OR @Year NOT BETWEEN 1950 AND 2100
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.ManufactureYear##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.ManufactureYear##]', N'')) <> @Year
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.InvalidManufactureYear#]'
+ELSE IF @Odo IS NULL OR @Odo NOT BETWEEN 0 AND 2000000
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.OdometerKm##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.OdometerKm##]', N'')) <> @Odo
+    SET @Message = N'[#OEXP_ServiceBook_BusinessObject.InvalidVehicleOdometerKm#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

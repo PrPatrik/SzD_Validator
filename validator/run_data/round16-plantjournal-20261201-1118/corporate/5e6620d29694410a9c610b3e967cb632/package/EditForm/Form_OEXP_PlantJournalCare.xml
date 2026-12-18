@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+<Caption>[#OEXP_PlantJournal_UI.Care#]</Caption>
+<BusinessObject>BusinessObject_OEXP_PlantJournalCare</BusinessObject>
+<DataDefinition>DataDefinition_OEXP_PlantJournalCareEdit</DataDefinition>
+<ControlGroups>
+<ControlGroup name="CG_PlantID">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PlantID##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_PlantID</Name><Caption>[#OEXP_PlantJournal_UI.Plant#]</Caption></Control>
+<Control>
+<Type>ComboBox</Type>
+<Name>ComboBox_PlantID</Name>
+<BindingName>PlantID</BindingName>
+
+
+<ComboDefinition>Combo_OEXP_PlantJournalPlant</ComboDefinition>
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_CareDate">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CareDate##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_CareDate</Name><Caption>[#OEXP_PlantJournal_Field.CareDate#]</Caption></Control>
+<Control>
+<Type>Date</Type>
+<Name>Date_CareDate</Name>
+<BindingName>CareDate</BindingName>
+
+
+
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_Activity">
+<Rules><Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Activity##]' == ''
+]]></Required></Rules>
+<Controls>
+<Control><Type>Label</Type><Name>Label_Activity</Name><Caption>[#OEXP_PlantJournal_Field.Activity#]</Caption></Control>
+<Control>
+<Type>ComboBox</Type>
+<Name>ComboBox_Activity</Name>
+<BindingName>Activity</BindingName>
+
+
+<ComboDefinition>Combo_OEXP_PlantJournalActivity</ComboDefinition>
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_WaterMlInput">
+
+<Controls>
+<Control><Type>Label</Type><Name>Label_WaterMlInput</Name><Caption>[#OEXP_PlantJournal_Field.WaterMl#]</Caption></Control>
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_WaterMlInput</Name>
+<BindingName>WaterMlInput</BindingName>
+<MaxLength>64</MaxLength>
+
+
+
+<ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_PlantJournal_Validation.InvalidWater#]"><![CDATA[
+/^(?:[0-9]+(?:[.,][0-9]{1,2})?)?$/.test('[##Field.WaterMlInput##]') && ('[##Field.WaterMlInput##]' == '' || (Number('[##Field.WaterMlInput##]'.replace(',', '.')) >= 0.01 && Number('[##Field.WaterMlInput##]'.replace(',', '.')) <= 10000))
+]]></ValidateRule>
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_Notes">
+
+<Controls>
+<Control><Type>Label</Type><Name>Label_Notes</Name><Caption>[#OEXP_PlantJournal_Field.Notes#]</Caption></Control>
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_Notes</Name>
+<BindingName>Notes</BindingName>
+<MaxLength>1000</MaxLength>
+<IsMultiline>true</IsMultiline>
+
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_WaterMl">
+<Rules><Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible><Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly></Rules>
+<Controls>
+
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_WaterMl</Name>
+<BindingName>WaterMl</BindingName>
+
+
+
+<ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.WaterMlInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @WaterMl DECIMAL(8,2)
+DECLARE @Valid BIT = 0
+IF @Raw IS NULL OR DATALENGTH(@Raw) = 0
+    SET @Valid = 1
+ELSE IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+BEGIN
+    SET @WaterMl = TRY_CONVERT(DECIMAL(8,2), @Normalized)
+    IF @WaterMl BETWEEN 0.01 AND 10000.00 SET @Valid = 1
+END
+SELECT CASE WHEN @Valid = 1 THEN @WaterMl END
+]]></ComputedValue><Recomputing>Always</Recomputing>
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="CG_CareID">
+<Rules><Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible><Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly></Rules>
+<Controls>
+
+<Control>
+<Type>TextBox</Type>
+<Name>TextBox_CareID</Name>
+<BindingName>CareID</BindingName>
+
+
+
+
+
+</Control>
+</Controls>
+</ControlGroup>
+<ControlGroup name="ButtonGroup"><Controls>
+<Control><Type>SaveButton</Type><Name>SaveButton</Name><Caption>[#OEXP_PlantJournal_UI.Save#]</Caption></Control>
+<Control><Type>CancelButton</Type><Name>CancelButton</Name><Caption>[#OEXP_PlantJournal_UI.Cancel#]</Caption></Control>
+</Controls></ControlGroup>
+</ControlGroups>
+<ControlGroupOrders><ControlGroupOrder isAutomatic="true" /></ControlGroupOrders>
+</Form>

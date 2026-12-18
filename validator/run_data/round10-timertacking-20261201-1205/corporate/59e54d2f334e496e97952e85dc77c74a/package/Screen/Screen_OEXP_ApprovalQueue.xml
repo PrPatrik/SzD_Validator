@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+    <Caption>[#OEXP_Screen.ApprovalQueue#]</Caption>
+    <Width>1100</Width>
+    <Height>700</Height>
+    <Component>Component_OEXP_ApprovalQueue</Component>
+</Screen>

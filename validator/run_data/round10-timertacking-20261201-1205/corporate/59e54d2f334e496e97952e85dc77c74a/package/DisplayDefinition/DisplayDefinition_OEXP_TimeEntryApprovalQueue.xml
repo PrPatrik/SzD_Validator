@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+    <Caption>[#OEXP_DisplayDefinition.Approval_Caption#]</Caption>
+    <DataDefinition>DataDefinition_OEXP_TimeEntryApprovalQueue</DataDefinition>
+    <UniqueIDColumn>TimeEntryID</UniqueIDColumn>
+    <UniqueBusinessObject>BusinessObject_OEXP_TimeEntry</UniqueBusinessObject>
+    <OutFilterColumn>TimeEntryID</OutFilterColumn>
+    <ViewType>Table</ViewType>
+    <OrderBy direction="Asc">WeekStartDate</OrderBy>
+    <MultipleSelectionMode>AllElementsCanBeDeselected</MultipleSelectionMode>
+    <DefaultSelectionType>Multiple</DefaultSelectionType>
+    <TableViewOptions>
+        <IsSimpleFilterEnabled>true</IsSimpleFilterEnabled>
+    </TableViewOptions>
+    <Columns>
+        <Column name="TimeEntryID">
+            <Visible type="Constant" return="boolean" default="false">false</Visible>
+        </Column>
+        <Column name="EmployeeName">
+            <Caption>[#OEXP_DisplayDefinition.Approval_Employee#]</Caption>
+        </Column>
+        <Column name="WeekStartDate">
+            <Caption>[#OEXP_DisplayDefinition.Approval_Week#]</Caption>
+            <Format>Date</Format>
+        </Column>
+        <Column name="TotalHours">
+            <Caption>[#OEXP_DisplayDefinition.Approval_Hours#]</Caption>
+        </Column>
+        <Column name="Note">
+            <Caption>[#OEXP_DisplayDefinition.Approval_Note#]</Caption>
+        </Column>
+        <Column name="StatusLabel">
+            <Caption>[#OEXP_DisplayDefinition.Approval_Status#]</Caption>
+        </Column>
+    </Columns>
+    <ControlPanel>
+        <Controls>
+            <Control>
+                <Name>RejectionComment</Name>
+                <Type>TextSearch</Type>
+                <Caption>[#OEXP_DisplayDefinition.Approval_Comment#]</Caption>
+                <ConnectedColumnDefinition>[t].[RejectionNote]</ConnectedColumnDefinition>
+                <Width>350</Width>
+            </Control>
+            <Control>
+                <Name>AB_Approve</Name>
+                <Type>ActionButton</Type>
+                <Caption>[#OEXP_DisplayDefinition.Approval_Approve#]</Caption>
+                <OnButtonClick>
+                    <ActionType>ProcessResultSet</ActionType>
+                    <RefreshAfterAction>Component</RefreshAfterAction>
+                    <CloseScreenAfterAction>false</CloseScreenAfterAction>
+                    <OnlySelectedRows>true</OnlySelectedRows>
+                    <StoredProcedure>[dbo].[OEXP_prs_ApproveTimeEntries]</StoredProcedure>
+                </OnButtonClick>
+            </Control>
+            <Control>
+                <Name>AB_Reject</Name>
+                <Type>ActionButton</Type>
+                <Caption>[#OEXP_DisplayDefinition.Approval_Reject#]</Caption>
+                <OnButtonClick>
+                    <ActionType>ProcessResultSet</ActionType>
+                    <RefreshAfterAction>Component</RefreshAfterAction>
+                    <CloseScreenAfterAction>false</CloseScreenAfterAction>
+                    <OnlySelectedRows>true</OnlySelectedRows>
+                    <StoredProcedure>[dbo].[OEXP_prs_RejectTimeEntries]</StoredProcedure>
+                </OnButtonClick>
+            </Control>
+        </Controls>
+    </ControlPanel>
+</DisplayDefinition>

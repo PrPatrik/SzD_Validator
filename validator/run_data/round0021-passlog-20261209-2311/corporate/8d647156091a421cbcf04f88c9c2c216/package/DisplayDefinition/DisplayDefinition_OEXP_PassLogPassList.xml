@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_PassLogPassList</DataDefinition>
+  <UniqueIDColumn>PassID</UniqueIDColumn>
+  <OutFilterColumn>PassID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">ValidFrom</By>
+    <By direction="Desc">PassID</By>
+  </Order>
+  <Columns>
+    <Column name="HolderName">
+      <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_HolderName#]</Caption>
+    </Column>
+    <Column name="PassName">
+      <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_PassName#]</Caption>
+    </Column>
+    <Column name="ValidFrom">
+      <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_ValidFrom#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="ValidTo">
+      <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_ValidTo#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="Price">
+      <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_Price#]</Caption>
+    </Column>
+    <Column name="ValidDays">
+      <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_ValidDays#]</Caption>
+    </Column>
+    <Column name="PassID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="HolderName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewPass</Name>
+        <Caption>[#OEXP_PassLog_DisplayDefinition.PassList_New#]</Caption>
+        <Screen>Screen_OEXP_PassLogPassEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_PassLogPass</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>HolderName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_PassLogPassEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

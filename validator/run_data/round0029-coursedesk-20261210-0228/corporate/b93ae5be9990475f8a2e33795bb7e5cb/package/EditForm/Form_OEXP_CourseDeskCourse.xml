@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_CourseDesk_EditForm.Course_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_CourseDeskCourse</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_CourseDeskCourseEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_CourseName">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only course name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CourseName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CourseName</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Course_CourseName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CourseName</Name>
+          <BindingName>CourseName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CourseCode">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only course code -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CourseCode##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CourseCode</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Course_CourseCode#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CourseCode</Name>
+          <BindingName>CourseCode</BindingName>
+          <MaxLength>20</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MaxParticipantsInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.MaxParticipantsInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_MaxParticipantsInput</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Course_MaxParticipants#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_MaxParticipantsInput</Name>
+          <BindingName>MaxParticipantsInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC5: digits only, 1..500, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.MaxParticipantsInput##]'
+DECLARE @MaxParticipants INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MaxParticipants = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @MaxParticipants IS NULL OR @MaxParticipants NOT BETWEEN 1 AND 500
+    THEN N'[#OEXP_CourseDesk_BusinessObject.InvalidMaxParticipants#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MaxParticipants">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_MaxParticipants</Name>
+          <BindingName>MaxParticipants</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.MaxParticipantsInput##]'
+DECLARE @MaxParticipants INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MaxParticipants = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @MaxParticipants BETWEEN 1 AND 500 THEN @MaxParticipants END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CourseID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CourseID</Name>
+          <BindingName>CourseID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Course_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Course_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

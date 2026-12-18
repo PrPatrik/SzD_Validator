@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_AudioWorkshopEpisode] AS episode
+WHERE episode.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="EpisodeID">
+      <Definition><![CDATA[
+episode.[EpisodeID]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_AudioWorkshopEpisode_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[
+episode.[Title]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="RecordingDate">
+      <Definition><![CDATA[
+episode.[RecordingDate]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="TargetSeconds">
+      <Definition><![CDATA[
+episode.[TargetSeconds]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="TargetSecondsInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), episode.[TargetSeconds]) AS [TargetSecondsInput]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+episode.[Created]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+episode.[CreatedByID]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+episode.[LastModified]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+episode.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+episode.[Deleted]
+]]></Definition>
+      <IdColumn>EpisodeID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_AudioWorkshopEpisode_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[episode.[EpisodeID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

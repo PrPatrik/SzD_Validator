@@ -1,0 +1,206 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_ParkingSpot_EditForm.Spot_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_ParkingSpotSpot</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_ParkingSpotSpotEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_SpotCode">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only spot code -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.SpotCode##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_SpotCode</Name>
+          <Caption>[#OEXP_ParkingSpot_EditForm.Spot_SpotCode#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SpotCode</Name>
+          <BindingName>SpotCode</BindingName>
+          <MaxLength>10</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LevelInput">
+      <Rules>
+        <!-- T-AC4: '0' is a non-empty string, so this correctly treats Level=0 as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.LevelInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_LevelInput</Name>
+          <Caption>[#OEXP_ParkingSpot_EditForm.Spot_Level#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_LevelInput</Name>
+          <BindingName>LevelInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC5: optional leading minus, digits only, -3..12, no silent rounding -->
+          <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_ParkingSpot_BusinessObject.InvalidLevel#]"><![CDATA[
+/^-?[0-9]+$/.test('[##Field.LevelInput##]') && Number('[##Field.LevelInput##]') >= -3 && Number('[##Field.LevelInput##]') <= 12
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HasCharger">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_HasCharger</Name>
+          <Caption>[#OEXP_ParkingSpot_EditForm.Spot_HasCharger#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC2/T-AC8: bound straight to the field; BO Field.DefaultValue supplies false on new records -->
+          <Type>CheckBox</Type>
+          <Name>CheckBox_HasCharger</Name>
+          <BindingName>HasCharger</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MonthlyFeeInput">
+      <Rules>
+        <!-- T-AC6: '0.00' is a non-empty string, so Level/Fee of 0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.MonthlyFeeInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_MonthlyFeeInput</Name>
+          <Caption>[#OEXP_ParkingSpot_EditForm.Spot_MonthlyFee#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_MonthlyFeeInput</Name>
+          <BindingName>MonthlyFeeInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC7: digits with at most one '.'/',' and at most 2 decimals, 0.00..99999.99, no silent rounding -->
+          <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_ParkingSpot_BusinessObject.InvalidMonthlyFee#]"><![CDATA[
+/^[0-9]+([.,][0-9]{1,2})?$/.test('[##Field.MonthlyFeeInput##]') && Number('[##Field.MonthlyFeeInput##]'.replace(',', '.')) >= 0 && Number('[##Field.MonthlyFeeInput##]'.replace(',', '.')) <= 99999.99
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Level">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Level</Name>
+          <BindingName>Level</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @LevelRaw NVARCHAR(MAX) = N'[##Field.LevelInput##]'
+DECLARE @Level INT
+DECLARE @LevelDigits NVARCHAR(MAX) = CASE WHEN LEFT(@LevelRaw, 1) = N'-' THEN SUBSTRING(@LevelRaw, 2, 4000) ELSE @LevelRaw END
+IF DATALENGTH(@LevelRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@LevelRaw) = 2 * LEN(@LevelRaw)
+    AND DATALENGTH(@LevelDigits) >= 2
+    AND @LevelDigits COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Level = TRY_CONVERT(INT, @LevelRaw)
+SELECT CASE WHEN @Level BETWEEN -3 AND 12 THEN @Level END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MonthlyFee">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_MonthlyFee</Name>
+          <BindingName>MonthlyFee</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @FeeRaw NVARCHAR(MAX) = N'[##Field.MonthlyFeeInput##]'
+DECLARE @FeeNormalized NVARCHAR(MAX) = REPLACE(@FeeRaw, N',', N'.')
+DECLARE @MonthlyFee DECIMAL(9,2)
+IF @FeeRaw IS NOT NULL
+    AND DATALENGTH(@FeeRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@FeeRaw) = 2 * LEN(@FeeRaw)
+    AND @FeeNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@FeeNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@FeeNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@FeeNormalized) - LEN(REPLACE(@FeeNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @FeeNormalized) = 0
+        OR LEN(@FeeNormalized) - CHARINDEX(N'.', @FeeNormalized) BETWEEN 1 AND 2)
+    SET @MonthlyFee = TRY_CONVERT(DECIMAL(9,2), @FeeNormalized)
+SELECT CASE WHEN @MonthlyFee BETWEEN 0.00 AND 99999.99 THEN @MonthlyFee END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Notes">
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Notes</Name>
+          <Caption>[#OEXP_ParkingSpot_EditForm.Spot_Notes#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Notes</Name>
+          <BindingName>Notes</BindingName>
+          <IsMultiline>true</IsMultiline>
+          <MaxLength>500</MaxLength>
+          <CharacterCounterType>Remaining</CharacterCounterType>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_SpotID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SpotID</Name>
+          <BindingName>SpotID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_ParkingSpot_EditForm.Spot_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_ParkingSpot_EditForm.Spot_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

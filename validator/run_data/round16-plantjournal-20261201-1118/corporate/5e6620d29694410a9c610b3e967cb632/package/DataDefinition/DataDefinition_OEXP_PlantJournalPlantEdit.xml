@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+<SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PlantJournalPlant] AS entry
+WHERE entry.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+<Columns>
+<Column name="PlantID">
+<Definition><![CDATA[
+entry.[PlantID]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+<OutFilter><Alias>OEXP_PlantJournalPlant_ID</Alias><Type>Out</Type></OutFilter>
+</Column>
+<Column name="Name">
+<Definition><![CDATA[
+entry.[Name]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="Variety">
+<Definition><![CDATA[
+entry.[Variety]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="Location">
+<Definition><![CDATA[
+entry.[Location]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="Created">
+<Definition><![CDATA[
+entry.[Created]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="CreatedByID">
+<Definition><![CDATA[
+entry.[CreatedByID]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="LastModified">
+<Definition><![CDATA[
+entry.[LastModified]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="LastModifiedByID">
+<Definition><![CDATA[
+entry.[LastModifiedByID]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+<Column name="Deleted">
+<Definition><![CDATA[
+entry.[Deleted]
+]]></Definition>
+<IdColumn>PlantID</IdColumn>
+
+</Column>
+</Columns>
+<InFilters><InFilter><Alias>OEXP_PlantJournalPlant_ID</Alias><ConnectedColumnDefinition><![CDATA[
+entry.[PlantID]
+]]></ConnectedColumnDefinition></InFilter></InFilters>
+</DataDefinition>

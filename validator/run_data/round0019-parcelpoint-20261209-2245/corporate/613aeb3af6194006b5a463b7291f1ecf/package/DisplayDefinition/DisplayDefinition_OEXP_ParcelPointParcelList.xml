@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_ParcelPoint_DisplayDefinition.ParcelList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_ParcelPointParcelList</DataDefinition>
+  <UniqueIDColumn>ParcelID</UniqueIDColumn>
+  <OutFilterColumn>ParcelID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">ReceivedOn</By>
+    <By direction="Desc">ParcelID</By>
+  </Order>
+  <Columns>
+    <Column name="TrackingNumber">
+      <Caption>[#OEXP_ParcelPoint_DisplayDefinition.ParcelList_TrackingNumber#]</Caption>
+    </Column>
+    <Column name="RecipientName">
+      <Caption>[#OEXP_ParcelPoint_DisplayDefinition.ParcelList_RecipientName#]</Caption>
+    </Column>
+    <Column name="ReceivedOn">
+      <Caption>[#OEXP_ParcelPoint_DisplayDefinition.ParcelList_ReceivedOn#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="WeightGrams">
+      <Caption>[#OEXP_ParcelPoint_DisplayDefinition.ParcelList_WeightGrams#]</Caption>
+    </Column>
+    <Column name="ParcelID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="TrackingNumber">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewParcel</Name>
+        <Caption>[#OEXP_ParcelPoint_DisplayDefinition.ParcelList_New#]</Caption>
+        <Screen>Screen_OEXP_ParcelPointParcelEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_ParcelPointParcel</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>TrackingNumber</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_ParcelPointParcelEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

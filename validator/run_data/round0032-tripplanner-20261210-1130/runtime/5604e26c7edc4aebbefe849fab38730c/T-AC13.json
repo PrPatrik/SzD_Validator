@@ -1,0 +1,213 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['TripName', 'Budget', 'StopCount', 'TotalNights', 'TotalCost', 'RemainingBudget'], observed ['TripName', 'Budget', 'StopCount', 'TotalNights', 'TotalCost', 'RemainingBudget', 'TripID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "trip",
+      "sql_record": {
+        "TripID": 1,
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_A",
+        "Budget": "50000.00",
+        "BudgetInput": "50000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "trip",
+      "sql_record": {
+        "TripID": 2,
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_B",
+        "Budget": "100000.00",
+        "BudgetInput": "100000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "trip",
+      "sql_record": {
+        "TripID": 3,
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_C",
+        "Budget": "10000.00",
+        "BudgetInput": "10000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "stop",
+      "sql_record": {
+        "StopID": 1,
+        "TripID": 2,
+        "Position": 1,
+        "PositionInput": "1",
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_B1",
+        "Nights": 2,
+        "NightsInput": "2",
+        "Cost": "30000.00",
+        "CostInput": "30000.00",
+        "Transport": "Train",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "stop",
+      "sql_record": {
+        "StopID": 2,
+        "TripID": 2,
+        "Position": 2,
+        "PositionInput": "2",
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_B2",
+        "Nights": 0,
+        "NightsInput": "0",
+        "Cost": "5000.50",
+        "CostInput": "5000.50",
+        "Transport": "Bus",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "stop",
+      "sql_record": {
+        "StopID": 3,
+        "TripID": 2,
+        "Position": 3,
+        "PositionInput": "3",
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_B3",
+        "Nights": 4,
+        "NightsInput": "4",
+        "Cost": "45000.00",
+        "CostInput": "45000.00",
+        "Transport": "Plane",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "stop",
+      "sql_record": {
+        "StopID": 4,
+        "TripID": 3,
+        "Position": 1,
+        "PositionInput": "1",
+        "PlaceName": "s4_e2085c367a58458496d1c1d75420f48e_C1",
+        "Nights": 3,
+        "NightsInput": "3",
+        "Cost": "12000.00",
+        "CostInput": "12000.00",
+        "Transport": "Plane",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "independent_sql_oracle",
+      "row": {
+        "StopCount": 0,
+        "TotalNights": 0,
+        "TotalCost": "0.00",
+        "RemainingBudget": "50000.00"
+      }
+    },
+    {
+      "operation": "list_columns",
+      "expected": [
+        "TripName",
+        "Budget",
+        "StopCount",
+        "TotalNights",
+        "TotalCost",
+        "RemainingBudget"
+      ],
+      "observed": [
+        "TripName",
+        "Budget",
+        "StopCount",
+        "TotalNights",
+        "TotalCost",
+        "RemainingBudget",
+        "TripID"
+      ],
+      "defined": [
+        "TripName",
+        "Budget",
+        "StopCount",
+        "TotalNights",
+        "TotalCost",
+        "RemainingBudget",
+        "TripID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "TripName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Budget",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "StopCount",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "TotalNights",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "TotalCost",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "RemainingBudget",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "TripID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

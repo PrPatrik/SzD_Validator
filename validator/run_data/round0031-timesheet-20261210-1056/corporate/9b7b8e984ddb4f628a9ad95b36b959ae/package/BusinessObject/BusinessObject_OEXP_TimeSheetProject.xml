@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_TimeSheet_BusinessObject.Project#]</Caption>
+  <Guid>d7ba276d-f2ab-4951-8482-0ca97e10d0e5</Guid>
+  <DataTable>OEXP_TimeSheetProject</DataTable>
+  <UniqueIDColumn>ProjectID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="ProjectID" />
+    <Field name="ProjectName" />
+    <Field name="HourBudget" />
+    <Field name="HourBudgetInput" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_TimeSheet_BusinessObject.Project_Invalid#]"><![CDATA[
+DECLARE @ProjectName NVARCHAR(MAX) = N'[##Field.ProjectName##]'
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.HourBudgetInput##]'
+DECLARE @HourBudget INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @HourBudget = TRY_CONVERT(INT, @Raw)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@ProjectName)), N'') IS NULL OR DATALENGTH(@ProjectName) > 240
+    SET @Message = N'[#OEXP_TimeSheet_BusinessObject.RequiredProjectName#]'
+ELSE IF @HourBudget IS NULL OR @HourBudget NOT BETWEEN 1 AND 9999
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.HourBudget##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.HourBudget##]', N'')) <> @HourBudget
+    SET @Message = N'[#OEXP_TimeSheet_BusinessObject.InvalidHourBudget#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

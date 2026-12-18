@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "runtime",
+    "operation": "business_acceptance",
+    "attempt": 1,
+    "exception_type": "TimeoutError",
+    "message": "Operation failed; arbitrary exception text is omitted to protect credentials.",
+    "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+    "sql_errors": []
+  }
+]

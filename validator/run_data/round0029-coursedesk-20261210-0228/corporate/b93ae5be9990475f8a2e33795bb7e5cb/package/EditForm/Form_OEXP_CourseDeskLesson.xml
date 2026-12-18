@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_CourseDesk_EditForm.Lesson_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_CourseDeskLesson</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_CourseDeskLessonEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_CourseID">
+      <Rules>
+        <!-- T-AC7: Course selection is mandatory; '0' guards the lookup's empty-FK state,
+             same pattern as round-0001's ClientID lookup guard -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CourseID##]' == '' || '[##Field.CourseID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CourseID</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Lesson_Course#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC7: real QueryTextBox lookup against OEXP_CourseDeskCourse, grounded
+               verbatim on round-0003's proven live QueryTextBox grammar (not a ComboBox
+               shortcut): Screen+DataDefinition+KeyColumnDefinition+ValueColumn children. -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_CourseID</Name>
+          <BindingName>CourseID</BindingName>
+          <Screen>Screen_OEXP_CourseDeskCourseQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_CourseDeskCourseQTB</DataDefinition>
+          <KeyColumnDefinition>course.CourseID</KeyColumnDefinition>
+          <ValueColumn>CourseName</ValueColumn>
+          <Width>250</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PositionInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PositionInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PositionInput</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Lesson_Position#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PositionInput</Name>
+          <BindingName>PositionInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC9: digits only, 1..99, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Position = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Position IS NULL OR @Position NOT BETWEEN 1 AND 99
+    THEN N'[#OEXP_CourseDesk_BusinessObject.InvalidPosition#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Title">
+      <Rules>
+        <!-- T-AC10: reject empty or whitespace-only title -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Title##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Title</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Lesson_Title#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Title</Name>
+          <BindingName>Title</BindingName>
+          <MaxLength>150</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DurationMinutesInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.DurationMinutesInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_DurationMinutesInput</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Lesson_DurationMinutes#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DurationMinutesInput</Name>
+          <BindingName>DurationMinutesInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC12: digits only, 5..480, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @DurationMinutes IS NULL OR @DurationMinutes NOT BETWEEN 5 AND 480
+    THEN N'[#OEXP_CourseDesk_BusinessObject.InvalidDurationMinutes#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LessonType">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.LessonType##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_LessonType</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Lesson_LessonType#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_LessonType</Name>
+          <BindingName>LessonType</BindingName>
+          <ComboDefinition>Combo_OEXP_CourseDeskLessonType</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Position">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Position</Name>
+          <BindingName>Position</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PositionInput##]'
+DECLARE @Position INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Position = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Position BETWEEN 1 AND 99 THEN @Position END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_DurationMinutes">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_DurationMinutes</Name>
+          <BindingName>DurationMinutes</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.DurationMinutesInput##]'
+DECLARE @DurationMinutes INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @DurationMinutes = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @DurationMinutes BETWEEN 5 AND 480 THEN @DurationMinutes END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_LessonID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_LessonID</Name>
+          <BindingName>LessonID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Lesson_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_CourseDesk_EditForm.Lesson_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

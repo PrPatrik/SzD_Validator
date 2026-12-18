@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- T-AC3/T-AC6-T-AC8: the Created/RunSQL self-referencing Trigger below is grounded VERBATIM on
+     the live-confirmed baseline/BusinessObject_OEXP_Coin.xml exemplar (see round-0008
+     01b-grounding.md): sourceObjectType is deliberately OMITTED (a plain, non-Project/Event
+     BusinessObject's runtime .Template is always empty, so any sourceObjectType value makes the
+     match structurally impossible per CoreLogic.HandleTrigger), and a trivial always-true
+     <Condition> is present (round-0007's post-hoc fix note: a Trigger with no Condition at all
+     never dispatched live even though schema-valid). Per that same grounding, this BusinessObject
+     must ALSO be wrapped as Step[0] of its OWN Workflow.xml (WorkflowOEXPLibraryDeskLoan.1.xml) —
+     WorkFlowStepMapper.FinishMapping only parses a BusinessObject's <Triggers> when it is reached
+     via a Workflow Step. Live firing additionally requires a matching entry in the platform's
+     SHARED Workflows.xml registry (<ObjectType>OEXPLibraryDeskLoan</ObjectType>, exactly matching
+     the "Workflow<ObjectType>.1.xml" filename per round-0007's root-cause fix) — that file is
+     global platform state outside this generation run's output folder and outside this task's
+     scope (no deployment authorized), so this Trigger's schema validity is established here, but
+     its LIVE effectiveness remains unverified pending deployment + L1b. -->
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_LibraryDesk_BusinessObject.Loan#]</Caption>
+  <Guid>6a9d3c47-1e58-4f2b-9d6a-3c8f7b2e5d14</Guid>
+  <DataTable>OEXP_LibraryDeskLoan</DataTable>
+  <UniqueIDColumn>LoanID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="LoanID" />
+    <Field name="BookID" />
+    <Field name="ReaderName" />
+    <Field name="LoanedOn">
+      <!-- T-AC4: new loans default to today; grounded verbatim on the real corpus
+           baseline/BusinessObjectProject.xml OrderDate field (type="Constant" return="datetime",
+           [##Special.Date##] token) -->
+      <DefaultValue type="Constant" return="datetime">[##Special.Date##]</DefaultValue>
+    </Field>
+    <Field name="DueOn" />
+    <Field name="ReturnedOn" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Triggers>
+    <Trigger action="RunSQL" sourceBusinessObject="_OEXP_LibraryDeskLoan" event="Created">
+      <Condition type="SQL" return="boolean" default="false"><![CDATA[
+SELECT 'true'
+]]></Condition>
+      <SQL><![CDATA[
+DECLARE @BookID INT = CAST('[##Field.BookID##]' AS INT)
+UPDATE [dbo].[OEXP_LibraryDeskBook]
+SET [Status] = N'OnLoan'
+WHERE [BookID] = @BookID
+    AND [Deleted] = 0
+    AND [Status] = N'Available'
+]]></SQL>
+      <ForeignKey>LoanID</ForeignKey>
+    </Trigger>
+  </Triggers>
+  <Methods>
+    <!-- T-AC5-T-AC8: OnValidate runs BEFORE Create/Save and BEFORE the Trigger above, so an
+         invalid or conflicting loan is rejected and no row/trigger side effect ever happens
+         (T-AC6/T-AC7/T-AC8's "record nem jon letre, a konyv allapota nem valtozik"). The
+         "NOT EXISTS ... LoanID=@LoanID" branch exempts re-saving the SAME already-active loan
+         (editing ReaderName etc.) from the "book not available" rejection. -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_LibraryDesk_BusinessObject.Loan_Invalid#]"><![CDATA[
+DECLARE @LoanID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.LoanID##]', N''))
+DECLARE @BookID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.BookID##]', N''))
+DECLARE @ReaderName NVARCHAR(MAX) = N'[##Field.ReaderName##]'
+DECLARE @LoanedOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.LoanedOn##]', N''))
+DECLARE @DueOn DATE = TRY_CONVERT(DATE, NULLIF(N'[##Field.DueOn##]', N''))
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @BookID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_LibraryDeskBook] AS book
+    WHERE book.[BookID] = @BookID
+        AND book.[Deleted] = 0
+)
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.InvalidBook#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@ReaderName)), N'') IS NULL OR DATALENGTH(@ReaderName) > 200
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.RequiredReaderName#]'
+ELSE IF @LoanedOn IS NULL
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.RequiredLoanedOn#]'
+ELSE IF @DueOn IS NULL
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.RequiredDueOn#]'
+ELSE IF @DueOn < @LoanedOn
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.InvalidDueOn#]'
+ELSE IF NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_LibraryDeskBook] AS book
+    WHERE book.[BookID] = @BookID
+        AND book.[Deleted] = 0
+        AND book.[Status] = N'Available'
+)
+AND NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_LibraryDeskLoan] AS loan
+    WHERE loan.[LoanID] = @LoanID
+        AND loan.[BookID] = @BookID
+        AND loan.[Deleted] = 0
+        AND loan.[ReturnedOn] IS NULL
+)
+    SET @Message = N'[#OEXP_LibraryDesk_BusinessObject.BookNotAvailable#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

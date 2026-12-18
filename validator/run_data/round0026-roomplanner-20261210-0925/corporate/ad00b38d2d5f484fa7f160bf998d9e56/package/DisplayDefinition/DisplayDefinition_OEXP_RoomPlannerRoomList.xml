@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_RoomPlannerRoomList</DataDefinition>
+  <UniqueIDColumn>RoomID</UniqueIDColumn>
+  <OutFilterColumn>RoomID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">RoomName</By>
+    <By direction="Asc">RoomID</By>
+  </Order>
+  <Columns>
+    <Column name="RoomName">
+      <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_RoomName#]</Caption>
+    </Column>
+    <Column name="Floor">
+      <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Floor#]</Caption>
+    </Column>
+    <Column name="Capacity">
+      <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Capacity#]</Caption>
+    </Column>
+    <Column name="EquipmentLabel">
+      <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Equipment#]</Caption>
+    </Column>
+    <Column name="IsAccessible">
+      <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_IsAccessible#]</Caption>
+    </Column>
+    <Column name="StatusLabel">
+      <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Status#]</Caption>
+    </Column>
+    <Column name="RoomID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="Equipment">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+    <Column name="Status">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="RoomName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <!-- T-AC12: exact-match Floor filter (incl. negative), grounded on the real corpus
+           TextSearch + UseNumericRestriction "int32" grammar (DisplayDefinition_OWF_FinancialApprover) -->
+      <Control>
+        <Name>FilterFloor</Name>
+        <Type>TextSearch</Type>
+        <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Floor#]</Caption>
+        <ConnectedColumnDefinition><![CDATA[room.[Floor]]]></ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <UseNumericRestriction>int32</UseNumericRestriction>
+        <Width>120</Width>
+      </Control>
+      <!-- T-AC13: Equipment filter, round-0017-grounded ComboSearch grammar -->
+      <Control>
+        <Name>FilterEquipment</Name>
+        <Type>ComboSearch</Type>
+        <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Equipment#]</Caption>
+        <ComboDefinition>Combo_OEXP_RoomPlannerEquipment</ComboDefinition>
+        <ConnectedColumnDefinition>room.[Equipment]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsMultiSelect>false</IsMultiSelect>
+      </Control>
+      <!-- T-AC14: Status filter -->
+      <Control>
+        <Name>FilterStatus</Name>
+        <Type>ComboSearch</Type>
+        <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_Status#]</Caption>
+        <ComboDefinition>Combo_OEXP_RoomPlannerStatus</ComboDefinition>
+        <ConnectedColumnDefinition>room.[Status]</ConnectedColumnDefinition>
+        <Operator>=</Operator>
+        <IsMultiSelect>false</IsMultiSelect>
+      </Control>
+      <!-- T-AC15: minimum Capacity filter, same TextSearch + int32 grammar with ">=" -->
+      <Control>
+        <Name>FilterCapacityMin</Name>
+        <Type>TextSearch</Type>
+        <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_CapacityMin#]</Caption>
+        <ConnectedColumnDefinition><![CDATA[room.[Capacity]]]></ConnectedColumnDefinition>
+        <Operator>>=</Operator>
+        <UseNumericRestriction>int32</UseNumericRestriction>
+        <Width>120</Width>
+      </Control>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewRoom</Name>
+        <Caption>[#OEXP_RoomPlanner_DisplayDefinition.RoomList_New#]</Caption>
+        <Screen>Screen_OEXP_RoomPlannerRoomEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_RoomPlannerRoom</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>RoomName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_RoomPlannerRoomEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

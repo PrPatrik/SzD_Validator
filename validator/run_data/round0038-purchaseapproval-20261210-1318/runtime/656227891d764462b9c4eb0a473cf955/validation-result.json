@@ -1,0 +1,352 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at deploy (FileNotFoundError); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test did not verify restoration; inspect its recovery journal before another run.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_DEPLOY_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows",
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "deploy: check_remote_folder; FileNotFoundError; path=C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows; errno=2. Required file or directory was not found.",
+      "suggested_fix": "Check the identified local or remote path and the deployment configuration."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: restore; _ProbeFailure; rule_id=RUNTIME_RECOVERY_INPUT. Frozen recovery baselines changed.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_DEPLOY_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "deploy: deploy; FileNotFoundError; errno=2. Required file or directory was not found.",
+      "suggested_fix": "Check the identified local or remote path and the deployment configuration."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: restore_deployment; _ProbeFailure; rule_id=RUNTIME_RECOVERY_INPUT. Frozen recovery baselines changed.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    }
+  ],
+  "duration_ms": 12830.731900059618,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round38.py",
+    "test_sha256": "bb598678ce908957c048c3af4d36815abbf460b5c19c45e268222bfabe28e6cc",
+    "package_hash": "da6e433cc8b28b31d80d839aa0c073fa8303b02c0b7eb23ed38b421a206f807f",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0038-purchaseapproval-20261210-1318\\runtime\\656227891d764462b9c4eb0a473cf955",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0038-purchaseapproval-20261210-1318\\runtime\\656227891d764462b9c4eb0a473cf955\\report.json",
+    "restore": "MANUAL_REQUIRED",
+    "checks": {
+      "baseline_restored": "ERROR",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC1",
+        "message": "Érvényes igény mentése és újranyitása után Subject, Amount, Justification és Currency a bevitt/automatikus értéket adja vissza, Currency = `HUF`."
+      },
+      {
+        "id": "T-AC2",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC2",
+        "message": "Üres vagy csak szóközt tartalmazó Subject esetén a mentés elutasításra kerül, és nem jön létre igényrekord."
+      },
+      {
+        "id": "T-AC3",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC3",
+        "message": "Üres Amount esetén a mentés elutasításra kerül."
+      },
+      {
+        "id": "T-AC4",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC4",
+        "message": "Üres vagy csak szóközt tartalmazó Justification esetén a mentés elutasításra kerül."
+      },
+      {
+        "id": "T-AC5",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC5",
+        "message": "Amount csak az 1–99999999.99 közötti, legfeljebb két tizedesjegyű értéket fogadja el; külön eset ellenőrizze az 1, 99999999.99, 0, 0.99, 100000000 és 10.005 bemenetet, valamint egy negatív értéket, csendes kerekítés nélkül."
+      },
+      {
+        "id": "T-AC6",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC6",
+        "message": "A Currency a felületen nem szerkeszthető, és nem HUF érték sem a felületen, sem a mentési úton nem menthető el."
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC7",
+        "message": "Amount = 100000 esetén az igény emberi lépés nélkül `Approved` lesz; vezetői és pénzügyi lépés nem jön létre."
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "Amount = 100000,01 esetén az igény `PendingManager` állapotba kerül; automatikus jóváhagyás nem történik."
+      },
+      {
+        "id": "T-AC9",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC9",
+        "message": "Amount = 100001 esetén vezetői lépés jön létre, `PendingManager` állapottal, pénzügyi lépés nélkül."
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "Amount = 1000000 esetén vezetői lépés jön létre; a vezetői jóváhagyás után az igény `Approved`, pénzügyi lépés nem jön létre."
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "Amount = 1000000,01 esetén a vezetői jóváhagyás után pénzügyi lépés jön létre és az állapot `PendingFinance`; az igény még nem `Approved`."
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC12",
+        "message": "Amount = 1000001 esetén a vezetői jóváhagyás után `PendingFinance`, a pénzügyi jóváhagyás után `Approved`."
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC13",
+        "message": "Az Amount > 1000000 ágon a pénzügyi lépés csak a vezetői jóváhagyás után létezik; vezetői döntés előtt nincs pénzügyi lépésrekord."
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC14",
+        "message": "Vezetői elutasítás (Comment kitöltve) a 100001 összegű igényt `Rejected` állapotba teszi; további lépés nem jön létre."
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC15",
+        "message": "Vezetői elutasítás az 1000001 összegű igényen `Rejected` állapotot ad, és pénzügyi lépés nem jön létre."
+      },
+      {
+        "id": "T-AC16",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC16",
+        "message": "Pénzügyi elutasítás (Comment kitöltve) az 1000001 összegű igényt `Rejected` állapotba teszi; a korábbi vezetői jóváhagyás adata változatlan marad."
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC17",
+        "message": "A lezárt (`Approved` vagy `Rejected`) igényhez utólag nem jön létre újabb lépés, és az állapota nem változik."
+      },
+      {
+        "id": "T-AC18",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC18",
+        "message": "Üres Decision esetén a vezetői és a pénzügyi lépés mentése elutasításra kerül; az igény állapota nem változik."
+      },
+      {
+        "id": "T-AC19",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC19",
+        "message": "Elutasító Decision üres vagy csak szóközt tartalmazó Comment esetén a lépés mentése elutasításra kerül; jóváhagyásnál üres Comment menthető."
+      },
+      {
+        "id": "T-AC20",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC20",
+        "message": "Egy igényhez legfeljebb egy vezetői és legfeljebb egy pénzügyi lépés tartozik; két igény lépései nem keverednek."
+      },
+      {
+        "id": "T-AC21",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC21",
+        "message": "Az elágazási határértékek (100000, 100001, 1000000, 1000001) mindegyike pontosan egy ágra esik, és az ág mind létrehozáskor, mind újranyitás után következetes."
+      },
+      {
+        "id": "T-AC22",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC22",
+        "message": "Az Igények menüpont a megadott oszlopokkal megnyílik, az Új igény a megfelelő űrlapot nyitja, és a lokalizált Status látszik."
+      },
+      {
+        "id": "T-AC23",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC23",
+        "message": "A Vezetői jóváhagyás lista pontosan a `PendingManager` fixture igényeket mutatja; `PendingFinance`, `Approved` és `Rejected` igény nem szerepel benne."
+      },
+      {
+        "id": "T-AC24",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC24",
+        "message": "A Pénzügyi jóváhagyás lista pontosan a `PendingFinance` fixture igényeket mutatja; a vezetői döntés után az igény átkerül a vezetői listából a pénzügyibe."
+      },
+      {
+        "id": "T-AC25",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC25",
+        "message": "A vezetői vagy pénzügyi döntés mentése után az igény eltűnik a megfelelő jóváhagyási listáról, és az Igények listán az új lokalizált Status látszik."
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Every referenced HU and EN translation exists."
+      },
+      {
+        "id": "X-AC-DECISION-ENUM",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-DECISION-ENUM",
+        "message": "Both native decision pickers offer exactly Approved and Rejected."
+      },
+      {
+        "id": "X-AC-DELETED",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-DELETED",
+        "message": "Server-side request and approval feeds exclude logically deleted owned fixtures."
+      },
+      {
+        "id": "X-AC-WORKFLOW",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-WORKFLOW",
+        "message": "Schema validity and installation are distinct from native live-effective branching."
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "deploy",
+        "operation": "check_remote_folder",
+        "path": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows",
+        "attempt": 1,
+        "exception_type": "FileNotFoundError",
+        "message": "Required file or directory was not found.",
+        "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+        "errno": 2,
+        "sql_errors": []
+      },
+      {
+        "phase": "restore",
+        "operation": "restore",
+        "attempt": 1,
+        "exception_type": "_ProbeFailure",
+        "message": "Frozen recovery baselines changed.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "rule_id": "RUNTIME_RECOVERY_INPUT",
+        "sql_errors": []
+      },
+      {
+        "phase": "deploy",
+        "operation": "deploy",
+        "attempt": 1,
+        "exception_type": "FileNotFoundError",
+        "message": "Required file or directory was not found.",
+        "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+        "errno": 2,
+        "sql_errors": []
+      },
+      {
+        "phase": "restore",
+        "operation": "restore_deployment",
+        "attempt": 1,
+        "exception_type": "_ProbeFailure",
+        "message": "Frozen recovery baselines changed.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "rule_id": "RUNTIME_RECOVERY_INPUT",
+        "sql_errors": []
+      }
+    ],
+    "recovery_required": true,
+    "lock_retained": true
+  },
+  "run_context": null,
+  "passed": false
+}

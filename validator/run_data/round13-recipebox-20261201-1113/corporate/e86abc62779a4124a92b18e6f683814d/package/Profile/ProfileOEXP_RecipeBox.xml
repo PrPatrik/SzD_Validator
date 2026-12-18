@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Profile xmlns="http://effector.hu/schema/ns/profile">
+    <DefaultScreen type="Constant" return="string" default="MMOEXP_RecipeBox/ScreenOEXP_RecipeBoxRecipe">MMOEXP_RecipeBox/ScreenOEXP_RecipeBoxRecipe</DefaultScreen>
+    <Menu>
+        <Item>
+            <Caption>[#OEXP_RecipeBox_MM.Application#]</Caption>
+            <ResourceName>MMOEXP_RecipeBox</ResourceName>
+        </Item>
+    </Menu>
+</Profile>

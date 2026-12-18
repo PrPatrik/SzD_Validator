@@ -1,0 +1,37 @@
+{
+  "id": "X-AC-STATUS",
+  "criterion_id": "X-AC-STATUS",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "supplier",
+      "sql_record": {
+        "SupplierID": 54,
+        "SupplierName": "s4_d298ee3dc2184256b1d3a218bef32868_0d744c14|s",
+        "TaxNumber": "12345678-1-42",
+        "ContactEmail": "rendeles@pelda.hu",
+        "Rating": 3,
+        "RatingInput": "3",
+        "Status": "Candidate",
+        "PaymentDays": 30,
+        "PaymentDaysInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "Status",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Status",
+      "record_id": 54,
+      "committed_unchanged": true
+    }
+  ]
+}

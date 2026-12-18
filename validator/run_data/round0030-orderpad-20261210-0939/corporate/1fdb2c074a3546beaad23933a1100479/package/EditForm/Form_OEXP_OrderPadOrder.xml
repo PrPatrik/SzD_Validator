@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_OrderPad_EditForm.Order_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_OrderPadOrder</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_OrderPadOrderEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_OrderNumber">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only order number -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.OrderNumber##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_OrderNumber</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Order_OrderNumber#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OrderNumber</Name>
+          <BindingName>OrderNumber</BindingName>
+          <MaxLength>30</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CustomerName">
+      <Rules>
+        <!-- T-AC4: reject empty or whitespace-only customer name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CustomerName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CustomerName</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Order_CustomerName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CustomerName</Name>
+          <BindingName>CustomerName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Status">
+      <Rules>
+        <!-- T-AC2/T-AC5: no further default beyond BO Field.DefaultValue (Draft) -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Status##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Status</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Order_Status#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Status</Name>
+          <BindingName>Status</BindingName>
+          <ComboDefinition>Combo_OEXP_OrderPadStatus</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_OrderID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OrderID</Name>
+          <BindingName>OrderID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Order_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_OrderPad_EditForm.Order_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

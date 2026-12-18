@@ -1,0 +1,33 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "course",
+      "sql_record": {
+        "CourseID": 2,
+        "CourseName": "s4_d3c712b5e1844565848de6b461821acb_65722c83|c",
+        "CourseCode": "C87994d259b39",
+        "MaxParticipants": 30,
+        "MaxParticipantsInput": "30",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "CourseName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "CourseName",
+      "record_id": 2,
+      "committed_unchanged": true
+    }
+  ]
+}

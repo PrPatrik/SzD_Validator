@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_BusinessObject',N'OEXP_EditForm',N'OEXP_DisplayDefinition',N'OEXP_Component',N'OEXP_Screen',N'OEXP_Status',N'OEXP_Message') AND LookupID=0 AND Department=0 AND Lang IN (N'HU',N'EN');

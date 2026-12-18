@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_OrderPad_BusinessObject.Line#]</Caption>
+  <Guid>2d69da3d-bff9-45c8-8243-9e6b4a138082</Guid>
+  <DataTable>OEXP_OrderPadLine</DataTable>
+  <UniqueIDColumn>LineID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="LineID" />
+    <Field name="OrderID" />
+    <Field name="ProductName" />
+    <Field name="Quantity" />
+    <Field name="QuantityInput" />
+    <Field name="UnitPrice" />
+    <Field name="UnitPriceInput" />
+    <Field name="LineTotal" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_OrderPad_BusinessObject.Line_Invalid#]"><![CDATA[
+DECLARE @OrderID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.OrderID##]', N''))
+DECLARE @ProductName NVARCHAR(MAX) = N'[##Field.ProductName##]'
+DECLARE @QuantityRaw NVARCHAR(MAX) = N'[##Field.QuantityInput##]'
+DECLARE @Quantity INT
+IF DATALENGTH(@QuantityRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@QuantityRaw) = 2 * LEN(@QuantityRaw)
+    AND @QuantityRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Quantity = TRY_CONVERT(INT, @QuantityRaw)
+DECLARE @UnitPriceRaw NVARCHAR(MAX) = N'[##Field.UnitPriceInput##]'
+DECLARE @UnitPriceNormalized NVARCHAR(MAX) = REPLACE(@UnitPriceRaw, N',', N'.')
+DECLARE @UnitPrice DECIMAL(9,2)
+IF @UnitPriceRaw IS NOT NULL
+    AND DATALENGTH(@UnitPriceRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@UnitPriceRaw) = 2 * LEN(@UnitPriceRaw)
+    AND @UnitPriceNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@UnitPriceNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@UnitPriceNormalized) - LEN(REPLACE(@UnitPriceNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @UnitPriceNormalized) = 0
+        OR LEN(@UnitPriceNormalized) - CHARINDEX(N'.', @UnitPriceNormalized) BETWEEN 1 AND 2)
+    SET @UnitPrice = TRY_CONVERT(DECIMAL(9,2), @UnitPriceNormalized)
+DECLARE @ExpectedLineTotal DECIMAL(18,2) = CASE WHEN @Quantity IS NOT NULL AND @UnitPrice IS NOT NULL
+    THEN CONVERT(DECIMAL(18,2), ROUND(CONVERT(DECIMAL(28,2), @Quantity) * @UnitPrice, 2)) END
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @OrderID IS NULL OR NOT EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_OrderPadOrder] AS ord
+    WHERE ord.[OrderID] = @OrderID
+        AND ord.[Deleted] = 0
+)
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.InvalidOrder#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@ProductName)), N'') IS NULL OR DATALENGTH(@ProductName) > 240
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.RequiredProductName#]'
+ELSE IF @Quantity IS NULL OR @Quantity NOT BETWEEN 1 AND 9999
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Quantity##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Quantity##]', N'')) <> @Quantity
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.InvalidQuantity#]'
+ELSE IF @UnitPrice IS NULL OR @UnitPrice NOT BETWEEN 0.00 AND 9999999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.UnitPrice##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.UnitPrice##]', N',', N'.')) <> @UnitPrice
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.InvalidUnitPrice#]'
+ELSE IF @ExpectedLineTotal IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.LineTotal##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.LineTotal##]', N'')) <> @ExpectedLineTotal
+    SET @Message = N'[#OEXP_OrderPad_BusinessObject.InvalidLineTotal#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_AudioWorkshopEpisodeList</ResourceName>
+      <Caption>[#OEXP_AudioWorkshop_MM.EpisodeList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_AudioWorkshopSegmentList</ResourceName>
+      <Caption>[#OEXP_AudioWorkshop_MM.SegmentList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_AudioWorkshopRundown</ResourceName>
+      <Caption>[#OEXP_AudioWorkshop_MM.Rundown#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

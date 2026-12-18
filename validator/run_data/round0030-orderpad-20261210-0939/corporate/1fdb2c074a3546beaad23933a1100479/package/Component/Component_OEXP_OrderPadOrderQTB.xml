@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+  <TabOverflowType>Shrinking</TabOverflowType>
+  <Tabs>
+    <Tab id="OEXP_OrderPadOrderQTB_tab">
+      <Caption>[#OEXP_OrderPad_Component.OrderQTB_Tab#]</Caption>
+      <ResourceName>DisplayDefinition_OEXP_OrderPadOrderQTB</ResourceName>
+    </Tab>
+  </Tabs>
+</Component>

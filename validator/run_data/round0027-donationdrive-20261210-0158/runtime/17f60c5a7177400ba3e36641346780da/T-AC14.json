@@ -1,0 +1,73 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 38,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_927e92f8|d",
+        "Amount": "5000.00",
+        "AmountInput": "5000.00",
+        "Currency": "HUF",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "5000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 38,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_927e92f8|d",
+        "Amount": "5000.00",
+        "AmountInput": "5000.00",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "2000000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 38,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_927e92f8|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 38,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_927e92f8|d",
+        "Amount": "0.01",
+        "AmountInput": "0.01",
+        "Currency": "USD",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "3.70",
+        "Deleted": 0
+      }
+    }
+  ]
+}

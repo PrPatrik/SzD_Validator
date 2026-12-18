@@ -1,0 +1,20 @@
+{
+  "id": "T-AC1",
+  "criterion_id": "T-AC1",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "book",
+      "sql_record": {
+        "BookID": 1,
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "Deleted": 0
+      }
+    }
+  ]
+}

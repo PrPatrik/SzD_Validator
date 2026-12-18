@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Beginner">[#OEXP_TrainingCatalog_Enum.Beginner#]</Value>
+      <Value key="Advanced">[#OEXP_TrainingCatalog_Enum.Advanced#]</Value>
+      <Value key="Expert">[#OEXP_TrainingCatalog_Enum.Expert#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

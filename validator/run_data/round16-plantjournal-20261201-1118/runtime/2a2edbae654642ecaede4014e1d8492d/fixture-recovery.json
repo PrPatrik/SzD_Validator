@@ -1,0 +1,153 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_72d9fb68ac574deda81a1fb99d6c080f_",
+  "label_sha256": "2AAFFA0300032DD1A68EC27A66E8DEB7B6D553151CC2095388A5777AE87DAD75",
+  "run_id": "28d85a4be20c4afdb699e5a63cbab504",
+  "business_journal_format": "shared",
+  "writes_attempted": true,
+  "write_operations": [
+    {
+      "id": 1,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [
+        1
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 2,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 3,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [
+        2
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 4,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [
+        3
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 5,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 6,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [
+        4
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 7,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 8,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 9,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [
+        5
+      ],
+      "http_status": 200
+    },
+    {
+      "id": 10,
+      "operation": "SaveData",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 200
+    },
+    {
+      "id": 11,
+      "operation": "CreateFormData",
+      "business_object": "BusinessObject_OEXP_PlantJournalCare",
+      "state": "resolved",
+      "response_ids": [],
+      "http_status": 422
+    }
+  ],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_PlantJournalCare]": null,
+    "[dbo].[OEXP_PlantJournalPlant]": null
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_PlantJournalCare]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_PlantJournalPlant]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_PlantJournalCare",
+      "key": "CareID",
+      "business_object": "BusinessObject_OEXP_PlantJournalCare",
+      "marker_columns": [
+        "Activity",
+        "WaterMlInput",
+        "Notes"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_PlantJournalPlant",
+      "key": "PlantID",
+      "business_object": "BusinessObject_OEXP_PlantJournalPlant",
+      "marker_columns": [
+        "Name",
+        "Variety",
+        "Location"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

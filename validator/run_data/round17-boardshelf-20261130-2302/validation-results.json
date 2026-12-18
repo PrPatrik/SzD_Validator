@@ -1,0 +1,779 @@
+[
+  {
+    "layer": "static_integrity",
+    "status": "PASS",
+    "findings": [],
+    "duration_ms": 6.423999788239598,
+    "metadata": {
+      "package": "C:\\Oriana\\tesztadatok\\round17-boardshelf",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "xml_count": 11,
+      "sql_count": 2,
+      "sql_scope": "content, heuristic risk and basic syntax checks only; no full T-SQL parsing, execution or XML-SQL contracts",
+      "sql_syntax": {
+        "mode": "basic_heuristic",
+        "checked": 2,
+        "full_tsql_parser": false
+      },
+      "artifact_names": [
+        "BusinessObject_OEXP_BoardShelfGame",
+        "Combo_OEXP_BoardShelfCategory",
+        "Component_OEXP_BoardShelfGameEdit",
+        "Component_OEXP_BoardShelfGameList",
+        "DataDefinition_OEXP_BoardShelfGameEdit",
+        "DataDefinition_OEXP_BoardShelfGameList",
+        "DisplayDefinition_OEXP_BoardShelfGameList",
+        "Form_OEXP_BoardShelfGame",
+        "MM_OEXP_BoardShelf",
+        "OEXP_BoardShelfGame",
+        "OEXP_BoardShelf_Labels",
+        "Screen_OEXP_BoardShelfGameEdit",
+        "Screen_OEXP_BoardShelfGameList"
+      ],
+      "artifacts": [
+        {
+          "name": "BusinessObject_OEXP_BoardShelfGame",
+          "resource_name": "BusinessObject_OEXP_BoardShelfGame",
+          "path": "BusinessObject_OEXP_BoardShelfGame.xml",
+          "size_bytes": 3859,
+          "content_hash": "f0e767e741a889fe21178f2c3edeb860c99c0b2c3f79acfb7831409878be58c8",
+          "artifact_type": "BusinessObject",
+          "extension": ".xml",
+          "root_type": "BusinessObject",
+          "namespace": "http://effector.hu/schema/ns/businessobject",
+          "platform_folder": "BusinessObject",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Combo_OEXP_BoardShelfCategory",
+          "resource_name": "Combo_OEXP_BoardShelfCategory",
+          "path": "Combo_OEXP_BoardShelfCategory.xml",
+          "size_bytes": 774,
+          "content_hash": "d8b84b8af70ddc9c13455517d3c4ec6c3606527a7562bff3ac914f8e9f861b69",
+          "artifact_type": "ComboDefinition",
+          "extension": ".xml",
+          "root_type": "ComboDefinition",
+          "namespace": "http://effector.hu/schema/ns/combodefinition",
+          "platform_folder": "ComboDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Component_OEXP_BoardShelfGameEdit",
+          "resource_name": "Component_OEXP_BoardShelfGameEdit",
+          "path": "Component_OEXP_BoardShelfGameEdit.xml",
+          "size_bytes": 311,
+          "content_hash": "46332b8aa1a40f65645fdf34f8f0d06b8db7bb4d7a98158cd6c4a6bd988a0246",
+          "artifact_type": "Component",
+          "extension": ".xml",
+          "root_type": "Component",
+          "namespace": "http://effector.hu/schema/ns/component",
+          "platform_folder": "Component",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Component_OEXP_BoardShelfGameList",
+          "resource_name": "Component_OEXP_BoardShelfGameList",
+          "path": "Component_OEXP_BoardShelfGameList.xml",
+          "size_bytes": 280,
+          "content_hash": "239ad496c0a98fc25ef4a2925b17cfdfbb30ca672fc0698dbdeb4b92aa47e211",
+          "artifact_type": "Component",
+          "extension": ".xml",
+          "root_type": "Component",
+          "namespace": "http://effector.hu/schema/ns/component",
+          "platform_folder": "Component",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "DataDefinition_OEXP_BoardShelfGameEdit",
+          "resource_name": "DataDefinition_OEXP_BoardShelfGameEdit",
+          "path": "DataDefinition_OEXP_BoardShelfGameEdit.xml",
+          "size_bytes": 2511,
+          "content_hash": "f2a773e45f9238e31b192a96b445f5d9e1fc0565baa25ff240d02353348a06c9",
+          "artifact_type": "DataDefinition",
+          "extension": ".xml",
+          "root_type": "DataDefinition",
+          "namespace": "http://effector.hu/schema/ns/datadefinition",
+          "platform_folder": "DataDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "DataDefinition_OEXP_BoardShelfGameList",
+          "resource_name": "DataDefinition_OEXP_BoardShelfGameList",
+          "path": "DataDefinition_OEXP_BoardShelfGameList.xml",
+          "size_bytes": 1507,
+          "content_hash": "463f881fe42b50a8a8e2a8a46992eac05764bee61bf3d33bfae9ed996c4000a8",
+          "artifact_type": "DataDefinition",
+          "extension": ".xml",
+          "root_type": "DataDefinition",
+          "namespace": "http://effector.hu/schema/ns/datadefinition",
+          "platform_folder": "DataDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "DisplayDefinition_OEXP_BoardShelfGameList",
+          "resource_name": "DisplayDefinition_OEXP_BoardShelfGameList",
+          "path": "DisplayDefinition_OEXP_BoardShelfGameList.xml",
+          "size_bytes": 2961,
+          "content_hash": "b73061ac5d4d4618149fc097b4cefdd7144c71e81b9fec687f0054dc69457078",
+          "artifact_type": "DisplayDefinition",
+          "extension": ".xml",
+          "root_type": "DisplayDefinition",
+          "namespace": "http://effector.hu/schema/ns/displaydefinition",
+          "platform_folder": "DisplayDefinition",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Form_OEXP_BoardShelfGame",
+          "resource_name": "Form_OEXP_BoardShelfGame",
+          "path": "Form_OEXP_BoardShelfGame.xml",
+          "size_bytes": 7783,
+          "content_hash": "0f98f2e3e6e69b0113114d1a057de0c3ae2f4be54a492b98ffb8d53b764903fc",
+          "artifact_type": "Form",
+          "extension": ".xml",
+          "root_type": "Form",
+          "namespace": "http://effector.hu/schema/ns/form",
+          "platform_folder": "EditForm",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "MM_OEXP_BoardShelf",
+          "resource_name": "MM_OEXP_BoardShelf",
+          "path": "MM_OEXP_BoardShelf.xml",
+          "size_bytes": 244,
+          "content_hash": "08ffce6949d36354cc4da92f02b190a63d3578cd15328186e3ba6fa397071c78",
+          "artifact_type": "MinorMenu",
+          "extension": ".xml",
+          "root_type": "MinorMenu",
+          "namespace": "http://effector.hu/schema/ns/minormenu",
+          "platform_folder": "MinorMenu",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "OEXP_BoardShelf_Labels",
+          "resource_name": "OEXP_BoardShelf_Labels",
+          "path": "OEXP_BoardShelf_Labels.sql",
+          "size_bytes": 5998,
+          "content_hash": "c62c01a54a7bdefa297ad7089e86540f8a8059ab61f2db5f9a99e2fde7919d72",
+          "artifact_type": "sql",
+          "extension": ".sql",
+          "root_type": null,
+          "namespace": null,
+          "platform_folder": "SQL",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "OEXP_BoardShelfGame",
+          "resource_name": "OEXP_BoardShelfGame",
+          "path": "OEXP_BoardShelfGame.sql",
+          "size_bytes": 2771,
+          "content_hash": "d9e9d1a9ab660623e95bbd352fa1a64fecfb98d39a437e781a56f35866bd5d63",
+          "artifact_type": "sql",
+          "extension": ".sql",
+          "root_type": null,
+          "namespace": null,
+          "platform_folder": "SQL",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Screen_OEXP_BoardShelfGameEdit",
+          "resource_name": "Screen_OEXP_BoardShelfGameEdit",
+          "path": "Screen_OEXP_BoardShelfGameEdit.xml",
+          "size_bytes": 245,
+          "content_hash": "2c262221f1c5413e2bdf6bd82bb9501c58d1bfc2e85d91c168bc3cb11d81d8d1",
+          "artifact_type": "Screen",
+          "extension": ".xml",
+          "root_type": "Screen",
+          "namespace": "http://effector.hu/schema/ns/screen",
+          "platform_folder": "Screen",
+          "parse_error": null,
+          "read_error": null
+        },
+        {
+          "name": "Screen_OEXP_BoardShelfGameList",
+          "resource_name": "Screen_OEXP_BoardShelfGameList",
+          "path": "Screen_OEXP_BoardShelfGameList.xml",
+          "size_bytes": 208,
+          "content_hash": "2752ef52627cb353938897a045466dd8a2ded79cbd61938ef9277a672035ac48",
+          "artifact_type": "Screen",
+          "extension": ".xml",
+          "root_type": "Screen",
+          "namespace": "http://effector.hu/schema/ns/screen",
+          "platform_folder": "Screen",
+          "parse_error": null,
+          "read_error": null
+        }
+      ]
+    },
+    "run_context": {
+      "run_id": "1297ec3307a14d8d83e6ca10c50e056c",
+      "started_at_utc": "2026-11-30T22:02:04.047820Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\BoardShelf\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\BoardShelf\\evidence\\20261130-195702-3f57b18f\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "static_integrity",
+    "status": "PASS",
+    "findings": [],
+    "duration_ms": 0.7591999601572752,
+    "metadata": {
+      "package": "C:\\Oriana\\tesztadatok\\round17-boardshelf",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff"
+    },
+    "run_context": {
+      "run_id": "1297ec3307a14d8d83e6ca10c50e056c",
+      "started_at_utc": "2026-11-30T22:02:04.047820Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\BoardShelf\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\BoardShelf\\evidence\\20261130-195702-3f57b18f\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "schema_conformance",
+    "status": "PASS",
+    "findings": [
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "DisplayDefinition_OEXP_BoardShelfGameList",
+        "artifact_path": "DisplayDefinition_OEXP_BoardShelfGameList.xml",
+        "location": "/DisplayDefinition/Links/Link/Screen",
+        "element_path": "/DisplayDefinition/Links/Link/Screen",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 73,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/displaydefinition}Screen': [facet 'pattern'] The value 'Screen_OEXP_BoardShelfGameEdit' is not accepted by the pattern '(^$)|(^Screen[a-zA-Z0-9_]+$)'. Source: DisplayDefinition.xsd, element /DisplayDefinition/Links/Link/Screen, pattern '(^$)|(^Screen[a-zA-Z0-9_]+$)'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "DisplayDefinition_OEXP_BoardShelfGameList",
+        "artifact_path": "DisplayDefinition_OEXP_BoardShelfGameList.xml",
+        "location": "/DisplayDefinition/ControlPanel/Controls/Control/BusinessObject",
+        "element_path": "/DisplayDefinition/ControlPanel/Controls/Control/BusinessObject",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 86,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/displaydefinition}BusinessObject': [facet 'pattern'] The value 'BusinessObject_OEXP_BoardShelfGame' is not accepted by the pattern '^BusinessObject([a-zA-Z0-9_])+(\\.([a-zA-Z0-9_])+)?$'. Source: DisplayDefinition.xsd, element /DisplayDefinition/ControlPanel/Controls/Control/BusinessObject, pattern '^BusinessObject([a-zA-Z0-9_])+(\\\\.([a-zA-Z0-9_])+)?$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "Form_OEXP_BoardShelfGame",
+        "artifact_path": "Form_OEXP_BoardShelfGame.xml",
+        "location": "/Form/BusinessObject",
+        "element_path": "/Form/BusinessObject",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 4,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/form}BusinessObject': [facet 'pattern'] The value 'BusinessObject_OEXP_BoardShelfGame' is not accepted by the pattern '^BusinessObject([a-zA-Z0-9_])+(\\.([a-zA-Z0-9_])+)?$'. Source: Form.xsd, element /Form/BusinessObject, pattern '^BusinessObject([a-zA-Z0-9_])+(\\\\.([a-zA-Z0-9_])+)?$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "Screen_OEXP_BoardShelfGameEdit",
+        "artifact_path": "Screen_OEXP_BoardShelfGameEdit.xml",
+        "location": "/Screen/Component",
+        "element_path": "/Screen/Component",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 5,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/screen}Component': [facet 'pattern'] The value 'Component_OEXP_BoardShelfGameEdit' is not accepted by the pattern '^Component([A-Za-z0-9_]+)$'. Source: Screen.xsd, element /Screen/Component, pattern '^Component([A-Za-z0-9_]+)$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      },
+      {
+        "layer": "schema_conformance",
+        "rule_id": "SCHEMA_XSD_PATTERN_ANCHORS",
+        "severity": "warning",
+        "category": "artifact",
+        "artifact": "Screen_OEXP_BoardShelfGameList",
+        "artifact_path": "Screen_OEXP_BoardShelfGameList.xml",
+        "location": "/Screen/Component",
+        "element_path": "/Screen/Component",
+        "error_type": "SCHEMAV_CVC_PATTERN_VALID",
+        "line": 5,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Known XSD resource-name pattern defect: Element '{http://effector.hu/schema/ns/screen}Component': [facet 'pattern'] The value 'Component_OEXP_BoardShelfGameList' is not accepted by the pattern '^Component([A-Za-z0-9_]+)$'. Source: Screen.xsd, element /Screen/Component, pattern '^Component([A-Za-z0-9_]+)$'. XSD treats ^ and $ as literal characters; the value matches the intended resource-name pattern. This warning does not mean strict XSD conformance.",
+        "suggested_fix": "Keep the valid XML resource name; review the XSD pattern, not the XML name. Other XSD errors still block validation."
+      }
+    ],
+    "duration_ms": 41.66140011511743,
+    "metadata": {
+      "package": "C:\\Oriana\\tesztadatok\\round17-boardshelf",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+      "mode": "platform_compatible",
+      "xml_total": 11,
+      "xml_checked": 11,
+      "xml_invalid": 0,
+      "compatibility_warning_count": 5,
+      "xml_unprocessed": 0,
+      "sql_total": 2,
+      "strict_xsd_conformant": false,
+      "compatibility_accepted": true,
+      "not_checkable": false
+    },
+    "run_context": {
+      "run_id": "1297ec3307a14d8d83e6ca10c50e056c",
+      "started_at_utc": "2026-11-30T22:02:04.047820Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\BoardShelf\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\BoardShelf\\evidence\\20261130-195702-3f57b18f\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "corporate_validator",
+    "status": "PASS",
+    "findings": [
+      {
+        "layer": "corporate_validator",
+        "rule_id": "CORPORATE_VALIDATOR_VERSION_OUTDATED",
+        "severity": "warning",
+        "category": "environment",
+        "artifact": null,
+        "artifact_path": null,
+        "location": null,
+        "element_path": null,
+        "error_type": null,
+        "line": null,
+        "column": null,
+        "rule_id_inferred": true,
+        "repairable": false,
+        "message": "##[warning]The validator version (1.0.0.1) is not the latest version (2025.09.10.2).",
+        "suggested_fix": "Review validator/XSD version alignment; this warning does not imply an XML repair."
+      }
+    ],
+    "duration_ms": 2035.7508000452071,
+    "metadata": {
+      "run_id": "1297ec3307a14d8d83e6ca10c50e056c",
+      "package": "C:\\Oriana\\tesztadatok\\round17-boardshelf",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "run_dir": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate\\1297ec3307a14d8d83e6ca10c50e056c",
+      "working_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+      "returncode": 0,
+      "duration_ms": 1943.9052999950945,
+      "stdout_bytes": 256,
+      "stderr_bytes": 0,
+      "stdout_encoding": "utf-8",
+      "coverage_limited": false,
+      "coverage_reasons": [],
+      "reported_warning_count": 1,
+      "reported_error_count": 0,
+      "validator_version": "1.0.0.1",
+      "latest_validator_version": "2025.09.10.2",
+      "effective_config": {
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\BoardShelf\\bin\\Release",
+        "dacpac_sha256": "708bc27b604be88a81c7005febb5b27eee698c225d949d7fc486df18d31c9f29",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "timeout_seconds": 120,
+        "working_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+        "output_encoding": "utf-8"
+      },
+      "log_errors": [],
+      "build_evidence": {
+        "build_id": "52b1d804d6594f9dbaf23d364be61538",
+        "build_manifest": "C:\\Oriana\\database-build\\BoardShelf\\evidence\\20261130-195702-3f57b18f\\sql-build-manifest.json",
+        "build_manifest_sha256": "85ed4f4dcc624c7a076491e4d509ca5d2877ad944f91e035c2ab240cdb43e997",
+        "verified": true
+      },
+      "argv": [
+        "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "-e",
+        "-p",
+        "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate\\1297ec3307a14d8d83e6ca10c50e056c\\package",
+        "-c",
+        "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "--dacpac",
+        "C:\\Oriana\\database-build\\BoardShelf\\bin\\Release"
+      ],
+      "staged_package": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate\\1297ec3307a14d8d83e6ca10c50e056c\\package",
+      "staged_package_hash_before": "5e9676f0bea60335c3412c5d91a2fab4f6982fb140773052ebdcc3cb53100191",
+      "dacpac_sha256": "708bc27b604be88a81c7005febb5b27eee698c225d949d7fc486df18d31c9f29",
+      "process_failure_type": null,
+      "stdout": "Validator 1.0.0.1 stared.\r\nStarted\r\n##[warning]The validator version (1.0.0.1) is not the latest version (2025.09.10.2).\r\nDatabaseSchemaDacFx :: Dac packages loaded.\r\n0 Warning(s)\r\n0 Error(s)\r\nFinished.\r\nTime elapsed 00:00:01.7007424\r\nValidator finished.\r\n",
+      "stderr": "",
+      "summary_warning_count": 0,
+      "summary_error_count": 0,
+      "validation_failure_termination": false,
+      "unclassified_line_count": 0,
+      "package_unchanged": true,
+      "staged_package_unchanged": true,
+      "staged_package_hash_after": "5e9676f0bea60335c3412c5d91a2fab4f6982fb140773052ebdcc3cb53100191",
+      "stdout_log": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate\\1297ec3307a14d8d83e6ca10c50e056c\\corporate.stdout.txt",
+      "stderr_log": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate\\1297ec3307a14d8d83e6ca10c50e056c\\corporate.stderr.txt",
+      "report_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate\\1297ec3307a14d8d83e6ca10c50e056c\\report.json",
+      "legacy_output_mirror": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\reports\\validator_output-1297ec3307a14d8d83e6ca10c50e056c.txt"
+    },
+    "run_context": {
+      "run_id": "1297ec3307a14d8d83e6ca10c50e056c",
+      "started_at_utc": "2026-11-30T22:02:04.047820Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\BoardShelf\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\BoardShelf\\evidence\\20261130-195702-3f57b18f\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  },
+  {
+    "layer": "runtime_acceptance",
+    "status": "PASS",
+    "findings": [
+      {
+        "layer": "runtime_acceptance",
+        "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+        "severity": "warning",
+        "category": "execution",
+        "artifact": null,
+        "artifact_path": null,
+        "location": null,
+        "element_path": null,
+        "error_type": null,
+        "line": null,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261130230328.7393",
+        "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+      }
+    ],
+    "duration_ms": 479254.5962999575,
+    "metadata": {
+      "scope": "generated_deploy_test",
+      "runtime_executed": true,
+      "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round17.py",
+      "test_sha256": "354a171492fa06f7538429a4b1da385dedf1d0b429a88ed414ec49b146d14433",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "target_id": "betanulo-new-test",
+      "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+      "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\runtime\\c6048f59a1a540a1b336f1854e5c596a",
+      "returncode": 0,
+      "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\runtime\\c6048f59a1a540a1b336f1854e5c596a\\report.json",
+      "restore": "PASS",
+      "checks": {
+        "baseline_restored": "PASS",
+        "fixture_cleanup": "PASS",
+        "deployment_close": "PASS",
+        "connection_close": "PASS",
+        "package_unchanged": "PASS"
+      },
+      "full_acceptance": true,
+      "cases": [
+        {
+          "id": "T-AC1",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC2",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC3",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC4",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC5",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC6",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC7",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC8",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC9",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC10",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC11",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC12",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC13",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC14",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC15",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC16",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC17",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC18",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC19",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC20",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC21",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC22",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC23",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC24",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "T-AC25",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-SYMMETRIC",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-INTEGER",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-LOCALIZATION",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        },
+        {
+          "id": "X-AC-DELETED",
+          "status": "PASS",
+          "message": "Native UI and required committed SQL evidence verified."
+        }
+      ],
+      "lock_retained": false,
+      "application_diagnostics": [
+        {
+          "operation": "Login",
+          "http_status": 422,
+          "kind": "http",
+          "reference_code": "261130230328.7393",
+          "lookup_status": "pending",
+          "authentication_probe": "resolved"
+        }
+      ]
+    },
+    "run_context": {
+      "run_id": "1297ec3307a14d8d83e6ca10c50e056c",
+      "started_at_utc": "2026-11-30T22:02:04.047820Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "ee1ad87c213a755d9ed9b41ed549e1ce1fdc653bd9d61e28a1b6c6e4160f40ff",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\BoardShelf\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round17-boardshelf-20261130-2302\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\database-build\\BoardShelf\\evidence\\20261130-195702-3f57b18f\\sql-build-manifest.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": true
+  }
+]

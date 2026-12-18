@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+<Caption>[#OEXP_PlantJournal_UI.Care#]</Caption>
+<Guid>792bcc79-8ab7-4bda-b8bd-42059f1d2db1</Guid>
+<DataTable>OEXP_PlantJournalCare</DataTable>
+<UniqueIDColumn>CareID</UniqueIDColumn>
+<FillAuditFields>true</FillAuditFields>
+<Fields>
+<Field name="CareID" />
+<Field name="PlantID" />
+<Field name="CareDate" />
+<Field name="Activity" />
+<Field name="WaterMl" />
+<Field name="WaterMlInput" />
+<Field name="Notes" />
+<Field name="Created" />
+<Field name="CreatedByID" />
+<Field name="LastModified" />
+<Field name="LastModifiedByID" />
+</Fields>
+<Methods>
+<OnValidate type="SQL" return="string" default="[#OEXP_PlantJournal_Validation.InvalidCare#]"><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.WaterMlInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @WaterMl DECIMAL(8,2)
+DECLARE @Valid BIT = 0
+IF @Raw IS NULL OR DATALENGTH(@Raw) = 0
+    SET @Valid = 1
+ELSE IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+BEGIN
+    SET @WaterMl = TRY_CONVERT(DECIMAL(8,2), @Normalized)
+    IF @WaterMl BETWEEN 0.01 AND 10000.00 SET @Valid = 1
+END
+DECLARE @StoredWater DECIMAL(28,10) = TRY_CONVERT(DECIMAL(28,10), NULLIF(REPLACE(N'[##Field.WaterMl##]', N',', N'.'), N''))
+DECLARE @PlantID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.PlantID##]', N''))
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @PlantID IS NULL OR NOT EXISTS (SELECT 1 FROM [dbo].[OEXP_PlantJournalPlant] WHERE [PlantID] = @PlantID AND [Deleted] = 0)
+    SET @Message = N'[#OEXP_PlantJournal_Validation.RequiredPlant#]'
+ELSE IF TRY_CONVERT(DATE, NULLIF(N'[##Field.CareDate##]', N'')) IS NULL
+    SET @Message = N'[#OEXP_PlantJournal_Validation.RequiredDate#]'
+ELSE IF N'[##Field.Activity##]' COLLATE Latin1_General_100_BIN2 NOT IN (N'Watering', N'Feeding', N'Repotting')
+    OR DATALENGTH(N'[##Field.Activity##]') <> 2 * LEN(N'[##Field.Activity##]')
+    SET @Message = N'[#OEXP_PlantJournal_Validation.InvalidActivity#]'
+ELSE IF @Valid = 0
+    OR (@WaterMl IS NULL AND NULLIF(N'[##Field.WaterMl##]', N'') IS NOT NULL)
+    OR (@WaterMl IS NOT NULL AND (@StoredWater IS NULL OR @StoredWater <> @WaterMl))
+    SET @Message = N'[#OEXP_PlantJournal_Validation.InvalidWater#]'
+SELECT @Message
+]]></OnValidate>
+</Methods>
+</BusinessObject>

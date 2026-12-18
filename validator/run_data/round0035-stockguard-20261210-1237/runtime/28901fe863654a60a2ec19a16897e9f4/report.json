@@ -1,0 +1,234 @@
+{
+  "status": "ERROR",
+  "full_acceptance": false,
+  "restore": "MANUAL_REQUIRED",
+  "deployment_performed": true,
+  "business_writes_attempted": true,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "criterion_id": "T-AC1",
+      "status": "FAIL",
+      "message": "Persisted field mismatch: CurrentStock",
+      "executed": true
+    },
+    {
+      "id": "T-AC2",
+      "criterion_id": "T-AC2",
+      "status": "FAIL",
+      "message": "No visible validation evidence for the rejected input.",
+      "executed": true
+    },
+    {
+      "id": "T-AC3",
+      "criterion_id": "T-AC3",
+      "status": "FAIL",
+      "message": "Persisted field mismatch: MinStock",
+      "executed": true
+    },
+    {
+      "id": "T-AC4",
+      "criterion_id": "T-AC4",
+      "status": "FAIL",
+      "message": "No visible validation evidence for the rejected input.",
+      "executed": true
+    },
+    {
+      "id": "T-AC5",
+      "criterion_id": "T-AC5",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC6",
+      "criterion_id": "T-AC6",
+      "status": "FAIL",
+      "message": "Persisted field mismatch: MinStock",
+      "executed": true
+    },
+    {
+      "id": "T-AC7",
+      "criterion_id": "T-AC7",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC8",
+      "criterion_id": "T-AC8",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC9",
+      "criterion_id": "T-AC9",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC10",
+      "criterion_id": "T-AC10",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC11",
+      "criterion_id": "T-AC11",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC12",
+      "criterion_id": "T-AC12",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC13",
+      "criterion_id": "T-AC13",
+      "status": "FAIL",
+      "message": "No visible validation evidence for the rejected input.",
+      "executed": true
+    },
+    {
+      "id": "T-AC14",
+      "criterion_id": "T-AC14",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC15",
+      "criterion_id": "T-AC15",
+      "status": "BLOCKED",
+      "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+      "executed": true
+    },
+    {
+      "id": "T-AC16",
+      "criterion_id": "T-AC16",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['ItemCode', 'ItemName', 'MinStock', 'CurrentStock', 'NeedsReorder'], observed ['ItemCode', 'ItemName', 'MinStock', 'CurrentStock', 'NeedsReorder', 'ItemID'].",
+      "executed": true
+    },
+    {
+      "id": "T-AC17",
+      "criterion_id": "T-AC17",
+      "status": "ERROR",
+      "message": "Execution stopped at wait_for_requests: RuntimeError",
+      "executed": true
+    },
+    {
+      "id": "T-AC18",
+      "criterion_id": "T-AC18",
+      "status": "BLOCKED",
+      "message": "Mozg\u00e1s n\u00e9lk\u00fcli cikk a T\u00f6rl\u00e9s gombbal t\u00f6r\u00f6lhet\u0151 (`Deleted = 1`), a v\u00e9delem nem akad\u00e1lyoz."
+    },
+    {
+      "id": "T-AC19",
+      "criterion_id": "T-AC19",
+      "status": "BLOCKED",
+      "message": "A cikklista megny\u00edlik a megadott oszlopokkal (ItemCode, ItemName, MinStock, CurrentStock, NeedsReorder; ItemID rejtett), a mozg\u00e1slista a (Item, Direction, Quantity, MovedOn; MovementID rejtett) oszlopokkal, HU \u00e9s EN felirattal."
+    },
+    {
+      "id": "X-AC-LOCALIZATION",
+      "criterion_id": "X-AC-LOCALIZATION",
+      "status": "BLOCKED",
+      "message": "Every referenced HU and EN translation exists."
+    }
+  ],
+  "checks": {
+    "baseline_restored": "ERROR",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "c0a22297e9cc33ad4d2a29e6689f6b9ce99f4d031c0b7e909fe6764d1b5ff690",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "specification": {
+    "path": "C:\\Oriana\\ElteAI\\ai-research-codes\\rounds\\round-0035\\01-spec.md",
+    "sha256": "88a6750970053f200003ddaa1b6e334a817a40746fa934cbb111772ff93a31d8",
+    "status": "DRAFT"
+  },
+  "lock_retained": true,
+  "exception_type": "RuntimeError",
+  "execution_step": "wait_for_requests",
+  "restore_error": {
+    "phase": "restore",
+    "operation": "restore_deployment",
+    "attempt": 1,
+    "exception_type": "_ProbeFailure",
+    "message": "Mutation outcome is uncertain; retain the lock and reconcile the target before recovery.",
+    "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+    "rule_id": "RUNTIME_SQL_UNCERTAIN",
+    "sql_errors": []
+  },
+  "recovery_required": true,
+  "execution_error": {
+    "phase": "runtime",
+    "operation": "observe_native_request",
+    "attempt": 1,
+    "exception_type": "_ProbeFailure",
+    "message": "A native write has no registered business-object binding.",
+    "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+    "rule_id": "RUNTIME_FIXTURE_BINDING",
+    "sql_errors": []
+  },
+  "diagnostics": [
+    {
+      "phase": "runtime",
+      "operation": "observe_native_request",
+      "attempt": 1,
+      "exception_type": "_ProbeFailure",
+      "message": "A native write has no registered business-object binding.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+      "rule_id": "RUNTIME_FIXTURE_BINDING",
+      "sql_errors": []
+    },
+    {
+      "phase": "restore",
+      "operation": "restore",
+      "attempt": 1,
+      "exception_type": "_ProbeFailure",
+      "message": "Mutation outcome is uncertain; retain the lock and reconcile the target before recovery.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+      "rule_id": "RUNTIME_SQL_UNCERTAIN",
+      "sql_errors": []
+    },
+    {
+      "phase": "runtime",
+      "operation": "business_acceptance",
+      "attempt": 1,
+      "exception_type": "RuntimeError",
+      "message": "Operation failed; arbitrary exception text is omitted to protect credentials.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+      "sql_errors": []
+    },
+    {
+      "phase": "restore",
+      "operation": "restore_deployment",
+      "attempt": 1,
+      "exception_type": "_ProbeFailure",
+      "message": "Mutation outcome is uncertain; retain the lock and reconcile the target before recovery.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+      "rule_id": "RUNTIME_SQL_UNCERTAIN",
+      "sql_errors": []
+    }
+  ],
+  "application_diagnostics": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261210123748.8032",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

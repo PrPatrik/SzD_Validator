@@ -1,0 +1,54 @@
+{
+  "id": "T-AC14",
+  "criterion_id": "T-AC14",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 24,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_c06281ad|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 25,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_cb228a3a|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-15",
+        "ValidTo": "2026-12-15",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 1,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 26,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_76c5afae|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-02-01",
+        "ValidTo": "2026-03-01",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 29,
+        "Deleted": 0
+      }
+    }
+  ]
+}

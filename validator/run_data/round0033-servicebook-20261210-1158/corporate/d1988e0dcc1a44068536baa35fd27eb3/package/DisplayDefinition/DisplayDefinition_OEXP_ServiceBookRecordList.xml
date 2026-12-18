@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_ServiceBook_DisplayDefinition.RecordList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_ServiceBookRecordList</DataDefinition>
+  <UniqueIDColumn>RecordID</UniqueIDColumn>
+  <OutFilterColumn>RecordID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">ServicedOn</By>
+    <By direction="Desc">RecordID</By>
+  </Order>
+  <Columns>
+    <Column name="Plate">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RecordList_Plate#]</Caption>
+    </Column>
+    <Column name="ServicedOn">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RecordList_ServicedOn#]</Caption>
+    </Column>
+    <Column name="WorkTypeLabel">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RecordList_WorkType#]</Caption>
+    </Column>
+    <Column name="OdometerKm">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RecordList_OdometerKm#]</Caption>
+    </Column>
+    <Column name="Cost">
+      <Caption>[#OEXP_ServiceBook_DisplayDefinition.RecordList_Cost#]</Caption>
+    </Column>
+    <Column name="RecordID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="ServicedOn">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewRecord</Name>
+        <Caption>[#OEXP_ServiceBook_DisplayDefinition.RecordList_New#]</Caption>
+        <Screen>Screen_OEXP_ServiceBookRecordEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_ServiceBookRecord</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>ServicedOn</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_ServiceBookRecordEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

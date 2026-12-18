@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_RoomPlanner_BusinessObject',N'OEXP_RoomPlanner_Component',N'OEXP_RoomPlanner_DisplayDefinition',N'OEXP_RoomPlanner_EditForm',N'OEXP_RoomPlanner_Enum',N'OEXP_RoomPlanner_MM',N'OEXP_RoomPlanner_Screen');

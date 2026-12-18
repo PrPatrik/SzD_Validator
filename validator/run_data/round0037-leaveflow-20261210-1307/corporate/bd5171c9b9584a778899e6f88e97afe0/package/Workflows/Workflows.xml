@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Grounded verbatim on round-0005's Workflows.xml: this round's own local copy of the registry
+     entry its Workflow needs. Per round-0007's documented root cause, the <ObjectType> value
+     must exactly match how the platform resolves "Workflow<ObjectType-without-leading-
+     underscore>.xml" to a file — here Workflow_OEXP_LeaveFlowRequest.xml, so ObjectType is
+     "_OEXP_LeaveFlowRequest". This file is this package's own resource; merging it into the
+     platform's SHARED, global Workflows.xml registry is a deployment step outside this
+     generation run's scope (no deployment authorized). -->
+<Workflows xmlns="http://effector.hu/schema/ns/workflows">
+  <Workflow>
+    <Caption>[#OEXP_LeaveFlow_BusinessObject.WorkflowCaption#]</Caption>
+    <ObjectType>_OEXP_LeaveFlowRequest</ObjectType>
+  </Workflow>
+</Workflows>

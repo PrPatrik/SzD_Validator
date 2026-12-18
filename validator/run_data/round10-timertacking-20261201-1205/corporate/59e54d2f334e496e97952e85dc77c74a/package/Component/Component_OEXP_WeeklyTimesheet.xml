@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+    <Tabs>
+        <Tab id="weeklyTimesheetTab" important="true">
+            <Caption>[#OEXP_Component.WeeklyTimesheet#]</Caption>
+            <ResourceName>Form_OEXP_TimeEntry</ResourceName>
+            <Visible type="Constant" return="boolean" default="true">true</Visible>
+        </Tab>
+    </Tabs>
+</Component>

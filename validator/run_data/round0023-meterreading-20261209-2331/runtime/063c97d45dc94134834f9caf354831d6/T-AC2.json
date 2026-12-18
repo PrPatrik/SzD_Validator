@@ -1,0 +1,25 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "read",
+      "sql_record": {
+        "ReadID": 3,
+        "PreviousValue": 1200,
+        "PreviousValueInput": "1200",
+        "CurrentValue": 1350,
+        "CurrentValueInput": "1350",
+        "UnitPrice": "0.0000",
+        "UnitPriceInput": "0",
+        "Consumption": 150,
+        "Cost": "0.0000",
+        "Deleted": 0
+      }
+    }
+  ]
+}

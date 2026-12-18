@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ExpenseNoteEntry] AS entry
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS categoryLabel
+    ON categoryLabel.[TableName] = N'OEXP_ExpenseNote_Enum'
+    AND categoryLabel.[FieldName] = entry.[Category]
+    AND categoryLabel.[Lang] = N'[##Session.Language##]'
+    AND categoryLabel.[Deleted] = 0
+WHERE entry.[Deleted] = 0
+    AND 1=1
+  ]]></SqlSelect>
+  <Columns>
+    <Column name="Title">
+      <Definition><![CDATA[entry.[Title]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="ExpenseDate">
+      <Definition><![CDATA[entry.[ExpenseDate]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="CategoryLabel">
+      <Definition><![CDATA[ISNULL(categoryLabel.[Label], entry.[Category]) AS [CategoryLabel]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="NetAmount">
+      <Definition><![CDATA[entry.[NetAmount]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="VatRate">
+      <Definition><![CDATA[entry.[VatRate]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="VatAmount">
+      <Definition><![CDATA[entry.[VatAmount]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="GrossAmount">
+      <Definition><![CDATA[entry.[GrossAmount]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+    </Column>
+    <Column name="EntryID">
+      <Definition><![CDATA[entry.[EntryID]]]></Definition>
+      <IdColumn>EntryID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ExpenseNoteEntry_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

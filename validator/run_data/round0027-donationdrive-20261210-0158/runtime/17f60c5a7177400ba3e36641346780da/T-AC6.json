@@ -1,0 +1,37 @@
+{
+  "id": "T-AC6",
+  "criterion_id": "T-AC6",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 17,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_d529b4dc|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "Currency",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "Currency",
+      "record_id": 17,
+      "committed_unchanged": true
+    }
+  ]
+}

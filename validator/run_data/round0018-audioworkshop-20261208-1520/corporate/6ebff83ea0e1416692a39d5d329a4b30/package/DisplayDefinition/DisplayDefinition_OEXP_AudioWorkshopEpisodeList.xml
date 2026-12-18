@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.EpisodeList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_AudioWorkshopEpisodeList</DataDefinition>
+  <UniqueIDColumn>EpisodeID</UniqueIDColumn>
+  <OutFilterColumn>EpisodeID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">RecordingDate</By>
+    <By direction="Asc">EpisodeID</By>
+  </Order>
+  <Columns>
+    <Column name="Title">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.EpisodeList_Title#]</Caption>
+    </Column>
+    <Column name="RecordingDate">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.EpisodeList_RecordingDate#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="TargetSeconds">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.EpisodeList_TargetSeconds#]</Caption>
+    </Column>
+    <Column name="TotalSeconds">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.EpisodeList_TotalSeconds#]</Caption>
+    </Column>
+    <Column name="RemainingSeconds">
+      <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.EpisodeList_RemainingSeconds#]</Caption>
+    </Column>
+    <Column name="EpisodeID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="Title">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewEpisode</Name>
+        <Caption>[#OEXP_AudioWorkshop_DisplayDefinition.EpisodeList_New#]</Caption>
+        <Screen>Screen_OEXP_AudioWorkshopEpisodeEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_AudioWorkshopEpisode</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>Title</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_AudioWorkshopEpisodeEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

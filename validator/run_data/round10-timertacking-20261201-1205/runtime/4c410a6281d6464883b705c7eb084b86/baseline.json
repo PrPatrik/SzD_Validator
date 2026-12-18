@@ -1,0 +1,67 @@
+{
+  "database_name": "New",
+  "can_create_table": 1,
+  "can_create_procedure": 1,
+  "can_alter_schema": 1,
+  "can_reference_user": 1,
+  "can_reference_schema": 1,
+  "process_result_columns": [
+    {
+      "name": "ProcessResultSetID",
+      "data_type": "int",
+      "is_nullable": false,
+      "is_identity": true
+    },
+    {
+      "name": "Data",
+      "data_type": "xml",
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "name": "ClickedQuestionButton",
+      "data_type": "nvarchar",
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "name": "ObjectType",
+      "data_type": "nvarchar",
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "name": "Processed",
+      "data_type": "tinyint",
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "name": "Created",
+      "data_type": "datetime",
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "name": "CreatedByID",
+      "data_type": "int",
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "name": "Department",
+      "data_type": "int",
+      "is_nullable": true,
+      "is_identity": false
+    },
+    {
+      "name": "Deleted",
+      "data_type": "tinyint",
+      "is_nullable": true,
+      "is_identity": false
+    }
+  ],
+  "objects": [],
+  "labels": [],
+  "label_triggers": []
+}

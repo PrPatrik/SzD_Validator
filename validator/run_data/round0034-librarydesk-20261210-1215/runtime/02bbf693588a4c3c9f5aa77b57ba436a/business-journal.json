@@ -1,0 +1,636 @@
+{
+  "prefix": "s4_adb4f98f5c674c2584148015e59edd21_",
+  "pending": false,
+  "entity": null,
+  "owned_ids": {
+    "book": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "loan": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "return": []
+  },
+  "intents": [
+    {
+      "action": "open_new",
+      "entity": "book",
+      "before_ids": {
+        "book": [],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1
+        ],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1
+        ],
+        "loan": [],
+        "return": []
+      },
+      "fixture_values": {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|a"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "reject_edit_2",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2
+        ],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2
+        ],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2
+        ],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "reject_edit_2",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2
+        ],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2
+        ],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2
+        ],
+        "loan": [],
+        "return": []
+      },
+      "fixture_values": {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_32c53778|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_32c53778|a",
+        "Status": "Available"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "open_new",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3
+        ],
+        "loan": [],
+        "return": []
+      }
+    },
+    {
+      "action": "open_new",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3
+        ],
+        "loan": [
+          1
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3
+        ],
+        "loan": [
+          1,
+          2
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|a",
+        "Status": "OnLoan"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "loan": [
+          1,
+          2
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "BookID": 4,
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "2026-12-01",
+        "DueOn": "2026-12-20"
+      },
+      "parent_proof": [
+        "book",
+        "BookID",
+        4
+      ]
+    },
+    {
+      "action": "reject_edit_3",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "loan": [
+          1,
+          2,
+          3
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "loan": [
+          1,
+          2,
+          3
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "loan": [
+          1,
+          2,
+          3
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "reject_edit_3",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "loan": [
+          1,
+          2,
+          3
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "loan": [
+          1,
+          2,
+          3
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "loan": [
+          1,
+          2,
+          3
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|a",
+        "Status": "OnLoan"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "loan": [
+          1,
+          2,
+          3
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "BookID": 5,
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "2026-12-01",
+        "DueOn": "2026-12-20"
+      },
+      "parent_proof": [
+        "book",
+        "BookID",
+        5
+      ]
+    },
+    {
+      "action": "reject_edit_4",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "cancel_form",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|a",
+        "Status": "OnLoan"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "BookID": 6,
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "2026-11-20",
+        "DueOn": "2026-12-05",
+        "ReturnedOn": null
+      },
+      "parent_proof": [
+        "book",
+        "BookID",
+        6
+      ]
+    },
+    {
+      "action": "open_new",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_bd3bee7d|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_bd3bee7d|a",
+        "Status": "Lost"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "open_new",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "return": []
+      }
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "book",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_6b529c36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_6b529c36|a",
+        "Status": "OnLoan"
+      },
+      "parent_proof": null
+    },
+    {
+      "action": "sql_dependency_fixture",
+      "entity": "loan",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "return": []
+      },
+      "fixture_values": {
+        "BookID": 8,
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "2026-11-20",
+        "DueOn": "2026-12-05",
+        "ReturnedOn": null
+      },
+      "parent_proof": [
+        "book",
+        "BookID",
+        8
+      ]
+    },
+    {
+      "action": "open_new",
+      "entity": "return",
+      "before_ids": {
+        "book": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "loan": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "return": []
+      }
+    }
+  ]
+}

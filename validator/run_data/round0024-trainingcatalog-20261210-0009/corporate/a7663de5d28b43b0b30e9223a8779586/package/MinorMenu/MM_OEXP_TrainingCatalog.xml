@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_TrainingCatalogCourseList</ResourceName>
+      <Caption>[#OEXP_TrainingCatalog_MM.CourseList#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

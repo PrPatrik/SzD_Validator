@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_ParkingSpot_BusinessObject.Spot#]</Caption>
+  <Guid>d712daaf-da86-45a0-9376-94c6d6da87fd</Guid>
+  <DataTable>OEXP_ParkingSpotSpot</DataTable>
+  <UniqueIDColumn>SpotID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="SpotID" />
+    <Field name="SpotCode" />
+    <Field name="Level" />
+    <Field name="LevelInput" />
+    <Field name="HasCharger">
+      <!-- T-AC2: new records default to false (unchecked) -->
+      <DefaultValue type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></DefaultValue>
+    </Field>
+    <Field name="MonthlyFee" />
+    <Field name="MonthlyFeeInput" />
+    <Field name="Notes" />
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <OnValidate type="SQL" return="string" default="[#OEXP_ParkingSpot_BusinessObject.Spot_Invalid#]"><![CDATA[
+DECLARE @SpotCode NVARCHAR(MAX) = N'[##Field.SpotCode##]'
+DECLARE @LevelRaw NVARCHAR(MAX) = N'[##Field.LevelInput##]'
+DECLARE @Level INT
+DECLARE @LevelDigits NVARCHAR(MAX) = CASE WHEN LEFT(@LevelRaw, 1) = N'-' THEN SUBSTRING(@LevelRaw, 2, 4000) ELSE @LevelRaw END
+IF DATALENGTH(@LevelRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@LevelRaw) = 2 * LEN(@LevelRaw)
+    AND DATALENGTH(@LevelDigits) >= 2
+    AND @LevelDigits COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Level = TRY_CONVERT(INT, @LevelRaw)
+DECLARE @FeeRaw NVARCHAR(MAX) = N'[##Field.MonthlyFeeInput##]'
+DECLARE @FeeNormalized NVARCHAR(MAX) = REPLACE(@FeeRaw, N',', N'.')
+DECLARE @MonthlyFee DECIMAL(9,2)
+IF @FeeRaw IS NOT NULL
+    AND DATALENGTH(@FeeRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@FeeRaw) = 2 * LEN(@FeeRaw)
+    AND @FeeNormalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@FeeNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@FeeNormalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@FeeNormalized) - LEN(REPLACE(@FeeNormalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @FeeNormalized) = 0
+        OR LEN(@FeeNormalized) - CHARINDEX(N'.', @FeeNormalized) BETWEEN 1 AND 2)
+    SET @MonthlyFee = TRY_CONVERT(DECIMAL(9,2), @FeeNormalized)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF NULLIF(LTRIM(RTRIM(@SpotCode)), N'') IS NULL OR DATALENGTH(@SpotCode) > 20
+    SET @Message = N'[#OEXP_ParkingSpot_BusinessObject.RequiredSpotCode#]'
+ELSE IF @Level IS NULL OR @Level NOT BETWEEN -3 AND 12
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Level##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.Level##]', N'')) <> @Level
+    SET @Message = N'[#OEXP_ParkingSpot_BusinessObject.InvalidLevel#]'
+ELSE IF LOWER(N'[##Field.HasCharger##]') COLLATE Latin1_General_100_BIN2 NOT IN (N'false', N'true', N'0', N'1')
+    OR DATALENGTH(N'[##Field.HasCharger##]') <> 2 * LEN(N'[##Field.HasCharger##]')
+    SET @Message = N'[#OEXP_ParkingSpot_BusinessObject.InvalidHasCharger#]'
+ELSE IF @MonthlyFee IS NULL OR @MonthlyFee NOT BETWEEN 0.00 AND 99999.99
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.MonthlyFee##]', N',', N'.')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), REPLACE(N'[##Field.MonthlyFee##]', N',', N'.')) <> @MonthlyFee
+    SET @Message = N'[#OEXP_ParkingSpot_BusinessObject.InvalidMonthlyFee#]'
+ELSE IF DATALENGTH(N'[##Field.Notes##]') > 1000
+    SET @Message = N'[#OEXP_ParkingSpot_BusinessObject.InvalidNotes#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ServiceBookRecord] AS record
+INNER JOIN [dbo].[OEXP_ServiceBookVehicle] AS vehicle
+    ON vehicle.[VehicleID] = record.[VehicleID]
+    AND vehicle.[Deleted] = 0
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS workTypeLabel
+    ON workTypeLabel.[TableName] = N'OEXP_ServiceBook_Enum'
+    AND workTypeLabel.[FieldName] = record.[WorkType]
+    AND workTypeLabel.[Lang] = N'[##Session.Language##]'
+    AND workTypeLabel.[Deleted] = 0
+WHERE record.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ServicedOn">
+      <Definition><![CDATA[
+record.[ServicedOn]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="WorkTypeLabel">
+      <Definition><![CDATA[
+ISNULL(workTypeLabel.[Label], record.[WorkType]) AS [WorkTypeLabel]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="OdometerKm">
+      <Definition><![CDATA[
+record.[OdometerKm]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="Cost">
+      <Definition><![CDATA[
+record.[Cost]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+    <Column name="RecordID">
+      <Definition><![CDATA[
+record.[RecordID]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ServiceBookRecord_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="VehicleID">
+      <Definition><![CDATA[
+record.[VehicleID]
+]]></Definition>
+      <IdColumn>RecordID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_ServiceBookRundownVehicle_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[record.[VehicleID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

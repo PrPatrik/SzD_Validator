@@ -1,0 +1,213 @@
+[
+  {
+    "criterion": "T-AC2",
+    "missing_field": "Name",
+    "save_response_seen": false,
+    "events": [],
+    "before": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "after": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "active_rows": [],
+    "body": "ORI\n\nV7.1\n\n.001.2m-h27\nORIANA PLATFORM\n\n2026.12.01.\n\nVBR\n\nJ\u00c1RM\u0170VEK\nT\u00d6RZSADAT\nST TAN\u00c1CSAD\u00d3\nST FOLYAMATOK\nST FEJLESZT\u0150\n\u00a0\nJ\u00e1rm\u0171vek\nK\u00f6lts\u00e9gek\nSzerv\u00edz\n0\nALKALMAZOTTAK\nN\u00e9v\n\u00daJ ALKALMAZOTT\nNincs megjelen\u00edthet\u0151 adat\nALKALMAZOTT\nN\u00e9v\nE-mail\nSzervezeti egys\u00e9g\nFelhaszn\u00e1l\u00f3azonos\u00edt\u00f3\nK\u00f6zvetlen vezet\u0151\nHeti c\u00e9l\u00f3rasz\u00e1m\nMENT\u00c9S\nM\u00c9GSE\n\u00d7\nA(z) 'Name' mez\u0151 kit\u00f6lt\u00e9se k\u00f6telez\u0151!\nRENDBEN",
+    "invalid_fields": [
+      "TextBox_Name"
+    ]
+  },
+  {
+    "criterion": "T-AC2",
+    "missing_field": "Email",
+    "save_response_seen": false,
+    "events": [],
+    "before": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "after": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "active_rows": [],
+    "body": "ORI\n\nV7.1\n\n.001.2m-h27\nORIANA PLATFORM\n\n2026.12.01.\n\nVBR\n\nJ\u00c1RM\u0170VEK\nT\u00d6RZSADAT\nST TAN\u00c1CSAD\u00d3\nST FOLYAMATOK\nST FEJLESZT\u0150\n\u00a0\nJ\u00e1rm\u0171vek\nK\u00f6lts\u00e9gek\nSzerv\u00edz\n0\nALKALMAZOTTAK\nN\u00e9v\n\u00daJ ALKALMAZOTT\nNincs megjelen\u00edthet\u0151 adat\nALKALMAZOTT\nN\u00e9v\nE-mail\nSzervezeti egys\u00e9g\nFelhaszn\u00e1l\u00f3azonos\u00edt\u00f3\nK\u00f6zvetlen vezet\u0151\nHeti c\u00e9l\u00f3rasz\u00e1m\nMENT\u00c9S\nM\u00c9GSE\n\u00d7\nA(z) 'Email' mez\u0151 kit\u00f6lt\u00e9se k\u00f6telez\u0151!\nRENDBEN",
+    "invalid_fields": [
+      "TextBox_Email"
+    ]
+  },
+  {
+    "criterion": "T-AC2",
+    "missing_field": "Department",
+    "save_response_seen": false,
+    "events": [],
+    "before": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "after": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "active_rows": [],
+    "body": "ORI\n\nV7.1\n\n.001.2m-h27\nORIANA PLATFORM\n\n2026.12.01.\n\nVBR\n\nJ\u00c1RM\u0170VEK\nT\u00d6RZSADAT\nST TAN\u00c1CSAD\u00d3\nST FOLYAMATOK\nST FEJLESZT\u0150\n\u00a0\nJ\u00e1rm\u0171vek\nK\u00f6lts\u00e9gek\nSzerv\u00edz\n0\nALKALMAZOTTAK\nN\u00e9v\n\u00daJ ALKALMAZOTT\nNincs megjelen\u00edthet\u0151 adat\nALKALMAZOTT\nN\u00e9v\nE-mail\nSzervezeti egys\u00e9g\nFelhaszn\u00e1l\u00f3azonos\u00edt\u00f3\nK\u00f6zvetlen vezet\u0151\nHeti c\u00e9l\u00f3rasz\u00e1m\nMENT\u00c9S\nM\u00c9GSE\n\u00d7\nA(z) 'Department' mez\u0151 kit\u00f6lt\u00e9se k\u00f6telez\u0151!\nRENDBEN",
+    "invalid_fields": [
+      "TextBox_Department"
+    ]
+  },
+  {
+    "criterion": "T-AC2",
+    "missing_field": "WeeklyTargetHours",
+    "save_response_seen": false,
+    "events": [],
+    "before": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "after": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "active_rows": [],
+    "body": "ORI\n\nV7.1\n\n.001.2m-h27\nORIANA PLATFORM\n\n2026.12.01.\n\nVBR\n\nJ\u00c1RM\u0170VEK\nT\u00d6RZSADAT\nST TAN\u00c1CSAD\u00d3\nST FOLYAMATOK\nST FEJLESZT\u0150\n\u00a0\nJ\u00e1rm\u0171vek\nK\u00f6lts\u00e9gek\nSzerv\u00edz\n0\nALKALMAZOTTAK\nN\u00e9v\n\u00daJ ALKALMAZOTT\nNincs megjelen\u00edthet\u0151 adat\nALKALMAZOTT\nN\u00e9v\nE-mail\nSzervezeti egys\u00e9g\nFelhaszn\u00e1l\u00f3azonos\u00edt\u00f3\nK\u00f6zvetlen vezet\u0151\nHeti c\u00e9l\u00f3rasz\u00e1m\nMENT\u00c9S\nM\u00c9GSE\n\u00d7\nA(z) 'WeeklyTargetHours' mez\u0151 kit\u00f6lt\u00e9se k\u00f6telez\u0151!\nRENDBEN",
+    "invalid_fields": [
+      "TextBox_WeeklyTargetHours"
+    ]
+  },
+  {
+    "criterion": "T-AC3",
+    "missing_field": null,
+    "save_response_seen": true,
+    "events": [
+      {
+        "operation": "GetBusinessObjectMethod",
+        "status": 200,
+        "keys": [
+          "Message",
+          "Ret",
+          "Error",
+          "ExecutionTime"
+        ],
+        "error": null
+      },
+      {
+        "operation": "SaveData",
+        "status": 200,
+        "keys": [
+          "Ret",
+          "Error",
+          "ExecutionTime"
+        ],
+        "error": null,
+        "result": {
+          "Ret": 0,
+          "Error": null,
+          "ExecutionTime": -1
+        }
+      }
+    ],
+    "before": [
+      {
+        "EmployeeID": 1,
+        "UserID": 0,
+        "Name": "",
+        "Email": "",
+        "Department": "",
+        "ManagerID": 0,
+        "WeeklyTargetHours": 0,
+        "Deleted": 2
+      }
+    ],
+    "after": [
+      {
+        "EmployeeID": 1,
+        "UserID": null,
+        "Name": "S4-20261110-01-Employee",
+        "Email": "s4-20261110-01@example.invalid",
+        "Department": "Stage4",
+        "ManagerID": null,
+        "WeeklyTargetHours": 40,
+        "Deleted": 0
+      }
+    ],
+    "active_rows": [
+      {
+        "EmployeeID": 1,
+        "UserID": null,
+        "Name": "S4-20261110-01-Employee",
+        "Email": "s4-20261110-01@example.invalid",
+        "Department": "Stage4",
+        "ManagerID": null,
+        "WeeklyTargetHours": 40,
+        "Deleted": 0
+      }
+    ],
+    "body": "ORI\n\nV7.1\n\n.001.2m-h27\nORIANA PLATFORM\n\n2026.12.01.\n\nVBR\n\nJ\u00c1RM\u0170VEK\nT\u00d6RZSADAT\nST TAN\u00c1CSAD\u00d3\nST FOLYAMATOK\nST FEJLESZT\u0150\n\u00a0\nJ\u00e1rm\u0171vek\nK\u00f6lts\u00e9gek\nSzerv\u00edz\n1\nALKALMAZOTTAK\nN\u00e9v\n\u00daJ ALKALMAZOTT\nOSZLOPOK L\u00c1THAT\u00d3S\u00c1GA\nCSOPORTOS\u00cdT\u00c1S\nOSZLOPOK R\u00d6GZ\u00cdT\u00c9SE\n1\nN\u00c9V\nE-MAIL\nSZERVEZETI EGYS\u00c9G\nK\u00d6ZVETLEN VEZET\u0150\nHETI C\u00c9L\u00d3RASZ\u00c1M\nS4-20261110-01-Employee\ns4-20261110-01@example.invalid\nStage4\n40",
+    "invalid_fields": []
+  }
+]

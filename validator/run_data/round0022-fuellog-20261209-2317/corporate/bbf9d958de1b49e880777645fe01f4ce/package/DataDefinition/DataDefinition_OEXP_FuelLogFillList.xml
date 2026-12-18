@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_FuelLogFill] AS fill
+WHERE fill.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="FilledOn">
+      <Definition><![CDATA[
+fill.[FilledOn]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="OdometerKm">
+      <Definition><![CDATA[
+fill.[OdometerKm]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="Liters">
+      <Definition><![CDATA[
+fill.[Liters]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="TotalPrice">
+      <Definition><![CDATA[
+fill.[TotalPrice]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="UnitPrice">
+      <Definition><![CDATA[
+fill.[UnitPrice]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="FillID">
+      <Definition><![CDATA[
+fill.[FillID]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_FuelLogFill_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

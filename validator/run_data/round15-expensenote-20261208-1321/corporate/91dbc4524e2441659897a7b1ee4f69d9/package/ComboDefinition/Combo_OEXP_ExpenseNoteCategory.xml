@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>Database</SourceType>
+  <Source>
+    <Database>
+      <SelectionString><![CDATA[
+SELECT category.[Code] AS [ID], label.[Label] AS [Value]
+FROM
+(
+    VALUES (N'Travel', 1), (N'Supplies', 2), (N'Other', 3)
+) AS category ([Code], [SortOrder])
+INNER JOIN [dbo].[FSYS_LabelLookup] AS label
+    ON label.[TableName] = N'OEXP_ExpenseNote_Enum'
+    AND label.[FieldName] = category.[Code]
+    AND label.[Lang] = N'[##Session.Language##]'
+    AND label.[Deleted] = 0
+WHERE 1=1
+ORDER BY category.[SortOrder]
+      ]]></SelectionString>
+      <KeyColumn>ID</KeyColumn>
+      <ValueColumn>Value</ValueColumn>
+      <KeyColumnDefinition>category.[Code]</KeyColumnDefinition>
+    </Database>
+  </Source>
+</ComboDefinition>

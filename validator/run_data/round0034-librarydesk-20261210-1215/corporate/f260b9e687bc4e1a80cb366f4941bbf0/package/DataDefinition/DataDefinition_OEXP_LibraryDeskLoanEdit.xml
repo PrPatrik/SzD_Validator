@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LibraryDeskLoan] AS loan
+WHERE loan.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="LoanID">
+      <Definition><![CDATA[
+loan.[LoanID]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_LibraryDeskLoan_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="BookID">
+      <Definition><![CDATA[
+loan.[BookID]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="ReaderName">
+      <Definition><![CDATA[
+loan.[ReaderName]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="LoanedOn">
+      <Definition><![CDATA[
+loan.[LoanedOn]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="DueOn">
+      <Definition><![CDATA[
+loan.[DueOn]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="ReturnedOn">
+      <Definition><![CDATA[
+loan.[ReturnedOn]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+loan.[Created]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+loan.[CreatedByID]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+loan.[LastModified]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+loan.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+loan.[Deleted]
+]]></Definition>
+      <IdColumn>LoanID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_LibraryDeskLoan_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[loan.[LoanID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

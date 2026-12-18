@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ParkingSpotSpot] AS spot
+WHERE spot.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="SpotCode">
+      <Definition><![CDATA[
+spot.[SpotCode]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="Level">
+      <Definition><![CDATA[
+spot.[Level]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="HasChargerLabel">
+      <!-- localized Yes/No text, grounded on the real PP001 Invoice_Overview CASE WHEN … THEN N'[#…#]' pattern -->
+      <Definition><![CDATA[
+CASE WHEN spot.[HasCharger] = 1 THEN N'[#OEXP_ParkingSpot_DisplayDefinition.SpotList_Yes#]' ELSE N'[#OEXP_ParkingSpot_DisplayDefinition.SpotList_No#]' END AS [HasChargerLabel]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="MonthlyFee">
+      <Definition><![CDATA[
+spot.[MonthlyFee]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+    </Column>
+    <Column name="SpotID">
+      <Definition><![CDATA[
+spot.[SpotID]
+]]></Definition>
+      <IdColumn>SpotID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ParkingSpotSpot_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

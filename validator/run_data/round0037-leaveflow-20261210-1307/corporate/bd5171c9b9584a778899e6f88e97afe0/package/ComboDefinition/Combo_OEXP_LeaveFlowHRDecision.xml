@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Approved">[#OEXP_LeaveFlow_Enum.Approved#]</Value>
+      <Value key="Rejected">[#OEXP_LeaveFlow_Enum.Rejected#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

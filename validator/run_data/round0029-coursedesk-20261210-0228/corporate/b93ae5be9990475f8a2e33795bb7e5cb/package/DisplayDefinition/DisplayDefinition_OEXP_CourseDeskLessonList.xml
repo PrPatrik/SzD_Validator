@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_CourseDesk_DisplayDefinition.LessonList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_CourseDeskLessonList</DataDefinition>
+  <UniqueIDColumn>LessonID</UniqueIDColumn>
+  <OutFilterColumn>LessonID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">CourseName</By>
+    <By direction="Asc">Position</By>
+  </Order>
+  <Columns>
+    <Column name="CourseName">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.LessonList_CourseName#]</Caption>
+    </Column>
+    <Column name="Position">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.LessonList_Position#]</Caption>
+    </Column>
+    <Column name="Title">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.LessonList_Title#]</Caption>
+    </Column>
+    <Column name="DurationMinutes">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.LessonList_DurationMinutes#]</Caption>
+    </Column>
+    <Column name="LessonTypeLabel">
+      <Caption>[#OEXP_CourseDesk_DisplayDefinition.LessonList_LessonType#]</Caption>
+    </Column>
+    <Column name="LessonID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="Title">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewLesson</Name>
+        <Caption>[#OEXP_CourseDesk_DisplayDefinition.LessonList_New#]</Caption>
+        <Screen>Screen_OEXP_CourseDeskLessonEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_CourseDeskLesson</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>Title</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_CourseDeskLessonEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

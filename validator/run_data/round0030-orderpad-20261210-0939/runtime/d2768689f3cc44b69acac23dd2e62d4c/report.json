@@ -1,0 +1,202 @@
+{
+  "status": "FAIL",
+  "full_acceptance": false,
+  "restore": "PASS",
+  "deployment_performed": true,
+  "business_writes_attempted": true,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "criterion_id": "T-AC1",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC2",
+      "criterion_id": "T-AC2",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC3",
+      "criterion_id": "T-AC3",
+      "status": "FAIL",
+      "message": "No visible validation evidence for the rejected input.",
+      "executed": true
+    },
+    {
+      "id": "T-AC4",
+      "criterion_id": "T-AC4",
+      "status": "FAIL",
+      "message": "No visible validation evidence for the rejected input.",
+      "executed": true
+    },
+    {
+      "id": "T-AC5",
+      "criterion_id": "T-AC5",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "T-AC6",
+      "criterion_id": "T-AC6",
+      "status": "BLOCKED",
+      "message": "Native split master/detail roles are absent or ambiguous.",
+      "executed": true
+    },
+    {
+      "id": "T-AC7",
+      "criterion_id": "T-AC7",
+      "status": "BLOCKED",
+      "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+      "executed": true
+    },
+    {
+      "id": "T-AC8",
+      "criterion_id": "T-AC8",
+      "status": "BLOCKED",
+      "message": "Localized native caption is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "T-AC9",
+      "criterion_id": "T-AC9",
+      "status": "BLOCKED",
+      "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+      "executed": true
+    },
+    {
+      "id": "T-AC10",
+      "criterion_id": "T-AC10",
+      "status": "BLOCKED",
+      "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+      "executed": true
+    },
+    {
+      "id": "T-AC11",
+      "criterion_id": "T-AC11",
+      "status": "BLOCKED",
+      "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+      "executed": true
+    },
+    {
+      "id": "T-AC12",
+      "criterion_id": "T-AC12",
+      "status": "BLOCKED",
+      "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+      "executed": true
+    },
+    {
+      "id": "T-AC13",
+      "criterion_id": "T-AC13",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['OrderNumber', 'ProductName', 'Quantity', 'UnitPrice', 'LineTotal'], observed ['OrderNumber', 'ProductName', 'Quantity', 'UnitPrice', 'LineTotal', 'LineID'].",
+      "executed": true
+    },
+    {
+      "id": "T-AC14",
+      "criterion_id": "T-AC14",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['OrderNumber', 'ProductName', 'Quantity', 'UnitPrice', 'LineTotal'], observed ['OrderNumber', 'ProductName', 'Quantity', 'UnitPrice', 'LineTotal', 'LineID'].",
+      "executed": true
+    },
+    {
+      "id": "T-AC15",
+      "criterion_id": "T-AC15",
+      "status": "BLOCKED",
+      "message": "Localized native caption is unavailable.",
+      "executed": true
+    },
+    {
+      "id": "T-AC16",
+      "criterion_id": "T-AC16",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal'], observed ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal', 'OrderID'].",
+      "executed": true
+    },
+    {
+      "id": "T-AC17",
+      "criterion_id": "T-AC17",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal'], observed ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal', 'OrderID'].",
+      "executed": true
+    },
+    {
+      "id": "T-AC18",
+      "criterion_id": "T-AC18",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal'], observed ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal', 'OrderID'].",
+      "executed": true
+    },
+    {
+      "id": "T-AC19",
+      "criterion_id": "T-AC19",
+      "status": "BLOCKED",
+      "message": "Native split master/detail roles are absent or ambiguous.",
+      "executed": true
+    },
+    {
+      "id": "T-AC20",
+      "criterion_id": "T-AC20",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal'], observed ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal', 'OrderID'].",
+      "executed": true
+    },
+    {
+      "id": "X-AC-LOCALIZATION",
+      "criterion_id": "X-AC-LOCALIZATION",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    },
+    {
+      "id": "X-AC-DELETED",
+      "criterion_id": "X-AC-DELETED",
+      "status": "FAIL",
+      "message": "Visible columns differ from the specification: expected ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal'], observed ['OrderNumber', 'CustomerName', 'Status', 'LineCount', 'OrderTotal', 'OrderID'].",
+      "executed": true
+    },
+    {
+      "id": "X-AC-LOOKUP",
+      "criterion_id": "X-AC-LOOKUP",
+      "status": "BLOCKED",
+      "message": "Native QueryTextBox QTB_OrderID popup/open/select/clear binding has no reviewed frontend evidence; SQL fixtures and edit checks do not certify lookup-based creation.",
+      "executed": true
+    },
+    {
+      "id": "X-AC-READONLY",
+      "criterion_id": "X-AC-READONLY",
+      "status": "PASS",
+      "message": "Native UI and required committed SQL evidence verified.",
+      "executed": true
+    }
+  ],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "f8b8bb51208713895516d26a6877582afc200fd7ba23e367863376058f9b17d3",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "specification": {
+    "path": "C:\\Oriana\\ElteAI\\ai-research-codes\\rounds\\round-0030\\01-spec.md",
+    "sha256": "b678fb8338ee56b11ce416b8c29166297c2f3a8f7bf727dbea18100d5b8feb9a",
+    "status": "DRAFT"
+  },
+  "lock_retained": false,
+  "application_diagnostics": [
+    {
+      "operation": "Login",
+      "http_status": 422,
+      "kind": "http",
+      "reference_code": "261210094057.4912",
+      "lookup_status": "pending",
+      "authentication_probe": "resolved"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "T-AC5",
+  "criterion_id": "T-AC5",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "ValidFrom",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 10,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_162b23f2|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ValidFrom",
+      "record_id": 10,
+      "committed_unchanged": true
+    }
+  ]
+}

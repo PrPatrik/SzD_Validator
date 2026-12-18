@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_FuelLog_BusinessObject',N'OEXP_FuelLog_Component',N'OEXP_FuelLog_DisplayDefinition',N'OEXP_FuelLog_EditForm',N'OEXP_FuelLog_MM',N'OEXP_FuelLog_Screen');

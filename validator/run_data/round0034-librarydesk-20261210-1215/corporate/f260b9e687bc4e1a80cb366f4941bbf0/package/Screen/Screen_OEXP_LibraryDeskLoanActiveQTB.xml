@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+  <Caption>[#OEXP_LibraryDesk_Screen.LoanActiveQTB#]</Caption>
+  <Width>550</Width>
+  <Height>400</Height>
+  <Component>Component_OEXP_LibraryDeskLoanActiveQTB</Component>
+</Screen>

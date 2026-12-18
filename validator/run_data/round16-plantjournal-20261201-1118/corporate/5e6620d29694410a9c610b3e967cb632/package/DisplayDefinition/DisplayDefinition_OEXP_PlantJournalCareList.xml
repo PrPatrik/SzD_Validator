@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+<Caption>[#OEXP_PlantJournal_UI.Cares#]</Caption><DataDefinition>DataDefinition_OEXP_PlantJournalCareList</DataDefinition>
+<UniqueIDColumn>CareID</UniqueIDColumn><OutFilterColumn>CareID</OutFilterColumn><ViewType>Table</ViewType>
+<Order><By direction="Desc">CareDate</By><By direction="Asc">CareID</By></Order>
+<Columns>
+<Column name="PlantName">
+<Caption>[#OEXP_PlantJournal_Field.Name#]</Caption>
+
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+<Column name="CareDate">
+<Caption>[#OEXP_PlantJournal_Field.CareDate#]</Caption>
+
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+<Format>Date</Format>
+
+</Column>
+<Column name="ActivityLabel">
+<Caption>[#OEXP_PlantJournal_Field.Activity#]</Caption>
+
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+<Column name="WaterMl">
+<Caption>[#OEXP_PlantJournal_Field.WaterMl#]</Caption>
+
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+<Format precision="2">ThousandGrouped</Format>
+
+</Column>
+<Column name="CareID">
+
+<Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+<Column name="PlantID">
+
+<Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+<Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+
+
+</Column>
+</Columns>
+<Links><Link><ColumnName>PlantName</ColumnName><Type>Exists</Type><Screen>Screen_OEXP_PlantJournalCareEdit</Screen></Link></Links>
+<ControlPanel><Controls><Control><Name>NewCareID</Name><Type>NewObjectButton</Type>
+<Caption>[#OEXP_PlantJournal_UI.NewCare#]</Caption><Screen>Screen_OEXP_PlantJournalCareEdit</Screen>
+<BusinessObject idColumn="CareID">BusinessObject_OEXP_PlantJournalCare</BusinessObject></Control></Controls></ControlPanel>
+</DisplayDefinition>

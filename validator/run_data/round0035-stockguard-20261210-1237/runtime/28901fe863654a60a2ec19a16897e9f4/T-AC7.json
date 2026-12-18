@@ -1,0 +1,23 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "BLOCKED",
+  "message": "Native QTB_ItemID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "item",
+      "sql_record": {
+        "ItemID": 7,
+        "ItemCode": "50539850b8f7",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e67e5929|i",
+        "MinStock": 10,
+        "MinStockInput": "10",
+        "CurrentStock": 0,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

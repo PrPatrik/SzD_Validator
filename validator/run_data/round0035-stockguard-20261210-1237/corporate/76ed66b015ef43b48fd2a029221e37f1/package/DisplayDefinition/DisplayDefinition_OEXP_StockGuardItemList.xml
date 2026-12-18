@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_StockGuardItemList</DataDefinition>
+  <UniqueIDColumn>ItemID</UniqueIDColumn>
+  <OutFilterColumn>ItemID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">ItemCode</By>
+    <By direction="Asc">ItemID</By>
+  </Order>
+  <Columns>
+    <Column name="ItemCode">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemList_ItemCode#]</Caption>
+    </Column>
+    <Column name="ItemName">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemList_ItemName#]</Caption>
+    </Column>
+    <Column name="MinStock">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemList_MinStock#]</Caption>
+    </Column>
+    <Column name="CurrentStock">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemList_CurrentStock#]</Caption>
+    </Column>
+    <Column name="NeedsReorder">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemList_NeedsReorder#]</Caption>
+    </Column>
+    <Column name="ItemID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="ItemCode">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewItem</Name>
+        <Caption>[#OEXP_StockGuard_DisplayDefinition.ItemList_New#]</Caption>
+        <Screen>Screen_OEXP_StockGuardItemEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_StockGuardItem</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>ItemCode</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_StockGuardItemEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

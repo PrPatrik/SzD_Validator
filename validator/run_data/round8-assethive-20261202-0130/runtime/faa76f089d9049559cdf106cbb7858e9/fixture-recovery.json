@@ -1,0 +1,64 @@
+{
+  "state": "cleaned",
+  "prefix": "s4_d900576d8e914799b20b4802a1ccb352_",
+  "label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "run_id": "77bf00ae409a459eb4c2e752d171cddb",
+  "business_journal_format": "external",
+  "writes_attempted": false,
+  "write_operations": [],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_Asset]": null,
+    "[dbo].[OEXP_AssetAssignment]": null,
+    "[dbo].[OEXP_AssetCategory]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "table_baselines": {
+    "[dbo].[OEXP_Asset]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_AssetAssignment]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7",
+    "[dbo].[OEXP_AssetCategory]": "5EE9173B1B564E61AFD2359A897C180B5EA83875A91A28537DF4202AAD4B3AA7"
+  },
+  "tables": [
+    {
+      "table": "OEXP_AssetAssignment",
+      "key": "Id",
+      "business_object": "BusinessObject_OEXP_AssetAssignment",
+      "marker_columns": [
+        "EmployeeName"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "uniqueidentifier",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_Asset",
+      "key": "Id",
+      "business_object": "BusinessObject_OEXP_Asset",
+      "marker_columns": [
+        "Name",
+        "Manufacturer",
+        "Model",
+        "SerialNumber",
+        "ServiceTag",
+        "Status"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "uniqueidentifier",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_AssetCategory",
+      "key": "Id",
+      "business_object": "BusinessObject_OEXP_AssetCategory",
+      "marker_columns": [
+        "Name",
+        "ColorCode"
+      ],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "uniqueidentifier",
+      "response_ids": []
+    }
+  ]
+}

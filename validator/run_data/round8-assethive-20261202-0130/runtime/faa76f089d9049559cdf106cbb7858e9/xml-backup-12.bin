@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+    <Caption>Kiadások</Caption>
+    <DataDefinition>DataDefinition_OEXP_AssetAssignment</DataDefinition>
+    <UniqueIDColumn>Id</UniqueIDColumn>
+    <UniqueBusinessObject>BusinessObject_OEXP_AssetAssignment</UniqueBusinessObject>
+    <OutFilterColumn>Id</OutFilterColumn>
+    <ViewType>Table</ViewType>
+    <TableViewOptions>
+        <IsSimpleFilterEnabled>true</IsSimpleFilterEnabled>
+    </TableViewOptions>
+    <Columns>
+        <Column name="Id">
+            <Visible type="Constant" return="boolean" default="false">false</Visible>
+        </Column>
+        <Column name="AssetId">
+            <Caption>Eszköz</Caption>
+        </Column>
+        <Column name="EmployeeName">
+            <Caption>Dolgozó</Caption>
+        </Column>
+        <Column name="IssuedAt">
+            <Caption>Kiadás ideje</Caption>
+            <Format>DateTime</Format>
+        </Column>
+        <Column name="ReturnedAt">
+            <Caption>Visszavétel ideje</Caption>
+            <Format>DateTime</Format>
+        </Column>
+    </Columns>
+</DisplayDefinition>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.FinanceApprovalList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_PurchaseApprovalFinanceApprovalList</DataDefinition>
+  <UniqueIDColumn>FinanceApprovalID</UniqueIDColumn>
+  <OutFilterColumn>FinanceApprovalID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">FinanceApprovalID</By>
+  </Order>
+  <Columns>
+    <Column name="Subject">
+      <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.FinanceApprovalList_Subject#]</Caption>
+    </Column>
+    <Column name="Amount">
+      <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.FinanceApprovalList_Amount#]</Caption>
+    </Column>
+    <Column name="Justification">
+      <Caption>[#OEXP_PurchaseApproval_DisplayDefinition.FinanceApprovalList_Justification#]</Caption>
+    </Column>
+    <Column name="FinanceApprovalID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="Subject">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls></Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>Subject</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_PurchaseApprovalFinanceApprovalEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

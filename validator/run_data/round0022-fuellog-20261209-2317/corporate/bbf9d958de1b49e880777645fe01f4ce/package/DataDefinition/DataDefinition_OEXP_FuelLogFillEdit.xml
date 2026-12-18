@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_FuelLogFill] AS fill
+WHERE fill.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="FillID">
+      <Definition><![CDATA[
+fill.[FillID]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_FuelLogFill_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="FilledOn">
+      <Definition><![CDATA[
+fill.[FilledOn]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="OdometerKm">
+      <Definition><![CDATA[
+fill.[OdometerKm]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="OdometerKmInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), fill.[OdometerKm]) AS [OdometerKmInput]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="Liters">
+      <Definition><![CDATA[
+fill.[Liters]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="LitersInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), fill.[Liters]) AS [LitersInput]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="TotalPrice">
+      <Definition><![CDATA[
+fill.[TotalPrice]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="TotalPriceInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), fill.[TotalPrice]) AS [TotalPriceInput]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="UnitPrice">
+      <Definition><![CDATA[
+fill.[UnitPrice]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+fill.[Created]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+fill.[CreatedByID]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+fill.[LastModified]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+fill.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+fill.[Deleted]
+]]></Definition>
+      <IdColumn>FillID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_FuelLogFill_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[fill.[FillID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

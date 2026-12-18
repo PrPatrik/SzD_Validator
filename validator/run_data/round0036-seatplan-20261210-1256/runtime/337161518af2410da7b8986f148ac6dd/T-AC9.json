@@ -1,0 +1,61 @@
+{
+  "id": "T-AC9",
+  "criterion_id": "T-AC9",
+  "status": "BLOCKED",
+  "message": "Native QTB_EventID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 21,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_bcd2b0f1|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 12,
+        "EventID": 21,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_19863f93|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "update",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 12,
+        "EventID": 21,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_19863f93|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 12,
+        "EventID": 21,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_19863f93|g",
+        "SeatNumber": 10,
+        "SeatNumberInput": "10",
+        "Status": "Reserved",
+        "Deleted": 0
+      }
+    }
+  ]
+}

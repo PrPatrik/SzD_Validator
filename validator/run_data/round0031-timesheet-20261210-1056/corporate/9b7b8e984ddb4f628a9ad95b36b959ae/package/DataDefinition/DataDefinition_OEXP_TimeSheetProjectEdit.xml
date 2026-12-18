@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TimeSheetProject] AS project
+WHERE project.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ProjectID">
+      <Definition><![CDATA[
+project.[ProjectID]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TimeSheetProject_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="ProjectName">
+      <Definition><![CDATA[
+project.[ProjectName]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="HourBudget">
+      <Definition><![CDATA[
+project.[HourBudget]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="HourBudgetInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), project.[HourBudget]) AS [HourBudgetInput]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+project.[Created]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+project.[CreatedByID]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+project.[LastModified]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+project.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+project.[Deleted]
+]]></Definition>
+      <IdColumn>ProjectID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_TimeSheetProject_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[project.[ProjectID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

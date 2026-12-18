@@ -1,0 +1,6 @@
+{
+  "id": "T-AC25",
+  "status": "BLOCKED",
+  "message": "Native binding or prerequisite fixture is unavailable at wait_for_requests.",
+  "observations": []
+}

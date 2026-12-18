@@ -1,0 +1,180 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 23,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "0.00",
+        "MonthlyFeeInput": "0",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_3b3cdc60|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 23,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "1.00",
+        "MonthlyFeeInput": "1",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_3b3cdc60|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 23,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "0.00",
+        "MonthlyFeeInput": "0",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_3b3cdc60|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 24,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "99999.99",
+        "MonthlyFeeInput": "99999.99",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_bff99b4a|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 24,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "1.00",
+        "MonthlyFeeInput": "1",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_bff99b4a|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 24,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "99999.99",
+        "MonthlyFeeInput": "99999.99",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_bff99b4a|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "MonthlyFee",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 26,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "0.00",
+        "MonthlyFeeInput": "0.00",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_9d820e6f|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MonthlyFee",
+      "record_id": 26,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MonthlyFee",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 28,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "0.00",
+        "MonthlyFeeInput": "0.00",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_ab68b671|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MonthlyFee",
+      "record_id": 28,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "MonthlyFee",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "spot",
+      "sql_record": {
+        "SpotID": 30,
+        "SpotCode": "1af7cf68_A",
+        "Level": 0,
+        "LevelInput": "0",
+        "HasCharger": false,
+        "MonthlyFee": "0.00",
+        "MonthlyFeeInput": "0.00",
+        "Notes": "s4_5875940ffa8d422a8b809f061af7cf68_d14bb54f|owned",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_edit",
+      "field": "MonthlyFee",
+      "record_id": 30,
+      "committed_unchanged": true
+    }
+  ]
+}

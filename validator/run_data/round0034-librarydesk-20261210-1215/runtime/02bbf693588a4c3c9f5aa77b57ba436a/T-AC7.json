@@ -1,0 +1,35 @@
+{
+  "id": "T-AC7",
+  "criterion_id": "T-AC7",
+  "status": "BLOCKED",
+  "message": "Native QTB_BookID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "book",
+      "sql_record": {
+        "BookID": 6,
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|a",
+        "Status": "OnLoan",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "loan",
+      "sql_record": {
+        "LoanID": 5,
+        "BookID": 6,
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "2026-11-20",
+        "DueOn": "2026-12-05",
+        "ReturnedOn": null,
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

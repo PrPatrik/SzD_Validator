@@ -1,0 +1,261 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_SupplierBook_EditForm.Supplier_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_SupplierBookSupplier</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_SupplierBookSupplierEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_SupplierName">
+      <Rules>
+        <!-- T-AC3: reject empty or whitespace-only name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.SupplierName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_SupplierName</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_SupplierName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SupplierName</Name>
+          <BindingName>SupplierName</BindingName>
+          <MaxLength>150</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_TaxNumber">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.TaxNumber##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_TaxNumber</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_TaxNumber#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_TaxNumber</Name>
+          <BindingName>TaxNumber</BindingName>
+          <MaxLength>13</MaxLength>
+          <!-- T-AC5/T-AC6: exact NNNNNNNN-N-NN format -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @TaxNumber NVARCHAR(MAX) = N'[##Field.TaxNumber##]'
+SELECT CASE WHEN DATALENGTH(@TaxNumber) <> 26
+        OR @TaxNumber NOT LIKE N'[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-[0-9]-[0-9][0-9]'
+    THEN N'[#OEXP_SupplierBook_BusinessObject.InvalidTaxNumber#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ContactEmail">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ContactEmail##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ContactEmail</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_ContactEmail#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ContactEmail</Name>
+          <BindingName>ContactEmail</BindingName>
+          <MaxLength>150</MaxLength>
+          <!-- T-AC8/T-AC9: exactly one '@', non-empty both sides, a non-edge '.' after
+               the '@', and no spaces -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Email NVARCHAR(MAX) = N'[##Field.ContactEmail##]'
+DECLARE @AtCount INT = LEN(@Email) - LEN(REPLACE(@Email, N'@', N''))
+DECLARE @AtPos INT = CHARINDEX(N'@', @Email)
+DECLARE @Before NVARCHAR(MAX) = CASE WHEN @AtPos > 0 THEN LEFT(@Email, @AtPos - 1) END
+DECLARE @After NVARCHAR(MAX) = CASE WHEN @AtPos > 0 THEN SUBSTRING(@Email, @AtPos + 1, 4000) END
+DECLARE @DotPos INT = CASE WHEN @After IS NOT NULL THEN CHARINDEX(N'.', @After) END
+SELECT CASE WHEN @AtCount <> 1
+        OR @Email LIKE N'% %'
+        OR NULLIF(@Before, N'') IS NULL
+        OR NULLIF(@After, N'') IS NULL
+        OR @DotPos IS NULL OR @DotPos <= 1 OR @DotPos >= LEN(@After)
+    THEN N'[#OEXP_SupplierBook_BusinessObject.InvalidEmail#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_RatingInput">
+      <Rules>
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.RatingInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_RatingInput</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_Rating#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_RatingInput</Name>
+          <BindingName>RatingInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC11: digits only, 1..5, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.RatingInput##]'
+DECLARE @Rating INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Rating = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Rating IS NULL OR @Rating NOT BETWEEN 1 AND 5
+    THEN N'[#OEXP_SupplierBook_BusinessObject.InvalidRating#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Status">
+      <Rules>
+        <!-- T-AC2/T-AC12: no further default beyond BO Field.DefaultValue (Candidate) -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.Status##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_Status</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_Status#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_Status</Name>
+          <BindingName>Status</BindingName>
+          <ComboDefinition>Combo_OEXP_SupplierBookStatus</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PaymentDaysInput">
+      <Rules>
+        <!-- T-AC13: '0' is a non-empty string, so PaymentDays=0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.PaymentDaysInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_PaymentDaysInput</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_PaymentDays#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PaymentDaysInput</Name>
+          <BindingName>PaymentDaysInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC13: digits only, 0..180, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PaymentDaysInput##]'
+DECLARE @PaymentDays INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PaymentDays = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @PaymentDays IS NULL OR @PaymentDays NOT BETWEEN 0 AND 180
+    THEN N'[#OEXP_SupplierBook_BusinessObject.InvalidPaymentDays#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Rating">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Rating</Name>
+          <BindingName>Rating</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.RatingInput##]'
+DECLARE @Rating INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Rating = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Rating BETWEEN 1 AND 5 THEN @Rating END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_PaymentDays">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_PaymentDays</Name>
+          <BindingName>PaymentDays</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.PaymentDaysInput##]'
+DECLARE @PaymentDays INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @PaymentDays = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @PaymentDays BETWEEN 0 AND 180 THEN @PaymentDays END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_SupplierID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_SupplierID</Name>
+          <BindingName>SupplierID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_SupplierBook_EditForm.Supplier_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_SeatPlan_DisplayDefinition.BookingList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_SeatPlanBookingList</DataDefinition>
+  <UniqueIDColumn>BookingID</UniqueIDColumn>
+  <OutFilterColumn>BookingID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">EventName</By>
+    <By direction="Asc">SeatNumber</By>
+  </Order>
+  <Columns>
+    <Column name="EventName">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.BookingList_EventName#]</Caption>
+    </Column>
+    <Column name="GuestName">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.BookingList_GuestName#]</Caption>
+    </Column>
+    <Column name="SeatNumber">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.BookingList_SeatNumber#]</Caption>
+    </Column>
+    <Column name="StatusLabel">
+      <Caption>[#OEXP_SeatPlan_DisplayDefinition.BookingList_Status#]</Caption>
+    </Column>
+    <Column name="BookingID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="GuestName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewBooking</Name>
+        <Caption>[#OEXP_SeatPlan_DisplayDefinition.BookingList_New#]</Caption>
+        <Screen>Screen_OEXP_SeatPlanBookingEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_SeatPlanBooking</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>GuestName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_SeatPlanBookingEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

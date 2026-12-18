@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+<SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_BoardShelfGame] AS entry
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS categoryLabel
+    ON categoryLabel.[TableName] = N'OEXP_BoardShelf_Enum'
+    AND categoryLabel.[FieldName] = entry.[Category]
+    AND categoryLabel.[Lang] = N'[##Session.Language##]'
+    AND categoryLabel.[Deleted] = 0
+WHERE entry.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+<Columns>
+<Column name="Name">
+<Definition><![CDATA[
+entry.[Name]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="CategoryLabel">
+<Definition><![CDATA[
+ISNULL(categoryLabel.[Label], entry.[Category]) AS [CategoryLabel]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="MinPlayers">
+<Definition><![CDATA[
+entry.[MinPlayers]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="MaxPlayers">
+<Definition><![CDATA[
+entry.[MaxPlayers]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="DurationMinutes">
+<Definition><![CDATA[
+entry.[DurationMinutes]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="Owned">
+<Definition><![CDATA[
+entry.[Owned]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="GameID">
+<Definition><![CDATA[
+entry.[GameID]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+<OutFilter><Alias>OEXP_BoardShelfGame_ID</Alias><Type>Out</Type></OutFilter>
+</Column>
+</Columns>
+
+</DataDefinition>

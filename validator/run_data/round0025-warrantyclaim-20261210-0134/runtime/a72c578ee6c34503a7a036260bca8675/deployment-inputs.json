@@ -1,0 +1,84 @@
+{
+  "format_version": "1",
+  "run_id": "6714ccdfcfef426284b9748056a257b8",
+  "package_hash": "f0c70c2b40c69c60afd532d97cbe63659330d8c899b7529246bbfaacb78c3e79",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "ce970150f3f35227eed48245a75b441668fe623096fe8a49297e3c0513ac0cc6",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "7d6ced30d35936f14d40d359998f1f2d278874cfa9faca00fc738ac65c5801c9"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "5e6785ced580f811e9a519ba0468870232f09cd43bf03d90e94443c03c56762a",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "42375741aa04f5451eab260877f593323410bd220a0bd77abb7a0b19dc516314"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_WarrantyClaimClaim.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/Combo_OEXP_WarrantyClaimStatus.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_WarrantyClaimClaimEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_WarrantyClaimClaimList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_WarrantyClaimClaimEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_WarrantyClaimClaimList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_WarrantyClaimClaimList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_WarrantyClaimClaim.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_WarrantyClaim.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_WarrantyClaim.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_WarrantyClaimClaimEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_WarrantyClaimClaimList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "5e5294c4f1b7bba2bbdbef965d77e1527c6c9bba8db5300a2b02d8c0ae4553b0"
+}

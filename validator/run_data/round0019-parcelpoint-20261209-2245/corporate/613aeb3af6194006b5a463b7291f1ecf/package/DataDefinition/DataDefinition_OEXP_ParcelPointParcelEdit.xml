@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ParcelPointParcel] AS parcel
+WHERE parcel.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ParcelID">
+      <Definition><![CDATA[
+parcel.[ParcelID]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ParcelPointParcel_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="TrackingNumber">
+      <Definition><![CDATA[
+parcel.[TrackingNumber]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="RecipientName">
+      <Definition><![CDATA[
+parcel.[RecipientName]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="ReceivedOn">
+      <Definition><![CDATA[
+parcel.[ReceivedOn]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="WeightGrams">
+      <Definition><![CDATA[
+parcel.[WeightGrams]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="WeightGramsInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), parcel.[WeightGrams]) AS [WeightGramsInput]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="Notes">
+      <Definition><![CDATA[
+parcel.[Notes]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+parcel.[Created]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+parcel.[CreatedByID]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+parcel.[LastModified]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+parcel.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+parcel.[Deleted]
+]]></Definition>
+      <IdColumn>ParcelID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_ParcelPointParcel_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[parcel.[ParcelID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

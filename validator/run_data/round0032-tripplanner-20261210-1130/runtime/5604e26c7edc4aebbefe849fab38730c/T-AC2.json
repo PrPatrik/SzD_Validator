@@ -1,0 +1,27 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "FAIL",
+  "message": "No visible validation evidence for the rejected input.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "trip",
+      "sql_record": {
+        "TripID": 5,
+        "TripName": "s4_e2085c367a58458496d1c1d75420f48e_d1aeedec|t",
+        "Budget": "100000.00",
+        "BudgetInput": "100000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "TripName",
+      "record_id": 5,
+      "committed_unchanged": true
+    }
+  ]
+}

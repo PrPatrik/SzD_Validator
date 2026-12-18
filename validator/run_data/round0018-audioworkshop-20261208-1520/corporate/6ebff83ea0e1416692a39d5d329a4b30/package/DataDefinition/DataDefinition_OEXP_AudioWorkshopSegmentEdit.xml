@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_AudioWorkshopSegment] AS segment
+WHERE segment.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="SegmentID">
+      <Definition><![CDATA[
+segment.[SegmentID]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_AudioWorkshopSegment_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="EpisodeID">
+      <Definition><![CDATA[
+segment.[EpisodeID]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="Title">
+      <Definition><![CDATA[
+segment.[Title]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="Position">
+      <Definition><![CDATA[
+segment.[Position]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="PositionInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), segment.[Position]) AS [PositionInput]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="SegmentType">
+      <Definition><![CDATA[
+segment.[SegmentType]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="DurationSeconds">
+      <Definition><![CDATA[
+segment.[DurationSeconds]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="DurationSecondsInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), segment.[DurationSeconds]) AS [DurationSecondsInput]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="Notes">
+      <Definition><![CDATA[
+segment.[Notes]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+segment.[Created]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+segment.[CreatedByID]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+segment.[LastModified]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+segment.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+segment.[Deleted]
+]]></Definition>
+      <IdColumn>SegmentID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_AudioWorkshopSegment_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[segment.[SegmentID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

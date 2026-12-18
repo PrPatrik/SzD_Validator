@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_SeatPlanEvent] AS event
+LEFT JOIN
+(
+    SELECT booking.[EventID],
+        COUNT(*) AS [ReservedCount]
+    FROM [dbo].[OEXP_SeatPlanBooking] AS booking
+    WHERE booking.[Deleted] = 0
+        AND booking.[Status] = N'Reserved'
+    GROUP BY booking.[EventID]
+) AS agg
+    ON agg.[EventID] = event.[EventID]
+WHERE event.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="EventName">
+      <Definition><![CDATA[
+event.[EventName]
+]]></Definition>
+      <IdColumn>EventID</IdColumn>
+    </Column>
+    <Column name="Seats">
+      <Definition><![CDATA[
+event.[Seats]
+]]></Definition>
+      <IdColumn>EventID</IdColumn>
+    </Column>
+    <Column name="FreeSeats">
+      <Definition><![CDATA[
+CONVERT(INT, event.[Seats]) - ISNULL(agg.[ReservedCount], CONVERT(INT, 0)) AS [FreeSeats]
+]]></Definition>
+      <IdColumn>EventID</IdColumn>
+    </Column>
+    <Column name="EventID">
+      <Definition><![CDATA[
+event.[EventID]
+]]></Definition>
+      <IdColumn>EventID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_SeatPlanRundownEvent_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

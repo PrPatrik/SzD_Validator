@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+    <Caption>[#OEXP_DisplayDefinition.Employee_Caption#]</Caption>
+    <DataDefinition>DataDefinition_OEXP_Employee</DataDefinition>
+    <UniqueIDColumn>EmployeeID</UniqueIDColumn>
+    <UniqueBusinessObject>BusinessObject_OEXP_Employee</UniqueBusinessObject>
+    <OutFilterColumn>EmployeeID</OutFilterColumn>
+    <ViewType>Table</ViewType>
+    <OrderBy direction="Asc">Name</OrderBy>
+    <TableViewOptions>
+        <IsSimpleFilterEnabled>true</IsSimpleFilterEnabled>
+    </TableViewOptions>
+    <Columns>
+        <Column name="EmployeeID">
+            <Visible type="Constant" return="boolean" default="false">false</Visible>
+        </Column>
+        <Column name="Name">
+            <Caption>[#OEXP_DisplayDefinition.Employee_Name#]</Caption>
+        </Column>
+        <Column name="Email">
+            <Caption>[#OEXP_DisplayDefinition.Employee_Email#]</Caption>
+        </Column>
+        <Column name="Department">
+            <Caption>[#OEXP_DisplayDefinition.Employee_Department#]</Caption>
+        </Column>
+        <Column name="ManagerName">
+            <Caption>[#OEXP_DisplayDefinition.Employee_Manager#]</Caption>
+        </Column>
+        <Column name="WeeklyTargetHours">
+            <Caption>[#OEXP_DisplayDefinition.Employee_Target#]</Caption>
+        </Column>
+    </Columns>
+    <ControlPanel>
+        <Controls>
+            <Control>
+                <Name>NameFilter</Name>
+                <Type>TextSearch</Type>
+                <Caption>[#OEXP_DisplayDefinition.Employee_Name#]</Caption>
+                <ConnectedColumnDefinition>[e].[Name]</ConnectedColumnDefinition>
+                <Operator>%like%</Operator>
+            </Control>
+            <Control>
+                <Name>NOB_Employee</Name>
+                <Type>NewObjectButton</Type>
+                <Caption>[#OEXP_DisplayDefinition.Employee_New#]</Caption>
+                <Screen>Screen_OEXP_EmployeeEdit</Screen>
+                <BusinessObject>BusinessObject_OEXP_Employee</BusinessObject>
+            </Control>
+        </Controls>
+    </ControlPanel>
+    <Links>
+        <Link>
+            <Type>Exists</Type>
+            <Screen>Screen_OEXP_EmployeeEdit</Screen>
+            <ColumnName>Name</ColumnName>
+        </Link>
+    </Links>
+</DisplayDefinition>

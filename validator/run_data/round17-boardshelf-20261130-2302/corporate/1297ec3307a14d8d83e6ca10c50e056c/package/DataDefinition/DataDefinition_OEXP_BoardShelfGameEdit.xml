@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+<SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_BoardShelfGame] AS entry
+WHERE entry.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+<Columns>
+<Column name="GameID">
+<Definition><![CDATA[
+entry.[GameID]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+<OutFilter><Alias>OEXP_BoardShelfGame_ID</Alias><Type>Out</Type></OutFilter>
+</Column>
+<Column name="Name">
+<Definition><![CDATA[
+entry.[Name]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="Category">
+<Definition><![CDATA[
+entry.[Category]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="MinPlayers">
+<Definition><![CDATA[
+entry.[MinPlayers]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="MinPlayersInput">
+<Definition><![CDATA[
+entry.[MinPlayersInput]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="MaxPlayers">
+<Definition><![CDATA[
+entry.[MaxPlayers]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="MaxPlayersInput">
+<Definition><![CDATA[
+entry.[MaxPlayersInput]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="DurationMinutes">
+<Definition><![CDATA[
+entry.[DurationMinutes]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="DurationMinutesInput">
+<Definition><![CDATA[
+entry.[DurationMinutesInput]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="Owned">
+<Definition><![CDATA[
+entry.[Owned]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="Notes">
+<Definition><![CDATA[
+entry.[Notes]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="Created">
+<Definition><![CDATA[
+entry.[Created]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="CreatedByID">
+<Definition><![CDATA[
+entry.[CreatedByID]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="LastModified">
+<Definition><![CDATA[
+entry.[LastModified]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="LastModifiedByID">
+<Definition><![CDATA[
+entry.[LastModifiedByID]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+<Column name="Deleted">
+<Definition><![CDATA[
+entry.[Deleted]
+]]></Definition>
+<IdColumn>GameID</IdColumn>
+
+</Column>
+</Columns>
+<InFilters><InFilter><Alias>OEXP_BoardShelfGame_ID</Alias><ConnectedColumnDefinition><![CDATA[
+entry.[GameID]
+]]></ConnectedColumnDefinition></InFilter></InFilters>
+</DataDefinition>

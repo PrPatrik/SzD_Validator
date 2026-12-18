@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_LeaveFlowRequestList</ResourceName>
+      <Caption>[#OEXP_LeaveFlow_MM.RequestList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_LeaveFlowManagerApprovalList</ResourceName>
+      <Caption>[#OEXP_LeaveFlow_MM.ManagerApprovalList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_LeaveFlowHRFinalizationList</ResourceName>
+      <Caption>[#OEXP_LeaveFlow_MM.HRFinalizationList#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

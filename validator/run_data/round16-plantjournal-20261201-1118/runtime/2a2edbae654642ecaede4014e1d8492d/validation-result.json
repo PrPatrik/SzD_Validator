@@ -1,0 +1,350 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at open_new_form (TimeoutError); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test did not verify restoration; inspect its recovery journal before another run.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: reconcile_business_writes; TimeoutError. Operation timed out; its remote outcome may be uncertain.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_EXECUTION_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "runtime: open_new_form; TimeoutError. Operation failed; arbitrary exception text is omitted to protect credentials.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: restore_deployment; TimeoutError. Operation timed out; its remote outcome may be uncertain.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_APPLICATION_ERROR",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "CreateFormData; HTTP 422; reference=261201112120.6569; SqlException; foreign_key; table=dbo.OEXP_PlantJournalPlant; column=PlantID; constraint=FK_OEXP_PlantJournalCare_PlantID",
+      "suggested_fix": "Inspect the application operation and identified SQL binding; do not change rollback safety rules."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261201111917.5418",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 425504.15950012393,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round16.py",
+    "test_sha256": "dab4802c7bb3a5d7f80a1d0e1652bcb27ff300c64a7ccbe8e5509bee3bae226d",
+    "package_hash": "0205c39b3afaa2e5f650dcccbc28ecd9b5c83d231f686b6f01d532f4ba2a9968",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round16-plantjournal-20261201-1118\\runtime\\2a2edbae654642ecaede4014e1d8492d",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round16-plantjournal-20261201-1118\\runtime\\2a2edbae654642ecaede4014e1d8492d\\report.json",
+    "restore": "MANUAL_REQUIRED",
+    "checks": {
+      "baseline_restored": "ERROR",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "PASS",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC2",
+        "status": "PASS",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC3",
+        "status": "PASS",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC4",
+        "status": "PASS",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC5",
+        "status": "ERROR",
+        "message": "Execution stopped at open_new_form: TimeoutError"
+      },
+      {
+        "id": "T-AC6",
+        "status": "BLOCKED",
+        "message": "Plant required"
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "message": "Care date required"
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "message": "Activity required"
+      },
+      {
+        "id": "T-AC9",
+        "status": "BLOCKED",
+        "message": "Watering without water stores NULL"
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "message": "Reject zero water"
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "message": "Reject negative water"
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "message": "Reject over-limit water"
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "message": "Minimum water 0.01"
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "message": "Maximum water 10000.00"
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "message": "Clearing water stores NULL"
+      },
+      {
+        "id": "T-AC16",
+        "status": "BLOCKED",
+        "message": "Exactly three activity codes"
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "message": "Plant list columns and New/Edit"
+      },
+      {
+        "id": "T-AC18",
+        "status": "BLOCKED",
+        "message": "Care list plant name and New/Edit"
+      },
+      {
+        "id": "T-AC19",
+        "status": "BLOCKED",
+        "message": "Equal-name plants distinguishable by location"
+      },
+      {
+        "id": "T-AC20",
+        "status": "BLOCKED",
+        "message": "Initial overview never unfiltered"
+      },
+      {
+        "id": "T-AC21",
+        "status": "BLOCKED",
+        "message": "A shows all three activities"
+      },
+      {
+        "id": "T-AC22",
+        "status": "BLOCKED",
+        "message": "Switch A to B excludes A"
+      },
+      {
+        "id": "T-AC23",
+        "status": "BLOCKED",
+        "message": "Empty C clears previous detail"
+      },
+      {
+        "id": "X-AC-PRECISION",
+        "status": "BLOCKED",
+        "message": "Reject three decimal places without rounding"
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "BLOCKED",
+        "message": "Every referenced HU/EN translation exists"
+      },
+      {
+        "id": "X-AC-RELATIONSHIP",
+        "status": "BLOCKED",
+        "message": "SQL FK, BO, lookup and native filter aliases agree"
+      },
+      {
+        "id": "X-AC-DATES",
+        "status": "BLOCKED",
+        "message": "Past and future care dates accepted without a default"
+      },
+      {
+        "id": "X-AC-OPTIONAL-NOTES",
+        "status": "BLOCKED",
+        "message": "Care notes can be empty"
+      },
+      {
+        "id": "X-AC-DELETED",
+        "status": "BLOCKED",
+        "message": "Deleted plants/care excluded from lists, overview and plant picker"
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "restore",
+        "operation": "reconcile_business_writes",
+        "attempt": 1,
+        "exception_type": "TimeoutError",
+        "message": "Operation timed out; its remote outcome may be uncertain.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "sql_errors": []
+      },
+      {
+        "phase": "runtime",
+        "operation": "open_new_form",
+        "attempt": 1,
+        "exception_type": "TimeoutError",
+        "message": "Operation failed; arbitrary exception text is omitted to protect credentials.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "sql_errors": []
+      },
+      {
+        "phase": "restore",
+        "operation": "restore_deployment",
+        "attempt": 1,
+        "exception_type": "TimeoutError",
+        "message": "Operation timed out; its remote outcome may be uncertain.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "sql_errors": []
+      }
+    ],
+    "recovery_required": true,
+    "lock_retained": true,
+    "application_diagnostics": [
+      {
+        "operation": "CreateFormData",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261201112120.6569",
+        "lookup_status": "resolved",
+        "sql": {
+          "exception_type": "SqlException",
+          "kind": "foreign_key",
+          "table": "dbo.OEXP_PlantJournalPlant",
+          "column": "PlantID",
+          "constraint": "FK_OEXP_PlantJournalCare_PlantID"
+        }
+      },
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261201111917.5418",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

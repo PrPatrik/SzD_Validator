@@ -1,0 +1,24 @@
+{
+  "id": "T-AC16",
+  "criterion_id": "T-AC16",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "pass",
+      "sql_record": {
+        "PassID": 28,
+        "HolderName": "s4_0983560cc6964291b4a0917adcc66be1_88517d66|holder",
+        "PassName": "Havi",
+        "ValidFrom": "2026-12-10",
+        "ValidTo": "2026-12-31",
+        "Price": "12000.00",
+        "PriceInput": "12000.00",
+        "ValidDays": 22,
+        "Deleted": 0
+      }
+    }
+  ]
+}

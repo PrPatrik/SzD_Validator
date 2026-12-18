@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+  <Caption>[#OEXP_SeatPlan_Screen.BookingEdit#]</Caption>
+  <Component>Component_OEXP_SeatPlanBookingEdit</Component>
+  <Width>550</Width>
+  <Height>400</Height>
+</Screen>

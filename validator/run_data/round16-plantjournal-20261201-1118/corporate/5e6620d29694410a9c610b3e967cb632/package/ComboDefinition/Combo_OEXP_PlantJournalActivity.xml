@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+<SourceType>Database</SourceType>
+<Source><Database>
+<SelectionString><![CDATA[
+SELECT choices.[Code] AS [ID], label.[Label] AS [Value]
+FROM (VALUES (N'Watering', 1), (N'Feeding', 2), (N'Repotting', 3)) AS choices ([Code], [SortOrder])
+INNER JOIN [dbo].[FSYS_LabelLookup] AS label
+    ON label.[TableName] = N'OEXP_PlantJournal_Enum'
+    AND label.[FieldName] = choices.[Code]
+    AND label.[Lang] = N'[##Session.Language##]'
+    AND label.[Deleted] = 0
+WHERE 1=1
+ORDER BY choices.[SortOrder]
+]]></SelectionString>
+<KeyColumn>ID</KeyColumn><ValueColumn>Value</ValueColumn>
+<KeyColumnDefinition>choices.[Code]</KeyColumnDefinition>
+</Database></Source>
+</ComboDefinition>

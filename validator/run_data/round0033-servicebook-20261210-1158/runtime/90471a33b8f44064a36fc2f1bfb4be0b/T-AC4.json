@@ -1,0 +1,152 @@
+{
+  "id": "T-AC4",
+  "criterion_id": "T-AC4",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 10,
+        "Plate": "2b3b0d2b018a",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_1b2b5ab0|v",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ManufactureYear",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ManufactureYear",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ManufactureYear",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ManufactureYear",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ManufactureYear",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ManufactureYear",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "update",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 10,
+        "Plate": "2b3b0d2b018a",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_1b2b5ab0|v",
+        "ManufactureYear": 1950,
+        "ManufactureYearInput": "1950",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 10,
+        "Plate": "2b3b0d2b018a",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_1b2b5ab0|v",
+        "ManufactureYear": 2100,
+        "ManufactureYearInput": "2100",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "ManufactureYear",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "ManufactureYear",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "ManufactureYear",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "ManufactureYear",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "ManufactureYear",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "ManufactureYear",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "create",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 17,
+        "Plate": "2b3b0d2b018a",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_1b2b5ab0|v",
+        "ManufactureYear": 1950,
+        "ManufactureYearInput": "1950",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 18,
+        "Plate": "2b3b0d2b018a",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_1b2b5ab0|v",
+        "ManufactureYear": 2100,
+        "ManufactureYearInput": "2100",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      }
+    }
+  ]
+}

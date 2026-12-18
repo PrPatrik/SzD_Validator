@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_StockGuard_DisplayDefinition.MovementList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_StockGuardMovementList</DataDefinition>
+  <UniqueIDColumn>MovementID</UniqueIDColumn>
+  <OutFilterColumn>MovementID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">MovedOn</By>
+    <By direction="Desc">MovementID</By>
+  </Order>
+  <Columns>
+    <Column name="ItemName">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.MovementList_Item#]</Caption>
+    </Column>
+    <Column name="DirectionLabel">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.MovementList_Direction#]</Caption>
+    </Column>
+    <Column name="Quantity">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.MovementList_Quantity#]</Caption>
+    </Column>
+    <Column name="MovedOn">
+      <Caption>[#OEXP_StockGuard_DisplayDefinition.MovementList_MovedOn#]</Caption>
+    </Column>
+    <Column name="MovementID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="MovedOn">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewMovement</Name>
+        <Caption>[#OEXP_StockGuard_DisplayDefinition.MovementList_New#]</Caption>
+        <Screen>Screen_OEXP_StockGuardMovementEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_StockGuardMovement</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>MovedOn</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_StockGuardMovementEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

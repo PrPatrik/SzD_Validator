@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_PurchaseApproval_BusinessObject',N'OEXP_PurchaseApproval_Component',N'OEXP_PurchaseApproval_DisplayDefinition',N'OEXP_PurchaseApproval_EditForm',N'OEXP_PurchaseApproval_Enum',N'OEXP_PurchaseApproval_MM',N'OEXP_PurchaseApproval_Screen');

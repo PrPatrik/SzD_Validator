@@ -1,0 +1,109 @@
+{
+  "run_id": "f35313744be74a2b8da86ce9b973d84b",
+  "package_hash": "1665bfbc733218d3b636915fbe1f9dab2e8c5d0d76fb6d1d24f12229dbc57692",
+  "status": "BLOCKED",
+  "argv": [],
+  "cwd": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+  "returncode": null,
+  "duration_ms": 47.5059999153018,
+  "effective_config": {
+    "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+    "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+    "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+    "dacpac_dir": "C:\\Oriana\\database-build\\WorkshopLog\\bin\\Release",
+    "dacpac_sha256": "1795dfac4e822919d5cb827665ac8b47d3cbb02ac2357bfa212080b595aa8bcf",
+    "dacpac_required": true,
+    "dacpac_enabled": true,
+    "timeout_seconds": 120,
+    "working_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+    "output_encoding": "utf-8"
+  },
+  "result": {
+    "layer": "corporate_validator",
+    "status": "BLOCKED",
+    "findings": [
+      {
+        "layer": "corporate_validator",
+        "rule_id": "CORPORATE_BUILD_EVIDENCE",
+        "severity": "error",
+        "category": "configuration",
+        "artifact": null,
+        "artifact_path": null,
+        "location": null,
+        "element_path": null,
+        "error_type": null,
+        "line": null,
+        "column": null,
+        "rule_id_inferred": false,
+        "repairable": false,
+        "message": "[Errno 2] No such file or directory: 'C:\\\\Oriana\\\\OrianaAI\\\\OrianaAI\\\\OrianaCodeGen\\\\run_data\\\\__control_missing_build_manifest__.json'",
+        "suggested_fix": "Regenerate the SQL build and its manifest from the current inputs; validation does not build SQL."
+      }
+    ],
+    "duration_ms": 47.5059999153018,
+    "metadata": {
+      "run_id": "f35313744be74a2b8da86ce9b973d84b",
+      "package": "C:\\Oriana\\tesztadatok\\round14-workshoplog",
+      "package_hash": "1665bfbc733218d3b636915fbe1f9dab2e8c5d0d76fb6d1d24f12229dbc57692",
+      "run_dir": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round14-workshoplog-20261201-1132\\corporate\\f35313744be74a2b8da86ce9b973d84b",
+      "working_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+      "returncode": null,
+      "duration_ms": 0.0,
+      "stdout_bytes": 0,
+      "stderr_bytes": 0,
+      "stdout_encoding": "utf-8",
+      "coverage_limited": true,
+      "coverage_reasons": [
+        "Validation did not complete with all required checks available."
+      ],
+      "reported_warning_count": 0,
+      "reported_error_count": 0,
+      "validator_version": null,
+      "latest_validator_version": null,
+      "effective_config": {
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\WorkshopLog\\bin\\Release",
+        "dacpac_sha256": "1795dfac4e822919d5cb827665ac8b47d3cbb02ac2357bfa212080b595aa8bcf",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "timeout_seconds": 120,
+        "working_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen",
+        "output_encoding": "utf-8"
+      },
+      "log_errors": [],
+      "build_evidence": {}
+    },
+    "run_context": {
+      "run_id": "f35313744be74a2b8da86ce9b973d84b",
+      "started_at_utc": "2026-12-01T10:32:31.353795Z",
+      "validation_profile": "validation_chain",
+      "package_hash": "1665bfbc733218d3b636915fbe1f9dab2e8c5d0d76fb6d1d24f12229dbc57692",
+      "platform_version": null,
+      "ruleset_version": null,
+      "schema_bundle_hash": "d4b24aa79df309e666893bbca3b8793fde163f6fa28dd630f949f032704fff78",
+      "validator_version": null,
+      "effective_config": {
+        "xsd_dir": "C:\\Oriana\\szakdoga\\xsd",
+        "baseline_dir": "C:\\Oriana\\szakdoga\\baseline",
+        "schema_mode": "platform_compatible",
+        "allow_sql_only": false,
+        "validator_exe": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\Validator.exe",
+        "validator_configured": true,
+        "validator_config": "C:\\Oriana\\2025.11.-2026.06\\Validator\\Validator\\bin\\Debug\\net8.0\\validatorsettings.json",
+        "validator_config_sha256": "50445d9d5c63fe87079bc9d2c449202c04105eb38ffcb719bd14e77e6b25806f",
+        "dacpac_dir": "C:\\Oriana\\database-build\\WorkshopLog\\bin\\Release",
+        "validator_run_root": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round14-workshoplog-20261201-1132\\corporate",
+        "dacpac_required": true,
+        "dacpac_enabled": true,
+        "build_manifest": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\__control_missing_build_manifest__.json",
+        "validator_timeout_seconds": 120,
+        "dacpac_configured": true,
+        "runtime_acceptance_requested": true,
+        "allowed_external_references": []
+      }
+    },
+    "passed": false
+  }
+}

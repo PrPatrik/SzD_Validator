@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "phase": "recovery",
+  "restore": "PASS",
+  "cases": [],
+  "checks": {
+    "baseline_restored": "PASS",
+    "fixture_cleanup": "PASS",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "0205c39b3afaa2e5f650dcccbc28ecd9b5c83d231f686b6f01d532f4ba2a9968",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "full_acceptance": false,
+  "approved_run_id": "28d85a4be20c4afdb699e5a63cbab504",
+  "approved_evidence_sha256": "084b1f0e6359ce14f2b5da286b4a3ed249ff9fb9e64b14679b0b9acb4df877c1",
+  "deployment_performed": true,
+  "lock_retained": false,
+  "business_writes_attempted": true
+}

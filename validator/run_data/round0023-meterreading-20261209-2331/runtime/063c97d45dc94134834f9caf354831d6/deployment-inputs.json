@@ -1,0 +1,79 @@
+{
+  "format_version": "1",
+  "run_id": "4cc7a704970246f8845bc0eae4b3c70e",
+  "package_hash": "f58fae46363e95d61b861b7ba52274c1928651584bacaf1112895094503ea275",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "d2ca48279e2fc7aafaccd6b6be5daf426ac02fb63f598e3bb9ccbf8577a64282",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "b37b54ff76da272fd89d58c39b1ea4f05541292cc514b1f3ece58e05c5e47150"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "b3a43ab0548ac9d9bdf9a63095fcbd59d163e83d8e9f00e6f7c21b1ba582cfe8",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "9ba35767457b926e3e3008c4459a8bfae8e4ffa0a3aa0f4ed5066ef60db6d592"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_MeterReadingRead.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_MeterReadingReadEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_MeterReadingReadList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_MeterReadingReadEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_MeterReadingReadList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_MeterReadingReadList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_MeterReadingRead.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_MeterReading.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_MeterReading.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_MeterReadingReadEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_MeterReadingReadList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "b67ba56c42c0af13d4dd7cb61768abe180ab27187edfd8e89f7d03e5c9ad6545"
+}

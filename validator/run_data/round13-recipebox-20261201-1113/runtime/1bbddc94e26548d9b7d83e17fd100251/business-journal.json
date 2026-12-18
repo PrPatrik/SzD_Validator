@@ -1,0 +1,12 @@
+{
+  "prefix": "s4_330dd7292bf4464180a1f779aa4c033a_",
+  "table": "OEXP_RecipeBoxRecipe",
+  "pending": false,
+  "owned_ids": [],
+  "intents": [
+    {
+      "action": "open_new",
+      "before_ids": []
+    }
+  ]
+}

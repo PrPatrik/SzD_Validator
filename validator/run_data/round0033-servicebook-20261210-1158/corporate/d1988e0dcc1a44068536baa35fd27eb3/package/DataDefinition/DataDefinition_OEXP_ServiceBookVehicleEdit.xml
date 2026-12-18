@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_ServiceBookVehicle] AS vehicle
+WHERE vehicle.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="VehicleID">
+      <Definition><![CDATA[
+vehicle.[VehicleID]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_ServiceBookVehicle_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="Plate">
+      <Definition><![CDATA[
+vehicle.[Plate]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="Model">
+      <Definition><![CDATA[
+vehicle.[Model]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="ManufactureYear">
+      <Definition><![CDATA[
+vehicle.[ManufactureYear]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="ManufactureYearInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), vehicle.[ManufactureYear]) AS [ManufactureYearInput]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="OdometerKm">
+      <Definition><![CDATA[
+vehicle.[OdometerKm]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="OdometerKmInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), vehicle.[OdometerKm]) AS [OdometerKmInput]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+vehicle.[Created]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+vehicle.[CreatedByID]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+vehicle.[LastModified]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+vehicle.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+vehicle.[Deleted]
+]]></Definition>
+      <IdColumn>VehicleID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_ServiceBookVehicle_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[vehicle.[VehicleID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

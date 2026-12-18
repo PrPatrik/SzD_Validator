@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+    <SqlSelect type="Select"><![CDATA[
+        FROM [dbo].[OEXP_RecipeBoxRecipe] AS [r]
+        LEFT JOIN [dbo].[FSYS_LabelLookup] AS [categoryLabel]
+            ON [categoryLabel].[TableName] = N'OEXP_RecipeBox_Category'
+            AND [categoryLabel].[FieldName] = [r].[Category]
+            AND [categoryLabel].[Lang] = N'[##Session.Language##]'
+            AND [categoryLabel].[Deleted] = 0
+        WHERE [r].[Deleted] = 0 AND 1=1
+    ]]></SqlSelect>
+    <Columns>
+        <Column name="RecipeID">
+            <Definition>[r].[RecipeID]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+            <OutFilter>
+                <Type>Out</Type>
+                <Alias>OEXP_RecipeBoxRecipe_ID</Alias>
+            </OutFilter>
+        </Column>
+        <Column name="Title">
+            <Definition>[r].[Title]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="Category">
+            <Definition>[r].[Category]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="CategoryLabel">
+            <Definition>ISNULL([categoryLabel].[Label], [r].[Category]) AS [CategoryLabel]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="PrepMinutes">
+            <Definition>[r].[PrepMinutes]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="CookMinutes">
+            <Definition>[r].[CookMinutes]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="TotalMinutes">
+            <Definition>[r].[TotalMinutes]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="Servings">
+            <Definition>[r].[Servings]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="Instructions">
+            <Definition>[r].[Instructions]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="Notes">
+            <Definition>[r].[Notes]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="Created">
+            <Definition>[r].[Created]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="CreatedByID">
+            <Definition>[r].[CreatedByID]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="LastModified">
+            <Definition>[r].[LastModified]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+        <Column name="LastModifiedByID">
+            <Definition>[r].[LastModifiedByID]</Definition>
+            <IdColumn>RecipeID</IdColumn>
+        </Column>
+    </Columns>
+    <InFilters>
+        <InFilter>
+            <Alias>OEXP_RecipeBoxRecipe_ID</Alias>
+            <ConnectedColumnDefinition>[r].[RecipeID]</ConnectedColumnDefinition>
+        </InFilter>
+    </InFilters>
+</DataDefinition>

@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_FuelLog_DisplayDefinition.FillList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_FuelLogFillList</DataDefinition>
+  <UniqueIDColumn>FillID</UniqueIDColumn>
+  <OutFilterColumn>FillID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Desc">FilledOn</By>
+    <By direction="Desc">FillID</By>
+  </Order>
+  <Columns>
+    <Column name="FilledOn">
+      <Caption>[#OEXP_FuelLog_DisplayDefinition.FillList_FilledOn#]</Caption>
+      <Format>Date</Format>
+    </Column>
+    <Column name="OdometerKm">
+      <Caption>[#OEXP_FuelLog_DisplayDefinition.FillList_OdometerKm#]</Caption>
+    </Column>
+    <Column name="Liters">
+      <Caption>[#OEXP_FuelLog_DisplayDefinition.FillList_Liters#]</Caption>
+    </Column>
+    <Column name="TotalPrice">
+      <Caption>[#OEXP_FuelLog_DisplayDefinition.FillList_TotalPrice#]</Caption>
+    </Column>
+    <Column name="UnitPrice">
+      <Caption>[#OEXP_FuelLog_DisplayDefinition.FillList_UnitPrice#]</Caption>
+    </Column>
+    <Column name="FillID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="FilledOn">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewFill</Name>
+        <Caption>[#OEXP_FuelLog_DisplayDefinition.FillList_New#]</Caption>
+        <Screen>Screen_OEXP_FuelLogFillEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_FuelLogFill</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>FilledOn</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_FuelLogFillEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

@@ -1,0 +1,35 @@
+{
+  "id": "T-AC11",
+  "criterion_id": "T-AC11",
+  "status": "BLOCKED",
+  "message": "Native QTB_EventID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 23,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_fba26a68|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 16,
+        "EventID": 23,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_555d7f9b|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

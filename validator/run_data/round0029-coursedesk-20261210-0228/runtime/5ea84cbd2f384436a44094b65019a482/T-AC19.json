@@ -1,0 +1,8 @@
+{
+  "id": "T-AC19",
+  "criterion_id": "T-AC19",
+  "status": "BLOCKED",
+  "message": "Native split master/detail roles are absent or ambiguous.",
+  "executed": true,
+  "observations": []
+}

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+  <Caption>[#OEXP_PassLog_Screen.PassEdit#]</Caption>
+  <Component>Component_OEXP_PassLogPassEdit</Component>
+  <Width>700</Width>
+  <Height>650</Height>
+</Screen>

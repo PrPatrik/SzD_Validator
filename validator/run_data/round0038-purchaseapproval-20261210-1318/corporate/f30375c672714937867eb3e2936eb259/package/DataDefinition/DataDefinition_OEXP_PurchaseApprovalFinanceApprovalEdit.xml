@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_PurchaseApproval_FinanceApproval] AS fin
+INNER JOIN [dbo].[OEXP_PurchaseApproval_Head] AS head
+    ON head.[RequestID] = fin.[RequestID]
+    AND head.[Deleted] = 0
+LEFT JOIN [dbo].[OEXP_PurchaseApproval_ManagerApproval] AS mgr
+    ON mgr.[RequestID] = fin.[RequestID]
+    AND mgr.[Deleted] = 0
+WHERE fin.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="Subject">
+      <Definition><![CDATA[
+head.[Subject]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="Amount">
+      <Definition><![CDATA[
+head.[Amount]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="Justification">
+      <Definition><![CDATA[
+head.[Justification]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="ManagerComment">
+      <Definition><![CDATA[
+mgr.[Comment] AS [ManagerComment]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="Decision">
+      <Definition><![CDATA[
+fin.[Decision]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="Comment">
+      <Definition><![CDATA[
+fin.[Comment]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="Done">
+      <Definition><![CDATA[
+fin.[Done]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="FinanceApprovalID">
+      <Definition><![CDATA[
+fin.[FinanceApprovalID]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_PurchaseApprovalFinanceApproval_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="RequestID">
+      <Definition><![CDATA[
+fin.[RequestID]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+fin.[Created]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+fin.[CreatedByID]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+fin.[LastModified]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+fin.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>FinanceApprovalID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_PurchaseApprovalFinanceApproval_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[fin.[FinanceApprovalID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

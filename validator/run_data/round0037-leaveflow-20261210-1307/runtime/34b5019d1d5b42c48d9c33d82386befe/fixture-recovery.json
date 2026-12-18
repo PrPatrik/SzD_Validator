@@ -1,0 +1,48 @@
+{
+  "state": "prepared",
+  "prefix": "s4_d2f3def5e86949a0a59b6c96bf4bddc7_",
+  "label_sha256": null,
+  "run_id": "18d9d080e0ad49538db1fd68d9fb0838",
+  "business_journal_format": "absent",
+  "writes_attempted": false,
+  "write_operations": [],
+  "original_label_sha256": "89C9B4A349B0423B761A328E4FEC9E236224728EA41E7E2CF295C41768875C50",
+  "original_tables": {
+    "[dbo].[OEXP_LeaveFlowRequest_Head]": null,
+    "[dbo].[OEXP_LeaveFlowRequest_HRFinalization]": null,
+    "[dbo].[OEXP_LeaveFlowRequest_ManagerApproval]": null
+  },
+  "table_baselines": {},
+  "tables": [
+    {
+      "table": "OEXP_LeaveFlowRequest_Head",
+      "key": "HeadID",
+      "business_object": "BusinessObject_OEXP_LeaveFlowRequest_Head",
+      "marker_columns": [],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_LeaveFlowRequest_HRFinalization",
+      "key": "HRFinalizationID",
+      "business_object": "BusinessObject_OEXP_LeaveFlowRequest_HRFinalization",
+      "marker_columns": [],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    },
+    {
+      "table": "OEXP_LeaveFlowRequest_ManagerApproval",
+      "key": "ManagerApprovalID",
+      "business_object": "BusinessObject_OEXP_LeaveFlowRequest_ManagerApproval",
+      "marker_columns": [],
+      "schema": "dbo",
+      "aliases": [],
+      "key_type": "int",
+      "response_ids": []
+    }
+  ]
+}

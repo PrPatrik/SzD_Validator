@@ -1,0 +1,449 @@
+{
+  "id": "T-AC16",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "reject",
+      "entity": "entry",
+      "field": "NetAmount",
+      "before": {
+        "entry": [
+          {
+            "EntryID": 1,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_775a5e8b|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 9,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_35a336a4|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "0.01",
+            "NetAmountInput": "0,01",
+            "VatRate": 27,
+            "VatAmount": "0.00",
+            "GrossAmount": "0.01",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 10,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_6f8ac6d0|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000000.00",
+            "NetAmountInput": "1000000,00",
+            "VatRate": 27,
+            "VatAmount": "270000.00",
+            "GrossAmount": "1270000.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 11,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_3c524a8c|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 12,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8690c385|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000,00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 13,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8ac9255f|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1,50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 14,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_16bbf024|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 0,
+            "VatAmount": "0.00",
+            "GrossAmount": "1.50",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 15,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_734bad97|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          }
+        ]
+      },
+      "after": {
+        "entry": [
+          {
+            "EntryID": 1,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_775a5e8b|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 9,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_35a336a4|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "0.01",
+            "NetAmountInput": "0,01",
+            "VatRate": 27,
+            "VatAmount": "0.00",
+            "GrossAmount": "0.01",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 10,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_6f8ac6d0|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000000.00",
+            "NetAmountInput": "1000000,00",
+            "VatRate": 27,
+            "VatAmount": "270000.00",
+            "GrossAmount": "1270000.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 11,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_3c524a8c|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 12,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8690c385|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000,00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 13,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8ac9255f|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1,50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 14,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_16bbf024|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 0,
+            "VatAmount": "0.00",
+            "GrossAmount": "1.50",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 15,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_734bad97|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          }
+        ]
+      }
+    },
+    {
+      "operation": "reject",
+      "entity": "entry",
+      "field": "NetAmount",
+      "before": {
+        "entry": [
+          {
+            "EntryID": 1,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_775a5e8b|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 9,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_35a336a4|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "0.01",
+            "NetAmountInput": "0,01",
+            "VatRate": 27,
+            "VatAmount": "0.00",
+            "GrossAmount": "0.01",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 10,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_6f8ac6d0|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000000.00",
+            "NetAmountInput": "1000000,00",
+            "VatRate": 27,
+            "VatAmount": "270000.00",
+            "GrossAmount": "1270000.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 11,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_3c524a8c|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 12,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8690c385|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000,00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 13,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8ac9255f|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1,50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 14,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_16bbf024|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 0,
+            "VatAmount": "0.00",
+            "GrossAmount": "1.50",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 15,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_734bad97|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          }
+        ]
+      },
+      "after": {
+        "entry": [
+          {
+            "EntryID": 1,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_775a5e8b|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 9,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_35a336a4|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "0.01",
+            "NetAmountInput": "0,01",
+            "VatRate": 27,
+            "VatAmount": "0.00",
+            "GrossAmount": "0.01",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 10,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_6f8ac6d0|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000000.00",
+            "NetAmountInput": "1000000,00",
+            "VatRate": 27,
+            "VatAmount": "270000.00",
+            "GrossAmount": "1270000.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 11,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_3c524a8c|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000.00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 12,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8690c385|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1000.00",
+            "NetAmountInput": "1000,00",
+            "VatRate": 27,
+            "VatAmount": "270.00",
+            "GrossAmount": "1270.00",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 13,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_8ac9255f|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1,50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 14,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_16bbf024|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 0,
+            "VatAmount": "0.00",
+            "GrossAmount": "1.50",
+            "Notes": null,
+            "Deleted": 0
+          },
+          {
+            "EntryID": 15,
+            "Title": "s4_bcf54dfb657242f2b914bc60b55595ef_734bad97|expense",
+            "ExpenseDate": "2027-01-15",
+            "Category": "Travel",
+            "NetAmount": "1.50",
+            "NetAmountInput": "1.50",
+            "VatRate": 27,
+            "VatAmount": "0.41",
+            "GrossAmount": "1.91",
+            "Notes": null,
+            "Deleted": 0
+          }
+        ]
+      }
+    }
+  ]
+}

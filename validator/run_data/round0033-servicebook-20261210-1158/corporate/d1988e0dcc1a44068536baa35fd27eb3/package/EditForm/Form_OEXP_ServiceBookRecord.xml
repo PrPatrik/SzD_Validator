@@ -1,0 +1,240 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_ServiceBook_EditForm.Record_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_ServiceBookRecord</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_ServiceBookRecordEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_VehicleID">
+      <Rules>
+        <!-- T-AC8: vehicle selection is mandatory; '0' guards the lookup's empty-FK state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.VehicleID##]' == '' || '[##Field.VehicleID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_VehicleID</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Record_Vehicle#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC8: real QueryTextBox lookup against OEXP_ServiceBookVehicle, grounded
+               verbatim on round-0003's proven live QueryTextBox grammar -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_VehicleID</Name>
+          <BindingName>VehicleID</BindingName>
+          <Screen>Screen_OEXP_ServiceBookVehicleQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_ServiceBookVehicleQTB</DataDefinition>
+          <KeyColumnDefinition>vehicle.VehicleID</KeyColumnDefinition>
+          <ValueColumn>Plate</ValueColumn>
+          <Width>250</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ServicedOn">
+      <Rules>
+        <!-- T-AC9: BO Field.DefaultValue ([##Special.Date##]) supplies today on new records -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ServicedOn##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ServicedOn</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Record_ServicedOn#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ServicedOn</Name>
+          <BindingName>ServicedOn</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_WorkType">
+      <Rules>
+        <!-- T-AC10: no default value; empty WorkType is rejected -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.WorkType##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_WorkType</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Record_WorkType#]</Caption>
+        </Control>
+        <Control>
+          <Type>ComboBox</Type>
+          <Name>ComboBox_WorkType</Name>
+          <BindingName>WorkType</BindingName>
+          <ComboDefinition>Combo_OEXP_ServiceBookWorkType</ComboDefinition>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_OdometerKmInput">
+      <Rules>
+        <!-- T-AC11: '0' is a non-empty string, so OdometerKm=0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.OdometerKmInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_OdometerKmInput</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Record_OdometerKm#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OdometerKmInput</Name>
+          <BindingName>OdometerKmInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC11: digits only, 0..2000000, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @Odo INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Odo = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Odo IS NULL OR @Odo NOT BETWEEN 0 AND 2000000
+    THEN N'[#OEXP_ServiceBook_BusinessObject.InvalidServiceOdometerKm#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_OdometerKm">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_OdometerKm</Name>
+          <BindingName>OdometerKm</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.OdometerKmInput##]'
+DECLARE @Odo INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @Odo = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @Odo BETWEEN 0 AND 2000000 THEN @Odo END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CostInput">
+      <Rules>
+        <!-- T-AC12: '0.00' is a non-empty string, so Cost=0.00 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.CostInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CostInput</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Record_Cost#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CostInput</Name>
+          <BindingName>CostInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC12: digits with at most one '.'/',' and at most 2 decimals, 0.00..9999999.99 -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.CostInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Cost DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Cost = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Cost IS NULL OR @Cost NOT BETWEEN 0.00 AND 9999999.99
+    THEN N'[#OEXP_ServiceBook_BusinessObject.InvalidCost#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Cost">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_Cost</Name>
+          <BindingName>Cost</BindingName>
+          <Precision>2</Precision>
+          <ComputedValue type="SQL" return="decimal" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.CostInput##]'
+DECLARE @Normalized NVARCHAR(MAX) = REPLACE(@Raw, N',', N'.')
+DECLARE @Cost DECIMAL(9,2)
+IF @Raw IS NOT NULL
+    AND DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Normalized COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9.]%'
+    AND LEFT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND RIGHT(@Normalized, 1) COLLATE Latin1_General_100_BIN2 LIKE N'[0-9]'
+    AND LEN(@Normalized) - LEN(REPLACE(@Normalized, N'.', N'')) <= 1
+    AND (CHARINDEX(N'.', @Normalized) = 0
+        OR LEN(@Normalized) - CHARINDEX(N'.', @Normalized) BETWEEN 1 AND 2)
+    SET @Cost = TRY_CONVERT(DECIMAL(9,2), @Normalized)
+SELECT CASE WHEN @Cost BETWEEN 0.00 AND 9999999.99 THEN @Cost END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_RecordID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_RecordID</Name>
+          <BindingName>RecordID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Record_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_ServiceBook_EditForm.Record_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

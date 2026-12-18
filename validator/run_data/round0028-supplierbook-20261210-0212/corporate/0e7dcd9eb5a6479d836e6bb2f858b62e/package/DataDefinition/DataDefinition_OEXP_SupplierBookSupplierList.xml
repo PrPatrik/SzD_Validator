@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_SupplierBookSupplier] AS supplier
+WHERE supplier.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="SupplierName">
+      <Definition><![CDATA[
+supplier.[SupplierName]
+]]></Definition>
+      <IdColumn>SupplierID</IdColumn>
+    </Column>
+    <Column name="TaxNumber">
+      <Definition><![CDATA[
+supplier.[TaxNumber]
+]]></Definition>
+      <IdColumn>SupplierID</IdColumn>
+    </Column>
+    <Column name="ContactEmail">
+      <Definition><![CDATA[
+supplier.[ContactEmail]
+]]></Definition>
+      <IdColumn>SupplierID</IdColumn>
+    </Column>
+    <Column name="Rating">
+      <Definition><![CDATA[
+supplier.[Rating]
+]]></Definition>
+      <IdColumn>SupplierID</IdColumn>
+    </Column>
+    <Column name="Status">
+      <Definition><![CDATA[
+supplier.[Status]
+]]></Definition>
+      <IdColumn>SupplierID</IdColumn>
+    </Column>
+    <Column name="PaymentDays">
+      <Definition><![CDATA[
+supplier.[PaymentDays]
+]]></Definition>
+      <IdColumn>SupplierID</IdColumn>
+    </Column>
+    <Column name="SupplierID">
+      <Definition><![CDATA[
+supplier.[SupplierID]
+]]></Definition>
+      <IdColumn>SupplierID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_SupplierBookSupplier_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

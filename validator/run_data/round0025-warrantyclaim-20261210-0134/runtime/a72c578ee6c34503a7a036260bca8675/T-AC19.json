@@ -1,0 +1,8 @@
+{
+  "id": "T-AC19",
+  "criterion_id": "T-AC19",
+  "status": "BLOCKED",
+  "message": "Current-language list exercised; a reviewed HU/EN native session-switch binding is unavailable.",
+  "executed": true,
+  "observations": []
+}

@@ -1,0 +1,1 @@
+DELETE FROM dbo.FSYS_LabelLookup WHERE TableName IN (N'OEXP_MeterReading_BusinessObject',N'OEXP_MeterReading_Component',N'OEXP_MeterReading_DisplayDefinition',N'OEXP_MeterReading_EditForm',N'OEXP_MeterReading_MM',N'OEXP_MeterReading_Screen');

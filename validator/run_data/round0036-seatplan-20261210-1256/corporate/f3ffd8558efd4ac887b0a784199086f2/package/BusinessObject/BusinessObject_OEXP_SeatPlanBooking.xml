@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BusinessObject xmlns="http://effector.hu/schema/ns/businessobject">
+  <Caption>[#OEXP_SeatPlan_BusinessObject.Booking#]</Caption>
+  <Guid>7a1e9c45-3b62-4f8d-9a7e-6c4d2b8f1e95</Guid>
+  <DataTable>OEXP_SeatPlanBooking</DataTable>
+  <UniqueIDColumn>BookingID</UniqueIDColumn>
+  <FillAuditFields>true</FillAuditFields>
+  <Fields>
+    <Field name="BookingID" />
+    <Field name="EventID" />
+    <Field name="GuestName" />
+    <Field name="SeatNumber" />
+    <Field name="SeatNumberInput" />
+    <Field name="Status">
+      <!-- T-AC6: new bookings default to Reserved -->
+      <DefaultValue type="Constant" return="string" default="">Reserved</DefaultValue>
+    </Field>
+    <Field name="Created" />
+    <Field name="CreatedByID" />
+    <Field name="LastModified" />
+    <Field name="LastModifiedByID" />
+  </Fields>
+  <Methods>
+    <!-- T-AC9-T-AC15: no engine Trigger needed — the seat-range check (against the selected
+         event's own Seats), the one-active-booking-per-seat-per-event uniqueness (excluding the
+         record's own BookingID so re-saving/un-cancelling the record itself is not
+         self-blocked), and the Status enum check are all enforced here in a single OnValidate,
+         grounded on the spec's own suggested "CASE WHEN ... EXISTS(... Deleted=0 ...) THEN
+         N'message'" ValidateRule grammar (round-0009 grounding). Per-event scoping (T-AC12) and
+         Cancelled-does-not-block (T-AC13) fall out naturally from the EXISTS predicate's own
+         EventID/Status filters. -->
+    <OnValidate type="SQL" return="string" default="[#OEXP_SeatPlan_BusinessObject.Booking_Invalid#]"><![CDATA[
+DECLARE @BookingID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.BookingID##]', N''))
+DECLARE @EventID INT = TRY_CONVERT(INT, NULLIF(N'[##Field.EventID##]', N''))
+DECLARE @GuestName NVARCHAR(MAX) = N'[##Field.GuestName##]'
+DECLARE @SeatRaw NVARCHAR(MAX) = N'[##Field.SeatNumberInput##]'
+DECLARE @SeatNumber INT
+IF DATALENGTH(@SeatRaw) BETWEEN 2 AND 128
+    AND DATALENGTH(@SeatRaw) = 2 * LEN(@SeatRaw)
+    AND @SeatRaw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @SeatNumber = TRY_CONVERT(INT, @SeatRaw)
+DECLARE @Status NVARCHAR(MAX) = N'[##Field.Status##]'
+DECLARE @EventSeats INT =
+(
+    SELECT event.[Seats]
+    FROM [dbo].[OEXP_SeatPlanEvent] AS event
+    WHERE event.[EventID] = @EventID
+        AND event.[Deleted] = 0
+)
+DECLARE @Message NVARCHAR(MAX) = N''
+IF @EventID IS NULL OR @EventSeats IS NULL
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.InvalidEvent#]'
+ELSE IF NULLIF(LTRIM(RTRIM(@GuestName)), N'') IS NULL OR DATALENGTH(@GuestName) > 200
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.RequiredGuestName#]'
+ELSE IF @SeatNumber IS NULL OR @SeatNumber < 1 OR @SeatNumber > @EventSeats
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.SeatNumber##]', N'')) IS NULL
+    OR TRY_CONVERT(DECIMAL(28,10), NULLIF(N'[##Field.SeatNumber##]', N'')) <> @SeatNumber
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.InvalidSeatNumber#]'
+ELSE IF @Status COLLATE Latin1_General_100_BIN2 NOT IN (N'Reserved', N'Cancelled')
+    OR DATALENGTH(@Status) <> 2 * LEN(@Status)
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.InvalidBookingStatus#]'
+ELSE IF @Status = N'Reserved' AND EXISTS
+(
+    SELECT 1
+    FROM [dbo].[OEXP_SeatPlanBooking] AS other
+    WHERE other.[EventID] = @EventID
+        AND other.[SeatNumber] = @SeatNumber
+        AND other.[Status] = N'Reserved'
+        AND other.[Deleted] = 0
+        AND other.[BookingID] <> ISNULL(@BookingID, 0)
+)
+    SET @Message = N'[#OEXP_SeatPlan_BusinessObject.SeatAlreadyReserved#]'
+SELECT @Message
+]]></OnValidate>
+  </Methods>
+</BusinessObject>

@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_LeaveFlowRequest_Head] AS head
+LEFT JOIN [dbo].[OEXP_LeaveFlowRequest_ManagerApproval] AS mgr
+    ON mgr.[HeadID] = head.[HeadID]
+LEFT JOIN [dbo].[OEXP_LeaveFlowRequest_HRFinalization] AS hrf
+    ON hrf.[HeadID] = head.[HeadID]
+LEFT JOIN [dbo].[FSYS_LabelLookup] AS hrDecisionLabel
+    ON hrDecisionLabel.[TableName] = N'OEXP_LeaveFlow_Enum'
+    AND hrDecisionLabel.[FieldName] = hrf.[HRDecision]
+    AND hrDecisionLabel.[Lang] = N'[##Session.Language##]'
+    AND hrDecisionLabel.[Deleted] = 0
+WHERE 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="EmployeeName">
+      <Definition><![CDATA[
+head.[EmployeeName]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="FromDate">
+      <Definition><![CDATA[
+head.[FromDate]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="ToDate">
+      <Definition><![CDATA[
+head.[ToDate]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="StepLabel">
+      <!-- T-AC1/T-AC20: computed current-step label. No stored Step column exists; the current
+           step is derived purely from which step rows already exist (round-0018-style read-only
+           query feed). -->
+      <Definition><![CDATA[
+CASE
+    WHEN hrf.[HRFinalizationID] IS NOT NULL THEN
+        (SELECT [Label] FROM [dbo].[FSYS_LabelLookup]
+            WHERE [TableName] = N'OEXP_LeaveFlow_Enum' AND [FieldName] = N'Closed'
+                AND [Lang] = N'[##Session.Language##]' AND [Deleted] = 0)
+    WHEN mgr.[ManagerApprovalID] IS NOT NULL THEN
+        (SELECT [Label] FROM [dbo].[FSYS_LabelLookup]
+            WHERE [TableName] = N'OEXP_LeaveFlow_Enum' AND [FieldName] = N'HRReview'
+                AND [Lang] = N'[##Session.Language##]' AND [Deleted] = 0)
+    ELSE
+        (SELECT [Label] FROM [dbo].[FSYS_LabelLookup]
+            WHERE [TableName] = N'OEXP_LeaveFlow_Enum' AND [FieldName] = N'ManagerReview'
+                AND [Lang] = N'[##Session.Language##]' AND [Deleted] = 0)
+END AS [StepLabel]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="HRDecisionLabel">
+      <Definition><![CDATA[
+ISNULL(hrDecisionLabel.[Label], hrf.[HRDecision]) AS [HRDecisionLabel]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+    <Column name="HeadID">
+      <Definition><![CDATA[
+head.[HeadID]
+]]></Definition>
+      <IdColumn>HeadID</IdColumn>
+    </Column>
+  </Columns>
+</DataDefinition>

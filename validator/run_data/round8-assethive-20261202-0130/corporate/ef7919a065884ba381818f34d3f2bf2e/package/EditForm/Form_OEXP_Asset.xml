@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+    <Caption>Asset</Caption>
+    <BusinessObject>BusinessObject_OEXP_Asset</BusinessObject>
+    <DataDefinition>DataDefinition_OEXP_Asset</DataDefinition>
+    <ControlGroups>
+        <ControlGroup name="category">
+            <Rules>
+                <Required type="Simple" return="boolean" default="false">'[##Field.CategoryId##]' == ''</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>CategoryId</Name>
+                    <BindingName>CategoryId</BindingName>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="name">
+            <Rules>
+                <Required type="Simple" return="boolean" default="false">'[##Field.Name##]' == ''</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>Name</Name>
+                    <BindingName>Name</BindingName>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="details">
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>Manufacturer</Name>
+                    <BindingName>Manufacturer</BindingName>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>Model</Name>
+                    <BindingName>Model</BindingName>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>SerialNumber</Name>
+                    <BindingName>SerialNumber</BindingName>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>ServiceTag</Name>
+                    <BindingName>ServiceTag</BindingName>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>LicenseQuantity</Name>
+                    <BindingName>LicenseQuantity</BindingName>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="actions">
+            <Controls>
+                <Control>
+                    <Type>SaveButton</Type>
+                    <Name>Save</Name>
+                    <Caption>Save</Caption>
+                </Control>
+                <Control>
+                    <Type>CancelButton</Type>
+                    <Name>Cancel</Name>
+                    <Caption>Cancel</Caption>
+                </Control>
+            </Controls>
+        </ControlGroup>
+    </ControlGroups>
+</Form>

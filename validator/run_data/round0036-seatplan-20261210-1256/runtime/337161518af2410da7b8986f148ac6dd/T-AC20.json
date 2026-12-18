@@ -1,0 +1,66 @@
+{
+  "id": "T-AC20",
+  "criterion_id": "T-AC20",
+  "status": "FAIL",
+  "message": "Visible columns differ from the specification: expected ['EventName', 'Seats', 'FreeSeats'], observed ['EventName', 'Seats', 'FreeSeats', 'EventID'].",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "list_columns",
+      "expected": [
+        "EventName",
+        "Seats",
+        "FreeSeats"
+      ],
+      "observed": [
+        "EventName",
+        "Seats",
+        "FreeSeats",
+        "EventID"
+      ],
+      "defined": [
+        "EventName",
+        "Seats",
+        "FreeSeats",
+        "EventID"
+      ],
+      "headers": [
+        {
+          "field": "__effector_tools_column",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 90,
+          "height": 28
+        },
+        {
+          "field": "EventName",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "Seats",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "FreeSeats",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        },
+        {
+          "field": "EventID",
+          "display": "inline-block",
+          "visibility": "visible",
+          "width": 200,
+          "height": 28
+        }
+      ]
+    }
+  ]
+}

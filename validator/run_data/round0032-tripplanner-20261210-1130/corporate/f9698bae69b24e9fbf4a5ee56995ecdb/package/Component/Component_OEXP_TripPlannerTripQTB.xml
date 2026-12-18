@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Component xmlns="http://effector.hu/schema/ns/component">
+  <TabOverflowType>Shrinking</TabOverflowType>
+  <Tabs>
+    <Tab id="OEXP_TripPlannerTripQTB_tab">
+      <Caption>[#OEXP_TripPlanner_Component.TripQTB_Tab#]</Caption>
+      <ResourceName>DisplayDefinition_OEXP_TripPlannerTripQTB</ResourceName>
+    </Tab>
+  </Tabs>
+</Component>

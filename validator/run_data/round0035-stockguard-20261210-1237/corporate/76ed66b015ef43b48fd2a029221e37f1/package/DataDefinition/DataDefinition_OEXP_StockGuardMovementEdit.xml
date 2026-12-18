@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_StockGuardMovement] AS movement
+WHERE movement.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="MovementID">
+      <Definition><![CDATA[
+movement.[MovementID]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_StockGuardMovement_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="ItemID">
+      <Definition><![CDATA[
+movement.[ItemID]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="Direction">
+      <Definition><![CDATA[
+movement.[Direction]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="Quantity">
+      <Definition><![CDATA[
+movement.[Quantity]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="QuantityInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), movement.[Quantity]) AS [QuantityInput]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="MovedOn">
+      <Definition><![CDATA[
+movement.[MovedOn]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+movement.[Created]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+movement.[CreatedByID]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+movement.[LastModified]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+movement.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+movement.[Deleted]
+]]></Definition>
+      <IdColumn>MovementID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_StockGuardMovement_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[movement.[MovementID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

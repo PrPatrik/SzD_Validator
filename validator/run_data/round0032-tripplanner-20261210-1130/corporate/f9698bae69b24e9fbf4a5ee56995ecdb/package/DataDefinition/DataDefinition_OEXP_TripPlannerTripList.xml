@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TripPlannerTrip] AS trip
+LEFT JOIN
+(
+    SELECT stop.[TripID],
+        COUNT(*) AS [StopCount],
+        SUM(CONVERT(BIGINT, stop.[Nights])) AS [TotalNights],
+        SUM(CONVERT(DECIMAL(19,2), stop.[Cost])) AS [TotalCost]
+    FROM [dbo].[OEXP_TripPlannerStop] AS stop
+    WHERE stop.[Deleted] = 0
+    GROUP BY stop.[TripID]
+) AS agg
+    ON agg.[TripID] = trip.[TripID]
+WHERE trip.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="TripName">
+      <Definition><![CDATA[
+trip.[TripName]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="Budget">
+      <Definition><![CDATA[
+trip.[Budget]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="StopCount">
+      <Definition><![CDATA[
+ISNULL(agg.[StopCount], CONVERT(INT, 0)) AS [StopCount]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="TotalNights">
+      <Definition><![CDATA[
+ISNULL(agg.[TotalNights], CONVERT(BIGINT, 0)) AS [TotalNights]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="TotalCost">
+      <Definition><![CDATA[
+ISNULL(agg.[TotalCost], CONVERT(DECIMAL(18,2), 0)) AS [TotalCost]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="RemainingBudget">
+      <Definition><![CDATA[
+CONVERT(DECIMAL(18,2), trip.[Budget]) - ISNULL(agg.[TotalCost], CONVERT(DECIMAL(18,2), 0)) AS [RemainingBudget]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="TripID">
+      <Definition><![CDATA[
+trip.[TripID]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TripPlannerTrip_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+  </Columns>
+</DataDefinition>

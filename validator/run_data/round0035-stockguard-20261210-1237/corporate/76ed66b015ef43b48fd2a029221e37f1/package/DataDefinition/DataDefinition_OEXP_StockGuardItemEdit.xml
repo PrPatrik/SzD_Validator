@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_StockGuardItem] AS item
+WHERE item.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ItemID">
+      <Definition><![CDATA[
+item.[ItemID]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_StockGuardItem_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="ItemCode">
+      <Definition><![CDATA[
+item.[ItemCode]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="ItemName">
+      <Definition><![CDATA[
+item.[ItemName]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="MinStock">
+      <Definition><![CDATA[
+item.[MinStock]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="MinStockInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), item.[MinStock]) AS [MinStockInput]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="CurrentStock">
+      <Definition><![CDATA[
+item.[CurrentStock]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+item.[Created]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+item.[CreatedByID]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+item.[LastModified]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+item.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+item.[Deleted]
+]]></Definition>
+      <IdColumn>ItemID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_StockGuardItem_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[item.[ItemID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

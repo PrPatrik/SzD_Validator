@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_StockGuard_EditForm.Item_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_StockGuardItem</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_StockGuardItemEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_ItemCode">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only item code -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ItemCode##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ItemCode</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Item_ItemCode#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ItemCode</Name>
+          <BindingName>ItemCode</BindingName>
+          <MaxLength>30</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ItemName">
+      <Rules>
+        <!-- T-AC2: reject empty or whitespace-only item name -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ItemName##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ItemName</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Item_ItemName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ItemName</Name>
+          <BindingName>ItemName</BindingName>
+          <MaxLength>120</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MinStockInput">
+      <Rules>
+        <!-- T-AC3: '0' is a non-empty string, so MinStock=0 is correctly treated as provided -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.MinStockInput##]' == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_MinStockInput</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Item_MinStock#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_MinStockInput</Name>
+          <BindingName>MinStockInput</BindingName>
+          <MaxLength>64</MaxLength>
+          <!-- T-AC4: digits only, 0..99999, no silent rounding -->
+          <ValidateRule type="SQL" return="string" default="" message=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.MinStockInput##]'
+DECLARE @MinStock INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MinStock = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @MinStock IS NULL OR @MinStock NOT BETWEEN 0 AND 99999
+    THEN N'[#OEXP_StockGuard_BusinessObject.InvalidMinStock#]' ELSE N'' END
+]]></ValidateRule>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_MinStock">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_MinStock</Name>
+          <BindingName>MinStock</BindingName>
+          <ComputedValue type="SQL" return="int" default=""><![CDATA[
+DECLARE @Raw NVARCHAR(MAX) = N'[##Field.MinStockInput##]'
+DECLARE @MinStock INT
+IF DATALENGTH(@Raw) BETWEEN 2 AND 128
+    AND DATALENGTH(@Raw) = 2 * LEN(@Raw)
+    AND @Raw COLLATE Latin1_General_100_BIN2 NOT LIKE N'%[^0-9]%'
+    SET @MinStock = TRY_CONVERT(INT, @Raw)
+SELECT CASE WHEN @MinStock BETWEEN 0 AND 99999 THEN @MinStock END
+]]></ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_CurrentStock">
+      <!-- T-AC5/T-AC6: CurrentStock is visible but not editable on the form; only the Movement
+           trigger changes it -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_CurrentStock</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Item_CurrentStock#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_CurrentStock</Name>
+          <BindingName>CurrentStock</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ItemID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ItemID</Name>
+          <BindingName>ItemID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Item_Save#]</Caption>
+        </Control>
+        <!-- T-AC17/T-AC18: real, clickable DeleteButton; the engine-enforced protection is the
+             BusinessObject's <Rights><Delete> rule (see BusinessObject_OEXP_StockGuardItem.xml
+             for the grounding caveat on its live effectiveness) -->
+        <Control>
+          <Type>DeleteButton</Type>
+          <Name>Del</Name>
+          <Caption>[#EditFormPanel.DeleteButton#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_StockGuard_EditForm.Item_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

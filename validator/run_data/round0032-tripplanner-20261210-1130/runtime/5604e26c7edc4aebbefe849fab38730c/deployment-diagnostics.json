@@ -1,0 +1,14 @@
+[
+  {
+    "phase": "runtime",
+    "operation": "business_acceptance",
+    "attempt": 1,
+    "exception_type": "_RemoteCommandTimeout",
+    "message": "Operation timed out; its remote outcome may be uncertain.",
+    "suggested_fix": "Correlate the last confirmed remote phase with server-side logs; it does not prove the cause. Reconcile the deployment journal before retrying.",
+    "sql_errors": [],
+    "remote_phase": "command_start",
+    "stdout_bytes": 0,
+    "stderr_bytes": 0
+  }
+]

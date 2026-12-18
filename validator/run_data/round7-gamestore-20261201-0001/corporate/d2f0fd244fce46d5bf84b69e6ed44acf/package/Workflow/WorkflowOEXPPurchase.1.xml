@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ADDED 2026-08-09, second fix for round-0007 (Game Shop): after Rule 6's Workflows.xml
+     ObjectType fix made Game's own self-referential Created trigger fire, Purchase's own
+     self-referential Created trigger (the cross-entity stock-decrement logic) still never
+     dispatched. Root cause: WorkFlowMapper.cs only ever adds a MAIN workflow's Step[0] to
+     WorkflowStarterBusinessObjects, regardless of any isStart attribute — Purchase was Step[1]
+     of WorkflowOEXPGameShop.1.xml, so it was never registered as a starter, so
+     CoreLogic.HandleTrigger always hit its `workflowVersion == 0` early-return gate for a
+     freshly-created Purchase, exactly like Rule 6's symptom. Unlike Coin/Bundle (where only
+     Coin, Step[0], is ever a trigger SOURCE — Bundle's own Trigger listens for Coin's Created
+     event, not its own), Game and Purchase are each independently self-triggering on their OWN
+     Created events, so each needs to be Step[0] of its own Workflow.xml. Confirmed live: T-AC6
+     was "amount 2->2 status=Pending" (trigger never ran) before this fix. -->
+<Workflow xmlns="http://effector.hu/schema/ns/workflow">
+  <Steps>
+    <Step>
+      <Caption>Purchase</Caption>
+      <BusinessObject>BusinessObject_OEXP_Purchase</BusinessObject>
+    </Step>
+  </Steps>
+</Workflow>

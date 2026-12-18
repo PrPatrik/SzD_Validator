@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_MeterReadingRead] AS reading
+WHERE reading.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="ReadID">
+      <Definition><![CDATA[
+reading.[ReadID]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_MeterReadingRead_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="PreviousValue">
+      <Definition><![CDATA[
+reading.[PreviousValue]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="PreviousValueInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), reading.[PreviousValue]) AS [PreviousValueInput]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="CurrentValue">
+      <Definition><![CDATA[
+reading.[CurrentValue]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="CurrentValueInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), reading.[CurrentValue]) AS [CurrentValueInput]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="UnitPrice">
+      <Definition><![CDATA[
+reading.[UnitPrice]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="UnitPriceInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), reading.[UnitPrice]) AS [UnitPriceInput]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="Consumption">
+      <Definition><![CDATA[
+reading.[Consumption]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="Cost">
+      <Definition><![CDATA[
+reading.[Cost]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+reading.[Created]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+reading.[CreatedByID]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+reading.[LastModified]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+reading.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+reading.[Deleted]
+]]></Definition>
+      <IdColumn>ReadID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_MeterReadingRead_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[reading.[ReadID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

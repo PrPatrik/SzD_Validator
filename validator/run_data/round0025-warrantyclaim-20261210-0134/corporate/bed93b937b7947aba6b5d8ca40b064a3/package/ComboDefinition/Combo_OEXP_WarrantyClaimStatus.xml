@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="New">[#OEXP_WarrantyClaim_Enum.New#]</Value>
+      <Value key="InReview">[#OEXP_WarrantyClaim_Enum.InReview#]</Value>
+      <Value key="Accepted">[#OEXP_WarrantyClaim_Enum.Accepted#]</Value>
+      <Value key="Rejected">[#OEXP_WarrantyClaim_Enum.Rejected#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

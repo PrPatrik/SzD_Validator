@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ComboDefinition xmlns="http://effector.hu/schema/ns/combodefinition">
+  <SourceType>XML</SourceType>
+  <Source>
+    <FixedValues>
+      <Value key="Draft">[#OEXP_OrderPad_Enum.Draft#]</Value>
+      <Value key="Placed">[#OEXP_OrderPad_Enum.Placed#]</Value>
+      <Value key="Cancelled">[#OEXP_OrderPad_Enum.Cancelled#]</Value>
+    </FixedValues>
+  </Source>
+</ComboDefinition>

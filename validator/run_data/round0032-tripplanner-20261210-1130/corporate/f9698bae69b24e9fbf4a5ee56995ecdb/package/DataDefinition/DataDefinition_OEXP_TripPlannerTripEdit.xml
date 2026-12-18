@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataDefinition xmlns="http://effector.hu/schema/ns/datadefinition">
+  <SqlSelect type="Select"><![CDATA[
+FROM [dbo].[OEXP_TripPlannerTrip] AS trip
+WHERE trip.[Deleted] = 0 AND 1=1
+]]></SqlSelect>
+  <Columns>
+    <Column name="TripID">
+      <Definition><![CDATA[
+trip.[TripID]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+      <OutFilter>
+        <Alias>OEXP_TripPlannerTrip_ID</Alias>
+        <Type>Out</Type>
+      </OutFilter>
+    </Column>
+    <Column name="TripName">
+      <Definition><![CDATA[
+trip.[TripName]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="Budget">
+      <Definition><![CDATA[
+trip.[Budget]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="BudgetInput">
+      <Definition><![CDATA[
+CONVERT(NVARCHAR(64), trip.[Budget]) AS [BudgetInput]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="Created">
+      <Definition><![CDATA[
+trip.[Created]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="CreatedByID">
+      <Definition><![CDATA[
+trip.[CreatedByID]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="LastModified">
+      <Definition><![CDATA[
+trip.[LastModified]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="LastModifiedByID">
+      <Definition><![CDATA[
+trip.[LastModifiedByID]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+    <Column name="Deleted">
+      <Definition><![CDATA[
+trip.[Deleted]
+]]></Definition>
+      <IdColumn>TripID</IdColumn>
+    </Column>
+  </Columns>
+  <InFilters>
+    <InFilter>
+      <Alias>OEXP_TripPlannerTrip_ID</Alias>
+      <ConnectedColumnDefinition><![CDATA[trip.[TripID]]]></ConnectedColumnDefinition>
+    </InFilter>
+  </InFilters>
+</DataDefinition>

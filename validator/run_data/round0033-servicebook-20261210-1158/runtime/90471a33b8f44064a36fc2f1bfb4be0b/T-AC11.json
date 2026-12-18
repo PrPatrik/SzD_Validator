@@ -1,0 +1,100 @@
+{
+  "id": "T-AC11",
+  "criterion_id": "T-AC11",
+  "status": "BLOCKED",
+  "message": "Native QTB_VehicleID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "vehicle",
+      "sql_record": {
+        "VehicleID": 34,
+        "Plate": "ba5220fb7afe",
+        "Model": "s4_befc1771b51b42eb8b70017e4014adde_rule",
+        "ManufactureYear": 2019,
+        "ManufactureYearInput": "2019",
+        "OdometerKm": 80000,
+        "OdometerKmInput": "80000",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 10,
+        "VehicleID": 34,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 60000,
+        "OdometerKmInput": "60000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "OdometerKm",
+      "record_id": 10,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "update",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 10,
+        "VehicleID": 34,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 0,
+        "OdometerKmInput": "0",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "update",
+      "entity": "record",
+      "sql_record": {
+        "RecordID": 10,
+        "VehicleID": 34,
+        "ServicedOn": "2026-03-01",
+        "WorkType": "OilChange",
+        "OdometerKm": 2000000,
+        "OdometerKmInput": "2000000",
+        "Cost": "25000.00",
+        "CostInput": "25000.00",
+        "Deleted": 0
+      }
+    }
+  ]
+}

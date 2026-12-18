@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+    <Caption>[#OEXP_RecipeBox_EditForm.Recipe#]</Caption>
+    <BusinessObject>BusinessObjectOEXP_RecipeBoxRecipe</BusinessObject>
+    <DataDefinition>DataDefinitionOEXP_RecipeBoxRecipe</DataDefinition>
+    <ControlGroups>
+        <ControlGroup name="CG_RecipeID">
+            <Rules>
+                <Visible type="Constant" return="boolean" default="false">false</Visible>
+                <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_RecipeID</Name>
+                    <BindingName>RecipeID</BindingName>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Title">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Title</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_Title#]</Caption>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Title</Name>
+                    <BindingName>Title</BindingName>
+                    <MaxLength>200</MaxLength>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Category">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Category</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_Category#]</Caption>
+                </Control>
+                <Control>
+                    <Type>ComboBox</Type>
+                    <Name>ComboBox_Category</Name>
+                    <BindingName>Category</BindingName>
+                    <ComboDefinition>ComboDefinitionOEXP_RecipeBoxCategory</ComboDefinition>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_PrepMinutes">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_PrepMinutes</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_PrepMinutes#]</Caption>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_PrepMinutes</Name>
+                    <BindingName>PrepMinutes</BindingName>
+                    <IsThousandsGrouped>false</IsThousandsGrouped>
+                    <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_RecipeBox_BusinessObject.PrepMinutesRange#]"><![CDATA[
+                        /^[0-9]+$/.test('[##Field.PrepMinutes##]') && Number('[##Field.PrepMinutes##]') <= 1440
+                    ]]></ValidateRule>
+                    <Recomputing>OnValueChange</Recomputing>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_CookMinutes">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_CookMinutes</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_CookMinutes#]</Caption>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_CookMinutes</Name>
+                    <BindingName>CookMinutes</BindingName>
+                    <IsThousandsGrouped>false</IsThousandsGrouped>
+                    <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_RecipeBox_BusinessObject.CookMinutesRange#]"><![CDATA[
+                        /^[0-9]+$/.test('[##Field.CookMinutes##]') && Number('[##Field.CookMinutes##]') <= 1440
+                    ]]></ValidateRule>
+                    <Recomputing>OnValueChange</Recomputing>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_TotalMinutes">
+            <Rules>
+                <Readonly type="Constant" return="boolean" default="true">true</Readonly>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_TotalMinutes</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_TotalMinutes#]</Caption>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_TotalMinutes</Name>
+                    <BindingName>TotalMinutes</BindingName>
+                    <IsThousandsGrouped>false</IsThousandsGrouped>
+                    <ComputedValue type="SQL" return="int" default="0"><![CDATA[
+                        SELECT TRY_CONVERT(INT, NULLIF(N'[##Field.PrepMinutes##]', N''))
+                            + TRY_CONVERT(INT, NULLIF(N'[##Field.CookMinutes##]', N''))
+                    ]]></ComputedValue>
+                    <Recomputing>Always</Recomputing>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Servings">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Servings</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_Servings#]</Caption>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Servings</Name>
+                    <BindingName>Servings</BindingName>
+                    <IsThousandsGrouped>false</IsThousandsGrouped>
+                    <DefaultValue type="Constant" return="int" default="2">2</DefaultValue>
+                    <ValidateRule type="Simple" return="boolean" default="false" message="[#OEXP_RecipeBox_BusinessObject.ServingsRange#]"><![CDATA[
+                        /^[0-9]+$/.test('[##Field.Servings##]') && Number('[##Field.Servings##]') >= 1 && Number('[##Field.Servings##]') <= 100
+                    ]]></ValidateRule>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Instructions">
+            <Rules>
+                <Required type="Constant" return="boolean" default="true">true</Required>
+            </Rules>
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Instructions</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_Instructions#]</Caption>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Instructions</Name>
+                    <BindingName>Instructions</BindingName>
+                    <IsMultiline>true</IsMultiline>
+                    <Height>180</Height>
+                    <MaxLength>2000</MaxLength>
+                    <CharacterCounterType>Remaining</CharacterCounterType>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="CG_Notes">
+            <Controls>
+                <Control>
+                    <Type>Label</Type>
+                    <Name>Label_Notes</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_Notes#]</Caption>
+                </Control>
+                <Control>
+                    <Type>TextBox</Type>
+                    <Name>TextBox_Notes</Name>
+                    <BindingName>Notes</BindingName>
+                    <IsMultiline>true</IsMultiline>
+                    <Height>90</Height>
+                    <MaxLength>500</MaxLength>
+                    <CharacterCounterType>Remaining</CharacterCounterType>
+                </Control>
+            </Controls>
+        </ControlGroup>
+        <ControlGroup name="ButtonGroup">
+            <Controls>
+                <Control>
+                    <Type>SaveButton</Type>
+                    <Name>SaveButton_Recipe</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_Save#]</Caption>
+                    <CloseWindow>true</CloseWindow>
+                </Control>
+                <Control>
+                    <Type>CancelButton</Type>
+                    <Name>CancelButton_Recipe</Name>
+                    <Caption>[#OEXP_RecipeBox_EditForm.Recipe_Cancel#]</Caption>
+                    <CloseWindow>true</CloseWindow>
+                </Control>
+            </Controls>
+        </ControlGroup>
+    </ControlGroups>
+    <ControlGroupOrders>
+        <ControlGroupOrder isAutomatic="true" />
+    </ControlGroupOrders>
+</Form>

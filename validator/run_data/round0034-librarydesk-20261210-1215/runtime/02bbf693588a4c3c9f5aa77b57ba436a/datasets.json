@@ -1,0 +1,537 @@
+[
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|a",
+        "Status": null,
+        "BookID": 2
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|a",
+        "Status": null,
+        "BookID": 2
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|a",
+        "Status": null,
+        "BookID": 2
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|a",
+        "Status": null,
+        "BookID": 2
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|a",
+        "Status": null,
+        "BookID": 2
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskBookList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_73161eaf|a",
+        "Status": null,
+        "BookID": 2
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|b",
+        "Author": "s4_adb4f98f5c674c2584148015e59edd21_c6eb0a36|a",
+        "Status": "Available",
+        "BookID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 4
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 4
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 4
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "/Date(1795129200000+0100)/",
+        "DueOn": "/Date(1796425200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 5,
+        "LoanID": 5
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 4
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "/Date(1795129200000+0100)/",
+        "DueOn": "/Date(1796425200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 5,
+        "LoanID": 5
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 4
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "/Date(1795129200000+0100)/",
+        "DueOn": "/Date(1796425200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 5,
+        "LoanID": 5
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 4
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "/Date(1795129200000+0100)/",
+        "DueOn": "/Date(1796425200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 5,
+        "LoanID": 5
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_LibraryDeskLoanList",
+    "rows": [
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_36cdfbfe|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_63f801e4|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 4
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_dc9b47ee|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_28e07a77|r",
+        "LoanedOn": "/Date(1796079600000+0100)/",
+        "DueOn": "/Date(1797721200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 0,
+        "LoanID": 3
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_6b529c36|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "/Date(1795129200000+0100)/",
+        "DueOn": "/Date(1796425200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 5,
+        "LoanID": 8
+      },
+      {
+        "Title": "s4_adb4f98f5c674c2584148015e59edd21_b3d7774f|b",
+        "ReaderName": "s4_adb4f98f5c674c2584148015e59edd21_reader",
+        "LoanedOn": "/Date(1795129200000+0100)/",
+        "DueOn": "/Date(1796425200000+0100)/",
+        "ReturnedOn": null,
+        "OverdueDays": 5,
+        "LoanID": 5
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  }
+]

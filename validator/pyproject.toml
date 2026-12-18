@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oriana-codegen"
+version = "0.1.0"
+description = "Deterministic validation core for generated Oriana artifacts"
+requires-python = ">=3.11"
+dependencies = [
+	"pydantic>=2.0",
+	"lxml>=5.0",
+]
+
+[project.optional-dependencies]
+runtime = [
+	"paramiko>=3.0",
+	"playwright>=1.40",
+]
+dev = [
+	"ruff>=0.17",
+	"mypy>=1.10",
+	"lxml-stubs>=0.5",
+	"types-paramiko>=3.0",
+]
+
+[project.scripts]
+oriana-codegen = "oriana_codegen.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+# These modules build long diagnostic messages, PowerShell/SQL command strings and literal
+# status lists; wrapping them would split functional literal content across lines without
+# improving readability, so line-length is intentionally not enforced here.
+[tool.ruff.lint.per-file-ignores]
+"src/oriana_codegen/validators/stage2_schema_conformance/schema_conformance.py" = ["E501"]
+"src/oriana_codegen/validators/stage3_corporate_validator/corporate_execution.py" = ["E501"]
+"src/oriana_codegen/validators/stage3_corporate_validator/corporate_output.py" = ["E501"]
+"src/oriana_codegen/validators/stage4_runtime_acceptance/application_errors.py" = ["E501"]
+"src/oriana_codegen/validators/stage4_runtime_acceptance/deployment.py" = ["E501"]
+"src/oriana_codegen/validators/stage4_runtime_acceptance/generated.py" = ["E501"]
+"src/oriana_codegen/validators/stage4_runtime_acceptance/recovery_fixtures.py" = ["E501"]
+"src/oriana_codegen/validators/stage4_runtime_acceptance/recovery_state.py" = ["E501"]
+"src/oriana_codegen/validators/stage4_runtime_acceptance/runner.py" = ["E501"]
+# Tests assert on long literal messages; the two modules below reuse pytest fixtures imported
+# from test_runtime_connection, which lint reads as unused/redefined names.
+"tests/*" = ["E501"]
+"tests/test_runtime_forms.py" = ["E501", "F401", "F811"]
+"tests/test_runtime_smoke.py" = ["E501", "F401", "F811"]
+
+[tool.mypy]
+python_version = "3.11"
+plugins = ["pydantic.mypy"]
+warn_unused_ignores = true
+warn_return_any = true
+disallow_untyped_defs = true

@@ -1,0 +1,13 @@
+{
+  "id": "T-AC9",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "observations": [
+    {
+      "operation": "reject_create",
+      "field": "Title",
+      "record_id": null,
+      "committed_unchanged": true
+    }
+  ]
+}

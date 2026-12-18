@@ -1,0 +1,79 @@
+{
+  "format_version": "1",
+  "run_id": "9c2193b47ba24ea3930cc7feddebb3e4",
+  "package_hash": "4bd1b10b41f41558e2ccbfe857758a79af897e735b3bcbca3fbebafd06483832",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "f2ed2a00cb1d8fec1c7376d5937c380c49e6b9bc4456fd656f82a725aacfbe81",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "7c6b48c4af5fecd5f815856b428a05e27012dfd2d49c79fa3b9f0f6042d26454"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "0d99cee4a8debbe48087fe3d13cc0d50f382ffd54be82e7fa3d5d9820115b094",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "5a2000d644c6ebe775a703c6d567d3914591c995ff5145270ebb6f84999d8f6b"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_ParkingSpotSpot.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_ParkingSpotSpotEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_ParkingSpotSpotList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_ParkingSpotSpotEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_ParkingSpotSpotList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_ParkingSpotSpotList.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_ParkingSpotSpot.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/MinorMenu/MM_OEXP_ParkingSpot.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Profile/Profile_OEXP_ParkingSpot.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_ParkingSpotSpotEdit.xml",
+      "backup": null,
+      "original_sha256": null
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_ParkingSpotSpotList.xml",
+      "backup": null,
+      "original_sha256": null
+    }
+  ],
+  "baselines_sha256": "7280d18548552576a79d4121e532fe8628307ff8d34b36e526b14a129874521a"
+}

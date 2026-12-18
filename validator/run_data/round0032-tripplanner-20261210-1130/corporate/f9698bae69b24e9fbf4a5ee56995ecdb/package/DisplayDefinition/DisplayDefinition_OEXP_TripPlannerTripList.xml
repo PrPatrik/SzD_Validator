@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DisplayDefinition xmlns="http://effector.hu/schema/ns/displaydefinition">
+  <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_Caption#]</Caption>
+  <DataDefinition>DataDefinition_OEXP_TripPlannerTripList</DataDefinition>
+  <UniqueIDColumn>TripID</UniqueIDColumn>
+  <OutFilterColumn>TripID</OutFilterColumn>
+  <ViewType>Table</ViewType>
+  <PageSize>50</PageSize>
+  <Order>
+    <By direction="Asc">TripName</By>
+    <By direction="Asc">TripID</By>
+  </Order>
+  <Columns>
+    <Column name="TripName">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_TripName#]</Caption>
+    </Column>
+    <Column name="Budget">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_Budget#]</Caption>
+    </Column>
+    <Column name="StopCount">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_StopCount#]</Caption>
+    </Column>
+    <Column name="TotalNights">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_TotalNights#]</Caption>
+    </Column>
+    <Column name="TotalCost">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_TotalCost#]</Caption>
+    </Column>
+    <Column name="RemainingBudget">
+      <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_RemainingBudget#]</Caption>
+    </Column>
+    <Column name="TripID">
+      <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+    </Column>
+  </Columns>
+  <TableViewOptions>
+    <IsDeleteToolVisible>false</IsDeleteToolVisible>
+    <IsEditToolVisible columnName="TripName">true</IsEditToolVisible>
+  </TableViewOptions>
+  <ControlPanel>
+    <Controls>
+      <Control>
+        <Type>NewObjectButton</Type>
+        <Name>NewTrip</Name>
+        <Caption>[#OEXP_TripPlanner_DisplayDefinition.TripList_New#]</Caption>
+        <Screen>Screen_OEXP_TripPlannerTripEdit</Screen>
+        <BusinessObject>BusinessObject_OEXP_TripPlannerTrip</BusinessObject>
+      </Control>
+    </Controls>
+  </ControlPanel>
+  <Links>
+    <Link>
+      <ColumnName>TripName</ColumnName>
+      <Type>Exists</Type>
+      <Screen>Screen_OEXP_TripPlannerTripEdit</Screen>
+    </Link>
+  </Links>
+</DisplayDefinition>

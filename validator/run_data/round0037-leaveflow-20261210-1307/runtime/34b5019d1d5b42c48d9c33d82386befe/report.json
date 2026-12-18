@@ -1,0 +1,222 @@
+{
+  "status": "ERROR",
+  "full_acceptance": false,
+  "restore": "MANUAL_REQUIRED",
+  "deployment_performed": true,
+  "business_writes_attempted": false,
+  "cases": [
+    {
+      "id": "T-AC1",
+      "criterion_id": "T-AC1",
+      "status": "BLOCKED",
+      "message": "\u00c9rv\u00e9nyes k\u00e9relem bead\u00e1sa ut\u00e1n egy p\u00e9ld\u00e1ny j\u00f6n l\u00e9tre; a Step a vezet\u0151i v\u00e9lem\u00e9nyez\u00e9sre v\u00e1r (`ManagerReview`), az adatok a bevitt \u00e9rt\u00e9ket adj\u00e1k vissza."
+    },
+    {
+      "id": "T-AC2",
+      "criterion_id": "T-AC2",
+      "status": "BLOCKED",
+      "message": "\u00dcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 EmployeeName eset\u00e9n a bead\u00e1s elutas\u00edt\u00e1sra ker\u00fcl, p\u00e9ld\u00e1ny nem j\u00f6n l\u00e9tre."
+    },
+    {
+      "id": "T-AC3",
+      "criterion_id": "T-AC3",
+      "status": "BLOCKED",
+      "message": "\u00dcres FromDate vagy ToDate eset\u00e9n a bead\u00e1s elutas\u00edt\u00e1sra ker\u00fcl."
+    },
+    {
+      "id": "T-AC4",
+      "criterion_id": "T-AC4",
+      "status": "BLOCKED",
+      "message": "\u00dcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 Reason eset\u00e9n a bead\u00e1s elutas\u00edt\u00e1sra ker\u00fcl."
+    },
+    {
+      "id": "T-AC5",
+      "criterion_id": "T-AC5",
+      "status": "BLOCKED",
+      "message": "ToDate \u2265 FromDate beadhat\u00f3; azonos nap is."
+    },
+    {
+      "id": "T-AC6",
+      "criterion_id": "T-AC6",
+      "status": "BLOCKED",
+      "message": "ToDate egy nappal kor\u00e1bbi a FromDate \u00e9rt\u00e9k\u00e9n\u00e9l elutas\u00edt\u00e1sra ker\u00fcl l\u00e1that\u00f3 \u00fczenettel, p\u00e9ld\u00e1ny nem j\u00f6n l\u00e9tre."
+    },
+    {
+      "id": "T-AC7",
+      "criterion_id": "T-AC7",
+      "status": "BLOCKED",
+      "message": "A vezet\u0151i l\u00e9p\u00e9s \u0171rlapja a beadott adatokat csak olvashat\u00f3an mutatja, \u00e9s tartalmazza a ManagerNote mez\u0151t."
+    },
+    {
+      "id": "T-AC8",
+      "criterion_id": "T-AC8",
+      "status": "BLOCKED",
+      "message": "\u00dcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 ManagerNote eset\u00e9n a vezet\u0151i l\u00e9p\u00e9s nem l\u00e9phet tov\u00e1bb; a Step `ManagerReview` marad."
+    },
+    {
+      "id": "T-AC9",
+      "criterion_id": "T-AC9",
+      "status": "BLOCKED",
+      "message": "Kit\u00f6lt\u00f6tt ManagerNote eset\u00e9n a vezet\u0151i l\u00e9p\u00e9s lez\u00e1rhat\u00f3; a Step `HRReview` lesz, a ManagerNote t\u00e1rol\u00f3dik."
+    },
+    {
+      "id": "T-AC10",
+      "criterion_id": "T-AC10",
+      "status": "BLOCKED",
+      "message": "A HR l\u00e9p\u00e9s \u0171rlapja a kor\u00e1bbi adatokat \u00e9s a vezet\u0151i megjegyz\u00e9st olvashat\u00f3an mutatja, \u00e9s tartalmazza a HRDecision \u00e9s HRComment mez\u0151ket."
+    },
+    {
+      "id": "T-AC11",
+      "criterion_id": "T-AC11",
+      "status": "BLOCKED",
+      "message": "\u00dcres HRDecision eset\u00e9n a HR l\u00e9p\u00e9s nem l\u00e9phet tov\u00e1bb; a Step `HRReview` marad."
+    },
+    {
+      "id": "T-AC12",
+      "criterion_id": "T-AC12",
+      "status": "BLOCKED",
+      "message": "\u00dcres vagy csak sz\u00f3k\u00f6zt tartalmaz\u00f3 HRComment eset\u00e9n a HR l\u00e9p\u00e9s nem l\u00e9phet tov\u00e1bb."
+    },
+    {
+      "id": "T-AC13",
+      "criterion_id": "T-AC13",
+      "status": "BLOCKED",
+      "message": "A HRDecision leg\u00f6rd\u00fcl\u0151 pontosan a k\u00e9t \u00e9rt\u00e9ket k\u00edn\u00e1lja; mindkett\u0151 menthet\u0151, a k\u00f3d helyesen t\u00e1rol\u00f3dik."
+    },
+    {
+      "id": "T-AC14",
+      "criterion_id": "T-AC14",
+      "status": "BLOCKED",
+      "message": "Elfogadott d\u00f6nt\u00e9ssel (Approved + indokl\u00e1s) a k\u00e9relem lez\u00e1rul: Step = `Closed`, HRDecision = Approved."
+    },
+    {
+      "id": "T-AC15",
+      "criterion_id": "T-AC15",
+      "status": "BLOCKED",
+      "message": "Elutas\u00edtott d\u00f6nt\u00e9ssel (Rejected + indokl\u00e1s) a k\u00e9relem lez\u00e1rul: Step = `Closed`, HRDecision = Rejected."
+    },
+    {
+      "id": "T-AC16",
+      "criterion_id": "T-AC16",
+      "status": "BLOCKED",
+      "message": "Lez\u00e1rt k\u00e9relmen nincs tov\u00e1bbi l\u00e9p\u00e9s; a mez\u0151k nem m\u00f3dos\u00edthat\u00f3k."
+    },
+    {
+      "id": "T-AC17",
+      "criterion_id": "T-AC17",
+      "status": "BLOCKED",
+      "message": "A l\u00e9p\u00e9sek sorrendje nem hagyhat\u00f3 ki: HR-d\u00f6nt\u00e9s a vezet\u0151i l\u00e9p\u00e9s el\u0151tt nem adhat\u00f3 meg; a vezet\u0151i l\u00e9p\u00e9s a bead\u00e1s el\u0151tt nem \u00e9rhet\u0151 el."
+    },
+    {
+      "id": "T-AC18",
+      "criterion_id": "T-AC18",
+      "status": "BLOCKED",
+      "message": "K\u00e9t k\u00e9relem egym\u00e1st\u00f3l f\u00fcggetlen\u00fcl halad; az egyik l\u00e9p\u00e9se nem m\u00f3dos\u00edtja a m\u00e1sikat."
+    },
+    {
+      "id": "T-AC19",
+      "criterion_id": "T-AC19",
+      "status": "BLOCKED",
+      "message": "Elutas\u00edtott vezet\u0151i (hi\u00e1nyos) l\u00e9p\u00e9s ut\u00e1n a kor\u00e1bbi t\u00e1rolt \u00e9rt\u00e9kek nem v\u00e1ltoznak."
+    },
+    {
+      "id": "T-AC20",
+      "criterion_id": "T-AC20",
+      "status": "BLOCKED",
+      "message": "A k\u00e9relmek list\u00e1ja megny\u00edlik a megadott oszlopokkal (EmployeeName, FromDate, ToDate, Step, HRDecision; RequestID rejtett), HU \u00e9s EN felirattal, a Step lokaliz\u00e1lt felirattal."
+    },
+    {
+      "id": "X-AC-LOCALIZATION",
+      "criterion_id": "X-AC-LOCALIZATION",
+      "status": "BLOCKED",
+      "message": "Every referenced HU and EN translation exists."
+    },
+    {
+      "id": "X-AC-WORKFLOW",
+      "criterion_id": "X-AC-WORKFLOW",
+      "status": "BLOCKED",
+      "message": "Native saves, committed Done flags, actual successor identities and HU/EN state agree; schema-valid and deployed are not live-effective."
+    }
+  ],
+  "checks": {
+    "baseline_restored": "ERROR",
+    "deployment_close": "PASS",
+    "connection_close": "PASS",
+    "package_unchanged": "PASS"
+  },
+  "package_hash": "e0a4f4505935678c77d167633dd76af60bd8e742de9cf114122bd99f63f91cce",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "specification": {
+    "path": "C:\\Oriana\\ElteAI\\ai-research-codes\\rounds\\round-0037\\01-spec.md",
+    "sha256": "eddc29472b01550bda594ac63b64765824261a719bee10c326323a08ae189f82",
+    "status": "DRAFT"
+  },
+  "lock_retained": true,
+  "exception_type": "FileNotFoundError",
+  "execution_step": "deploy",
+  "restore_error": {
+    "phase": "restore",
+    "operation": "restore_deployment",
+    "attempt": 1,
+    "exception_type": "_ProbeFailure",
+    "message": "Frozen recovery baselines changed.",
+    "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+    "rule_id": "RUNTIME_RECOVERY_INPUT",
+    "sql_errors": []
+  },
+  "recovery_required": true,
+  "execution_error": {
+    "phase": "deploy",
+    "operation": "check_remote_folder",
+    "path": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows",
+    "attempt": 1,
+    "exception_type": "FileNotFoundError",
+    "message": "Required file or directory was not found.",
+    "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+    "errno": 2,
+    "sql_errors": []
+  },
+  "diagnostics": [
+    {
+      "phase": "deploy",
+      "operation": "check_remote_folder",
+      "path": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Workflows",
+      "attempt": 1,
+      "exception_type": "FileNotFoundError",
+      "message": "Required file or directory was not found.",
+      "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+      "errno": 2,
+      "sql_errors": []
+    },
+    {
+      "phase": "restore",
+      "operation": "restore",
+      "attempt": 1,
+      "exception_type": "_ProbeFailure",
+      "message": "Frozen recovery baselines changed.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+      "rule_id": "RUNTIME_RECOVERY_INPUT",
+      "sql_errors": []
+    },
+    {
+      "phase": "deploy",
+      "operation": "deploy",
+      "attempt": 1,
+      "exception_type": "FileNotFoundError",
+      "message": "Required file or directory was not found.",
+      "suggested_fix": "Check the identified local or remote path and the deployment configuration.",
+      "errno": 2,
+      "sql_errors": []
+    },
+    {
+      "phase": "restore",
+      "operation": "restore_deployment",
+      "attempt": 1,
+      "exception_type": "_ProbeFailure",
+      "message": "Frozen recovery baselines changed.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+      "rule_id": "RUNTIME_RECOVERY_INPUT",
+      "sql_errors": []
+    }
+  ]
+}

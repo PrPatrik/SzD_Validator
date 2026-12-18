@@ -1,0 +1,124 @@
+{
+  "format_version": "1",
+  "run_id": "77bf00ae409a459eb4c2e752d171cddb",
+  "package_hash": "fb782810fd8c487431a5e50463fdd1e527dee598c520190fb7f3a66dbf868242",
+  "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+  "deploy": true,
+  "sql": [
+    {
+      "forward": "sql-forward-0.sql",
+      "forward_sha256": "21352bfbe3095b2920475fd8e9496a12d09b024de6488cd8dc6e7fe97ef78d22",
+      "rollback": "sql-rollback-0.sql",
+      "rollback_sha256": "b852c07cdd10e02c39d62bff0e7f2b4bb2e1fb979b8ccd1bc40ef36cff2c0b94"
+    },
+    {
+      "forward": "sql-forward-1.sql",
+      "forward_sha256": "f4a53c33fc4f89fe8af9c456b723f0ab66e5fc89218717e6d50892adc87dd54e",
+      "rollback": "sql-rollback-1.sql",
+      "rollback_sha256": "5ca849fbb0ac377b27b76009a3b7bfb1654e5382d7a1e01370c8038c861ab68a"
+    }
+  ],
+  "files": [
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_Asset.xml",
+      "backup": "xml-backup-0.bin",
+      "original_sha256": "763e0d1b16e83925b7bc0aaf30c42ab0296d83b1d91eb530171edefe539fdf40"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_AssetAssignment.xml",
+      "backup": "xml-backup-1.bin",
+      "original_sha256": "7349a9340f4baee9a2473a0a63af55810bf37367072e2919cec995674032c1fe"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/BusinessObject/BusinessObject_OEXP_AssetCategory.xml",
+      "backup": "xml-backup-2.bin",
+      "original_sha256": "27949aa9808453c4f7958156c3e87d0aedd02d599cf529f1816e61c0fea68b05"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/ComboDefinition_OEXP_AssetCategory.xml",
+      "backup": "xml-backup-3.bin",
+      "original_sha256": "f75d80db8f62c687866176c279d4b60ce9bed2b31a77c650d5bb346b99056733"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/ComboDefinition/ComboDefinition_OEXP_AssetStatus.xml",
+      "backup": "xml-backup-4.bin",
+      "original_sha256": "f218eda05d6b1315d5072060d551b0b73f37bd4fda97ae126ef8f4dee890a8d4"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_Asset.xml",
+      "backup": "xml-backup-5.bin",
+      "original_sha256": "b3ac2638c0b6c8bd504e9452067b25be6ea003e098b9f6fcf94cc8fb2c4ee103"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AssetAssignment.xml",
+      "backup": "xml-backup-6.bin",
+      "original_sha256": "29e3f0617f368d688ab6995b1f623618281ebeeddc1ecf1b6c09d433416d623c"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Component/Component_OEXP_AssetCategory.xml",
+      "backup": "xml-backup-7.bin",
+      "original_sha256": "9444b72cab1d2a81dd4e02e36310bf3520d23d305f8184fc7fea275e993ae069"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_Asset.xml",
+      "backup": "xml-backup-8.bin",
+      "original_sha256": "d8d0075bc3eec4da6b01ab17b601c9f8619016f35bcc6e8058be7602863e368d"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AssetAssignment.xml",
+      "backup": "xml-backup-9.bin",
+      "original_sha256": "e919d83289aae0b3e7c42978ba4e39c93a1f9be717b7fcac6af8163e44b26633"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DataDefinition/DataDefinition_OEXP_AssetCategory.xml",
+      "backup": "xml-backup-10.bin",
+      "original_sha256": "26f616c77cc592a70e06b0d6f32b68a20ee2bedac7e2aae2d27e10e09b590973"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_Asset.xml",
+      "backup": "xml-backup-11.bin",
+      "original_sha256": "e40bfb2591991aa50cb5c808d45af77f29c4575b9e658e656532180ed97d9fca"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_AssetAssignment.xml",
+      "backup": "xml-backup-12.bin",
+      "original_sha256": "35d5796c59975eb34dee8fec6b7bd6e1d55ea746ca3c809c38f325592566634a"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/DisplayDefinition/DisplayDefinition_OEXP_AssetCategory.xml",
+      "backup": "xml-backup-13.bin",
+      "original_sha256": "a3ac2292264027e6ca89014a7f3b9459f57980fb8b0eefb9bfdcafafbfe6dd80"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_Asset.xml",
+      "backup": "xml-backup-14.bin",
+      "original_sha256": "48962887ad317e6d24e826e06aa83a86c26c925dbbe84c6f398361973c5be419"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_AssetAssignment.xml",
+      "backup": "xml-backup-15.bin",
+      "original_sha256": "c91713fc9032816127b87f582c239bba6ea344376811ed916cbf6456142aec37"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/EditForm/Form_OEXP_AssetCategory.xml",
+      "backup": "xml-backup-16.bin",
+      "original_sha256": "b61a1b56b558ff22361f60ea2ca368b8ca1216aa00e86e145cfbb66147391970"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_Asset.xml",
+      "backup": "xml-backup-17.bin",
+      "original_sha256": "075f4310657b2cc0d392d59684ff5a756c242dffa9c7d714ad8d15b1d7c2b881"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_AssetAssignment.xml",
+      "backup": "xml-backup-18.bin",
+      "original_sha256": "b48b098cf579d0a83eeb121c74e310ac514527ac70aee2057324b1922403f50c"
+    },
+    {
+      "remote": "C:/Oriana/2025.11.-2026.06/Effector/Betanulo/XML/Screen/Screen_OEXP_AssetCategory.xml",
+      "backup": "xml-backup-19.bin",
+      "original_sha256": "046131da3929cc94487ef55e081740175a74c8f09afcff4a2f906f68d030f1bb"
+    }
+  ],
+  "baselines_sha256": "f9b28ca03becb14f83161e8ea2f5f2fcab69cad718eb076bab6459fc08b5ff7b"
+}

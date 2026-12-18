@@ -1,0 +1,29 @@
+{
+  "id": "T-AC30",
+  "status": "FAIL",
+  "message": "Valid UI save did not create exactly one active identity.",
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "episode",
+      "sql_record": {
+        "EpisodeID": 22,
+        "Title": "s4_6280a6bf015b4f01be4462b36fbfd0ab_ac36c178|episode",
+        "RecordingDate": "2026-12-15",
+        "TargetSeconds": 600,
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "create",
+      "entity": "episode",
+      "sql_record": {
+        "EpisodeID": 23,
+        "Title": "s4_6280a6bf015b4f01be4462b36fbfd0ab_b73406c5|episode",
+        "RecordingDate": "2026-12-15",
+        "TargetSeconds": 300,
+        "Deleted": 0
+      }
+    }
+  ]
+}

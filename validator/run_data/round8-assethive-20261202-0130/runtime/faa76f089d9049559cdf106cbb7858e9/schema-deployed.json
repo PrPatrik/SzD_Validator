@@ -1,0 +1,285 @@
+{
+  "database_name": "New",
+  "metadata_visible": 1,
+  "can_create_table": 1,
+  "can_alter_schema": 1,
+  "can_reference_category": 1,
+  "can_reference_schema": 1,
+  "objects": [
+    {
+      "name": "OEXP_Asset",
+      "type": "U "
+    },
+    {
+      "name": "OEXP_AssetAssignment",
+      "type": "U "
+    },
+    {
+      "name": "OEXP_AssetCategory",
+      "type": "U "
+    }
+  ],
+  "columns": [
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "Id",
+      "data_type": "uniqueidentifier",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(newid())",
+      "primary_key": true
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "CategoryId",
+      "data_type": "uniqueidentifier",
+      "is_nullable": false,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "Name",
+      "data_type": "nvarchar",
+      "is_nullable": false,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "Manufacturer",
+      "data_type": "nvarchar",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "Model",
+      "data_type": "nvarchar",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "SerialNumber",
+      "data_type": "nvarchar",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "ServiceTag",
+      "data_type": "nvarchar",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "PurchaseDate",
+      "data_type": "datetime2",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "WarrantyExpiry",
+      "data_type": "datetime2",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "Status",
+      "data_type": "nvarchar",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(N'Available')",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "LicenseQuantity",
+      "data_type": "int",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "CreatedAt",
+      "data_type": "datetime2",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(getutcdate())",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "UpdatedAt",
+      "data_type": "datetime2",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(getutcdate())",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_Asset",
+      "column_name": "Deleted",
+      "data_type": "tinyint",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "((0))",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "Id",
+      "data_type": "uniqueidentifier",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(newid())",
+      "primary_key": true
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "AssetId",
+      "data_type": "uniqueidentifier",
+      "is_nullable": false,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "EmployeeName",
+      "data_type": "nvarchar",
+      "is_nullable": false,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "IssuedAt",
+      "data_type": "datetime2",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(getutcdate())",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "ReturnedAt",
+      "data_type": "datetime2",
+      "is_nullable": true,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "CreatedAt",
+      "data_type": "datetime2",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(getutcdate())",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "UpdatedAt",
+      "data_type": "datetime2",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(getutcdate())",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetAssignment",
+      "column_name": "Deleted",
+      "data_type": "tinyint",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "((0))",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetCategory",
+      "column_name": "Id",
+      "data_type": "uniqueidentifier",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(newid())",
+      "primary_key": true
+    },
+    {
+      "table_name": "OEXP_AssetCategory",
+      "column_name": "Name",
+      "data_type": "nvarchar",
+      "is_nullable": false,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetCategory",
+      "column_name": "ColorCode",
+      "data_type": "nvarchar",
+      "is_nullable": false,
+      "is_identity": false,
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetCategory",
+      "column_name": "CreatedAt",
+      "data_type": "datetime2",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(getutcdate())",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetCategory",
+      "column_name": "UpdatedAt",
+      "data_type": "datetime2",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "(getutcdate())",
+      "primary_key": false
+    },
+    {
+      "table_name": "OEXP_AssetCategory",
+      "column_name": "Deleted",
+      "data_type": "tinyint",
+      "is_nullable": false,
+      "is_identity": false,
+      "default_definition": "((0))",
+      "primary_key": false
+    }
+  ],
+  "foreign_keys": [
+    {
+      "source_schema": "dbo",
+      "source_table": "OEXP_Asset",
+      "source_column": "CategoryId",
+      "target_schema": "dbo",
+      "target_table": "OEXP_AssetCategory",
+      "target_column": "Id",
+      "is_disabled": false,
+      "is_not_trusted": false
+    },
+    {
+      "source_schema": "dbo",
+      "source_table": "OEXP_AssetAssignment",
+      "source_column": "AssetId",
+      "target_schema": "dbo",
+      "target_table": "OEXP_Asset",
+      "target_column": "Id",
+      "is_disabled": false,
+      "is_not_trusted": false
+    }
+  ],
+  "triggers": []
+}

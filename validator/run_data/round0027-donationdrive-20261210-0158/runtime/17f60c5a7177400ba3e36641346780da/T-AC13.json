@@ -1,0 +1,25 @@
+{
+  "id": "T-AC13",
+  "criterion_id": "T-AC13",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 37,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_d8d72eb5|d",
+        "Amount": "0.01",
+        "AmountInput": "0.01",
+        "Currency": "USD",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "3.70",
+        "Deleted": 0
+      }
+    }
+  ]
+}

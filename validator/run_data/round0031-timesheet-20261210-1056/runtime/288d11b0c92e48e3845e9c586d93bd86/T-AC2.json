@@ -1,0 +1,44 @@
+{
+  "id": "T-AC2",
+  "criterion_id": "T-AC2",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "project",
+      "sql_record": {
+        "ProjectID": 2,
+        "ProjectName": "s4_de715eee3ec8494f814aabd8293b8575_4857a41e|p",
+        "HourBudget": 100,
+        "HourBudgetInput": "100",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "ProjectName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ProjectName",
+      "record_id": 2,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "ProjectName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "ProjectName",
+      "record_id": 2,
+      "committed_unchanged": true
+    }
+  ]
+}

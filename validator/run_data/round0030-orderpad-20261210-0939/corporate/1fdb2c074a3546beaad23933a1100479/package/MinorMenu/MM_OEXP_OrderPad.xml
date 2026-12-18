@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MinorMenu xmlns="http://effector.hu/schema/ns/minormenu">
+  <Menu>
+    <Item>
+      <ResourceName>Screen_OEXP_OrderPadOrderList</ResourceName>
+      <Caption>[#OEXP_OrderPad_MM.OrderList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_OrderPadLineList</ResourceName>
+      <Caption>[#OEXP_OrderPad_MM.LineList#]</Caption>
+    </Item>
+    <Item>
+      <ResourceName>Screen_OEXP_OrderPadRundown</ResourceName>
+      <Caption>[#OEXP_OrderPad_MM.Rundown#]</Caption>
+    </Item>
+  </Menu>
+</MinorMenu>

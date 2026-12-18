@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Screen xmlns="http://effector.hu/schema/ns/screen">
+<Caption>[#OEXP_BoardShelf_UI.Game#]</Caption>
+<Width>750</Width><Height>650</Height>
+<Component>Component_OEXP_BoardShelfGameEdit</Component>
+</Screen>

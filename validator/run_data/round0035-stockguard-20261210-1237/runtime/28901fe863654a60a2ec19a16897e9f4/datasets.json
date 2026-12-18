@@ -1,0 +1,3317 @@
+[
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "22330036a366",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e1df8984|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 6
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "22330036a366",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e1df8984|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 6
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "22330036a366",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e1df8984|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 6
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "22330036a366",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "MinStock": 20,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 6
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c986ec0c|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 15,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 23
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardMovementList",
+    "rows": [
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c986ec0c|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 15,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 23
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 21
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 20
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 18
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 17
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 15
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 14
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 1,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 12
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 11
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 8
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 6
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 4
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 2
+      },
+      {
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "DirectionLabel": "Bev\u00e9tel",
+        "Quantity": 50,
+        "MovedOn": "/Date(1796079600000+0100)/",
+        "MovementID": 1
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "01b9470aacab",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c986ec0c|i",
+        "MinStock": 20,
+        "CurrentStock": 15,
+        "NeedsReorder": true,
+        "ItemID": 16
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "1aa61a2452c6",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 9
+      },
+      {
+        "ItemCode": "22330036a366",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "MinStock": 20,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 6
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "50539850b8f7",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e67e5929|i",
+        "MinStock": 10,
+        "CurrentStock": 0,
+        "NeedsReorder": true,
+        "ItemID": 7
+      },
+      {
+        "ItemCode": "80df53bf086b",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 11
+      },
+      {
+        "ItemCode": "8ba85e6df0d5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 13
+      },
+      {
+        "ItemCode": "8d7e6dbc54a5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 10
+      },
+      {
+        "ItemCode": "981e49350db4",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0fffe7f7|i",
+        "MinStock": 10,
+        "CurrentStock": 0,
+        "NeedsReorder": true,
+        "ItemID": 15
+      },
+      {
+        "ItemCode": "a759f59e059b",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 8
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      },
+      {
+        "ItemCode": "ccc502c98644",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 12
+      },
+      {
+        "ItemCode": "def9531d252a",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_85c94c81|i",
+        "MinStock": 10,
+        "CurrentStock": 0,
+        "NeedsReorder": true,
+        "ItemID": 17
+      },
+      {
+        "ItemCode": "f8c686e8a969",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 14
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  },
+  {
+    "definition": "DataDefinition_OEXP_StockGuardItemList",
+    "rows": [
+      {
+        "ItemCode": "0161d0ab0c11",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6672eeec|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 2
+      },
+      {
+        "ItemCode": "01b9470aacab",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c986ec0c|i",
+        "MinStock": 20,
+        "CurrentStock": 15,
+        "NeedsReorder": true,
+        "ItemID": 16
+      },
+      {
+        "ItemCode": "085b9c55f7b9",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0eb29e54|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 5
+      },
+      {
+        "ItemCode": "1aa61a2452c6",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d08495ad|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 9
+      },
+      {
+        "ItemCode": "1e428bbce3be",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d221ba02|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 18
+      },
+      {
+        "ItemCode": "22330036a366",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_edited",
+        "MinStock": 20,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 6
+      },
+      {
+        "ItemCode": "33263fad1ef8",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_cd94ffce|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 1
+      },
+      {
+        "ItemCode": "50539850b8f7",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_e67e5929|i",
+        "MinStock": 10,
+        "CurrentStock": 0,
+        "NeedsReorder": true,
+        "ItemID": 7
+      },
+      {
+        "ItemCode": "80df53bf086b",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_c8a1825b|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 11
+      },
+      {
+        "ItemCode": "8ba85e6df0d5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_d1003253|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 13
+      },
+      {
+        "ItemCode": "8d7e6dbc54a5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_6bfc711b|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 10
+      },
+      {
+        "ItemCode": "981e49350db4",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0fffe7f7|i",
+        "MinStock": 10,
+        "CurrentStock": 0,
+        "NeedsReorder": true,
+        "ItemID": 15
+      },
+      {
+        "ItemCode": "a759f59e059b",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_0575a075|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 8
+      },
+      {
+        "ItemCode": "b0c7582a33da",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_5a244d24|i",
+        "MinStock": 0,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 3
+      },
+      {
+        "ItemCode": "c9b6128bedd5",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_ba48f0be|i",
+        "MinStock": 10,
+        "CurrentStock": null,
+        "NeedsReorder": false,
+        "ItemID": 4
+      },
+      {
+        "ItemCode": "ccc502c98644",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_299b0863|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 12
+      },
+      {
+        "ItemCode": "def9531d252a",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_85c94c81|i",
+        "MinStock": 10,
+        "CurrentStock": 0,
+        "NeedsReorder": true,
+        "ItemID": 17
+      },
+      {
+        "ItemCode": "f8c686e8a969",
+        "ItemName": "s4_0fc01edf13d4491dbea6a38567356fa2_baeea8b6|i",
+        "MinStock": 10,
+        "CurrentStock": 50,
+        "NeedsReorder": false,
+        "ItemID": 14
+      }
+    ],
+    "page": 1,
+    "filters": [],
+    "searches": []
+  }
+]

@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_LeaveFlow_EditForm.ManagerApproval_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_LeaveFlowRequest_ManagerApproval</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_LeaveFlowManagerApprovalEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_EmployeeName">
+      <!-- T-AC7: submitted data shown read-only on the manager step's own form.
+           GROUNDING CAVEAT: EmployeeName/FromDate/ToDate are joined in from the Head table by
+           this form's own DataDefinition (DataDefinition_OEXP_LeaveFlowManagerApprovalEdit.xml)
+           but are NOT declared in this BusinessObject's own <Fields> list, since they belong to
+           a different step's table. No round-0005/0006/0010/0011 exemplar shows a Form binding
+           to a DataDefinition column absent from its own BusinessObject's Fields — this is an
+           additional, explicitly ungrounded assumption beyond the proven Head/Step BO/Workflow
+           grammar, needed to satisfy the spec's own "show prior data read-only" requirement
+           without inventing a new control/element type. -->
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_EmployeeName</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.ManagerApproval_EmployeeName#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_EmployeeName</Name>
+          <BindingName>EmployeeName</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_FromDate">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_FromDate</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.ManagerApproval_FromDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_FromDate</Name>
+          <BindingName>FromDate</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ToDate">
+      <Rules>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ToDate</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.ManagerApproval_ToDate#]</Caption>
+        </Control>
+        <Control>
+          <Type>Date</Type>
+          <Name>Date_ToDate</Name>
+          <BindingName>ToDate</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ManagerNote">
+      <Rules>
+        <!-- T-AC8: reject empty or whitespace-only manager note; the step cannot advance -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.ManagerNote##]'.replace(/^\s+|\s+$/g, '') == ''
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_ManagerNote</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.ManagerApproval_ManagerNote#]</Caption>
+        </Control>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ManagerNote</Name>
+          <BindingName>ManagerNote</BindingName>
+          <MaxLength>300</MaxLength>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_Done">
+      <!-- T-AC9: saving with a non-blank ManagerNote (OnValidate already enforced) completes the
+           step; Done is computed true on every successful save (see the identical pattern and
+           its grounding caveat in Form_OEXP_LeaveFlowRequestHead.xml) -->
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+        <Readonly type="Constant" return="boolean" default="true"><![CDATA[
+true
+]]></Readonly>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>CheckBox</Type>
+          <Name>CheckBox_Done</Name>
+          <BindingName>Done</BindingName>
+          <ComputedValue type="Constant" return="boolean" default="true">true</ComputedValue>
+          <Recomputing>Always</Recomputing>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ManagerApprovalID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ManagerApprovalID</Name>
+          <BindingName>ManagerApprovalID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_HeadID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_HeadID</Name>
+          <BindingName>HeadID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.ManagerApproval_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_LeaveFlow_EditForm.ManagerApproval_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

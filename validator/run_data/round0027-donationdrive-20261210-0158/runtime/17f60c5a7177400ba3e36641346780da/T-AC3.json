@@ -1,0 +1,49 @@
+{
+  "id": "T-AC3",
+  "criterion_id": "T-AC3",
+  "status": "PASS",
+  "message": "Native UI and required committed SQL evidence verified.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "create",
+      "entity": "donation",
+      "sql_record": {
+        "DonationID": 4,
+        "DonorName": "s4_be0596080d9c4624b8ff76851ee3a570_44e09958|d",
+        "Amount": "25.50",
+        "AmountInput": "25.50",
+        "Currency": "EUR",
+        "Purpose": "Health",
+        "DonatedOn": "2026-12-01",
+        "IsAnonymous": false,
+        "AmountHuf": "10200.00",
+        "Deleted": 0
+      }
+    },
+    {
+      "operation": "reject_create",
+      "field": "DonorName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DonorName",
+      "record_id": 4,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_create",
+      "field": "DonorName",
+      "record_id": null,
+      "committed_unchanged": true
+    },
+    {
+      "operation": "reject_edit",
+      "field": "DonorName",
+      "record_id": 4,
+      "committed_unchanged": true
+    }
+  ]
+}

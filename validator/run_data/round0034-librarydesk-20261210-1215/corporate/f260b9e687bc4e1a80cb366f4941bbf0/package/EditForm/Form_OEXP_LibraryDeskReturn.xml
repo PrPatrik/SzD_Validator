@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://effector.hu/schema/ns/form">
+  <Caption>[#OEXP_LibraryDesk_EditForm.Return_Caption#]</Caption>
+  <BusinessObject>BusinessObject_OEXP_LibraryDeskReturn</BusinessObject>
+  <DataDefinition>DataDefinition_OEXP_LibraryDeskReturnEdit</DataDefinition>
+  <ControlGroups>
+    <ControlGroup name="CG_LoanID">
+      <Rules>
+        <!-- T-AC11: loan selection is mandatory; '0' guards the lookup's empty-FK state -->
+        <Required type="Simple" return="boolean" default="true"><![CDATA[
+'[##Field.LoanID##]' == '' || '[##Field.LoanID##]' == '0'
+]]></Required>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>Label</Type>
+          <Name>Label_LoanID</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Return_Loan#]</Caption>
+        </Control>
+        <Control>
+          <!-- T-AC9/T-AC11: real QueryTextBox lookup, restricted to active (not yet returned)
+               loans only, grounded verbatim on round-0003's proven live QueryTextBox grammar -->
+          <Type>QueryTextBox</Type>
+          <Name>QTB_LoanID</Name>
+          <BindingName>LoanID</BindingName>
+          <Screen>Screen_OEXP_LibraryDeskLoanActiveQTB</Screen>
+          <DataDefinition>DataDefinition_OEXP_LibraryDeskLoanActiveQTB</DataDefinition>
+          <KeyColumnDefinition>loan.LoanID</KeyColumnDefinition>
+          <ValueColumn>LoanLabel</ValueColumn>
+          <Width>320</Width>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="CG_ReturnID">
+      <Rules>
+        <Visible type="Constant" return="boolean" default="false"><![CDATA[
+false
+]]></Visible>
+      </Rules>
+      <Controls>
+        <Control>
+          <Type>TextBox</Type>
+          <Name>TextBox_ReturnID</Name>
+          <BindingName>ReturnID</BindingName>
+        </Control>
+      </Controls>
+    </ControlGroup>
+    <ControlGroup name="ButtonGroup">
+      <Controls>
+        <Control>
+          <Type>SaveButton</Type>
+          <Name>SaveButton</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Return_Save#]</Caption>
+        </Control>
+        <Control>
+          <Type>CancelButton</Type>
+          <Name>CancelButton</Name>
+          <Caption>[#OEXP_LibraryDesk_EditForm.Return_Cancel#]</Caption>
+        </Control>
+      </Controls>
+    </ControlGroup>
+  </ControlGroups>
+  <ControlGroupOrders>
+    <ControlGroupOrder isAutomatic="true" />
+  </ControlGroupOrders>
+</Form>

@@ -1,0 +1,341 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "ERROR",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_TEST_EXECUTION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test failed at open_new_form (TimeoutError); inspect report.json and restoration evidence.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Generated test did not verify restoration; inspect its recovery journal before another run.",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: reconcile_business_writes; _ProbeFailure; rule_id=RUNTIME_REMOTE_COMMAND; remote_exit_code=1. Remote runtime command reported an error; raw output is withheld.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: verify_fixture_baseline_after_cleanup_error; _ProbeFailure; rule_id=RUNTIME_FIXTURE_BASELINE. Fixture baseline could not be independently verified.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_EXECUTION_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "runtime: business_acceptance; TimeoutError. Operation failed; arbitrary exception text is omitted to protect credentials.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_RESTORE_OPERATION",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "restore: restore_deployment; _ProbeFailure; rule_id=RUNTIME_FIXTURE_BASELINE. Fixture baseline could not be independently verified.",
+      "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_APPLICATION_ERROR",
+      "severity": "error",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "CreateFormData; HTTP 422",
+      "suggested_fix": "Inspect the application operation and identified SQL binding; do not change rollback safety rules."
+    },
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261210121612.5263",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 300580.66560002044,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round34.py",
+    "test_sha256": "fed240c18ae9f5e30827aa649f7b3033e121e1486ee542d2c120ad3ff6cdd8b4",
+    "package_hash": "20dd9ce38f4d516acceda9698be89474165fff488266728a3e38628885c9652e",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0034-librarydesk-20261210-1215\\runtime\\02bbf693588a4c3c9f5aa77b57ba436a",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0034-librarydesk-20261210-1215\\runtime\\02bbf693588a4c3c9f5aa77b57ba436a\\report.json",
+    "restore": "MANUAL_REQUIRED",
+    "checks": {
+      "baseline_restored": "ERROR",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "PASS",
+        "criterion_id": "T-AC1",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC2",
+        "status": "FAIL",
+        "criterion_id": "T-AC2",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC3",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC3",
+        "message": "Native QTB_BookID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence."
+      },
+      {
+        "id": "T-AC4",
+        "status": "PASS",
+        "criterion_id": "T-AC4",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC5",
+        "status": "FAIL",
+        "criterion_id": "T-AC5",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC6",
+        "status": "FAIL",
+        "criterion_id": "T-AC6",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC7",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC7",
+        "message": "Native QTB_BookID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence."
+      },
+      {
+        "id": "T-AC8",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC8",
+        "message": "Native QTB_BookID QueryTextBox picker has no reviewed frontend binding; SQL is not lookup evidence."
+      },
+      {
+        "id": "T-AC9",
+        "status": "ERROR",
+        "criterion_id": "T-AC9",
+        "message": "Execution stopped at open_new_form: TimeoutError"
+      },
+      {
+        "id": "T-AC10",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC10",
+        "message": "Visszavétel után a könyv újra kölcsönözhető (új aktív kölcsönzés menthető)."
+      },
+      {
+        "id": "T-AC11",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC11",
+        "message": "Már lezárt kölcsönzésen a Visszavétel vezérlő nem érhető el vagy hatástalan; a ReturnedOn nem módosul."
+      },
+      {
+        "id": "T-AC12",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC12",
+        "message": "A Visszavétel vezérlő HU/EN felirattal látszik a kölcsönzés űrlapján vagy listáján, és valódi kattintással működik (nem csak adatbázis-művelet)."
+      },
+      {
+        "id": "T-AC13",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC13",
+        "message": "A könyv Status mezője az űrlapon nem szerkeszthető (csak olvasható); aktív kölcsönzés mellett a Status SQL-ben is OnLoan marad az űrlapi mentések után."
+      },
+      {
+        "id": "T-AC14",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC14",
+        "message": "Aktív kölcsönzéssel rendelkező könyvön a valódi Törlés gomb (`DeleteButton`) látható hibaüzenettel elutasítja a törlést; a könyv és a kölcsönzés megmarad (`Deleted = 0`). A törlési védelem mechanizmusa (ValidateRule a törlés útján vagy tárolt eljárás) groundingból származzon; ha a platform nem támogatja, ez a feltétel BLOCKED, és ezt a jelentésben ki kell mondani."
+      },
+      {
+        "id": "T-AC15",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC15",
+        "message": "Kölcsönzés nélküli vagy csak lezárt kölcsönzésű könyv a Törlés gombbal törölhető (logikailag: `Deleted = 1`), a védelem nem akadályoz."
+      },
+      {
+        "id": "T-AC16",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC16",
+        "message": "OverdueDays aktív kölcsönzésnél: DueOn = ma − 5 nap esetén 5; DueOn = ma vagy jövőbeli esetén 0."
+      },
+      {
+        "id": "T-AC17",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC17",
+        "message": "OverdueDays lezárt kölcsönzésnél a ReturnedOn − DueOn alapján: határidőn belül visszavétel esetén 0; 3 nap késéssel visszavéve 3, és a ma múlásával nem változik."
+      },
+      {
+        "id": "T-AC18",
+        "status": "BLOCKED",
+        "criterion_id": "T-AC18",
+        "message": "A könyvlista megnyílik a megadott oszlopokkal (Title, Author, Status; BookID rejtett); a kölcsönzéslista a (Book, ReaderName, LoanedOn, DueOn, ReturnedOn, OverdueDays; LoanID rejtett) oszlopokkal, HU és EN felirattal."
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "BLOCKED",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Every referenced HU and EN translation exists."
+      }
+    ],
+    "diagnostics": [
+      {
+        "phase": "restore",
+        "operation": "reconcile_business_writes",
+        "attempt": 1,
+        "exception_type": "_ProbeFailure",
+        "message": "Remote runtime command reported an error; raw output is withheld.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "rule_id": "RUNTIME_REMOTE_COMMAND",
+        "remote_exit_code": 1,
+        "sql_errors": []
+      },
+      {
+        "phase": "restore",
+        "operation": "verify_fixture_baseline_after_cleanup_error",
+        "attempt": 1,
+        "exception_type": "_ProbeFailure",
+        "message": "Fixture baseline could not be independently verified.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "rule_id": "RUNTIME_FIXTURE_BASELINE",
+        "sql_errors": []
+      },
+      {
+        "phase": "runtime",
+        "operation": "business_acceptance",
+        "attempt": 1,
+        "exception_type": "TimeoutError",
+        "message": "Operation failed; arbitrary exception text is omitted to protect credentials.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "sql_errors": []
+      },
+      {
+        "phase": "restore",
+        "operation": "restore_deployment",
+        "attempt": 1,
+        "exception_type": "_ProbeFailure",
+        "message": "Fixture baseline could not be independently verified.",
+        "suggested_fix": "Inspect the identified operation and resource; reconcile the deployment journal before retrying.",
+        "rule_id": "RUNTIME_FIXTURE_BASELINE",
+        "sql_errors": []
+      }
+    ],
+    "recovery_required": true,
+    "lock_retained": true,
+    "application_diagnostics": [
+      {
+        "operation": "CreateFormData",
+        "http_status": 422,
+        "kind": "http",
+        "lookup_status": "missing_reference"
+      },
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261210121612.5263",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}

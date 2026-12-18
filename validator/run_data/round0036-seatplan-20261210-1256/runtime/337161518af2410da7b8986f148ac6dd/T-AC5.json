@@ -1,0 +1,129 @@
+{
+  "id": "T-AC5",
+  "criterion_id": "T-AC5",
+  "status": "BLOCKED",
+  "message": "Split native master/detail roles are absent or ambiguous.",
+  "executed": true,
+  "observations": [
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 15,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_dc15ef68|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 16,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_4d65918c|e",
+        "Seats": 10,
+        "SeatsInput": "10",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "event",
+      "sql_record": {
+        "EventID": 17,
+        "EventName": "s4_56062619f7c5487e9c8cf09d712d2f4b_b7fe14af|e",
+        "Seats": 5,
+        "SeatsInput": "5",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 1,
+        "EventID": 16,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_caa2a1c8|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 2,
+        "EventID": 16,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_53426058|g",
+        "SeatNumber": 5,
+        "SeatNumberInput": "5",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 3,
+        "EventID": 16,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_2d9ffab5|g",
+        "SeatNumber": 8,
+        "SeatNumberInput": "8",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 4,
+        "EventID": 16,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_1013e2f8|g",
+        "SeatNumber": 2,
+        "SeatNumberInput": "2",
+        "Status": "Cancelled",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 5,
+        "EventID": 16,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_25687c8e|g",
+        "SeatNumber": 9,
+        "SeatNumberInput": "9",
+        "Status": "Cancelled",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    },
+    {
+      "operation": "sql_dependency_fixture",
+      "entity": "booking",
+      "sql_record": {
+        "BookingID": 6,
+        "EventID": 17,
+        "GuestName": "s4_56062619f7c5487e9c8cf09d712d2f4b_f3d3c8c8|g",
+        "SeatNumber": 1,
+        "SeatNumberInput": "1",
+        "Status": "Reserved",
+        "Deleted": 0
+      },
+      "native_acceptance": false
+    }
+  ]
+}

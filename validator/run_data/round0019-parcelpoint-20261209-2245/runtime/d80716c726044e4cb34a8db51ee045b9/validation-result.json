@@ -1,0 +1,150 @@
+{
+  "layer": "runtime_acceptance",
+  "status": "FAIL",
+  "findings": [
+    {
+      "layer": "runtime_acceptance",
+      "rule_id": "RUNTIME_LOGIN_SESSION_PROBE",
+      "severity": "warning",
+      "category": "execution",
+      "artifact": null,
+      "artifact_path": null,
+      "location": null,
+      "element_path": null,
+      "error_type": null,
+      "line": null,
+      "column": null,
+      "rule_id_inferred": false,
+      "repairable": false,
+      "message": "Anonymous session probe was superseded by verified authentication; Login; HTTP 422; reference=261209224636.0706",
+      "suggested_fix": "Correct the runtime inputs and rerun the requested runtime command."
+    }
+  ],
+  "duration_ms": 914082.0778000634,
+  "metadata": {
+    "scope": "generated_deploy_test",
+    "runtime_executed": true,
+    "test_file": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\deploy_tests\\stage4_round19.py",
+    "test_sha256": "6abe9e9096f8fbf0e0fa636d2038b6959ff5f8db372573d0e904dbdff6226ea5",
+    "package_hash": "54a9a08c496456cead4d6de0dd240f27baed59df402671abfdc3332cf5987b1f",
+    "target_id": "betanulo-new-test",
+    "target_sha256": "636bc09d1d5c968c16b6131e5bb3c59ad95ab4874696e8995ff8f71beb78cbfc",
+    "evidence_directory": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0019-parcelpoint-20261209-2245\\runtime\\d80716c726044e4cb34a8db51ee045b9",
+    "returncode": 1,
+    "generated_report": "C:\\Oriana\\OrianaAI\\OrianaAI\\OrianaCodeGen\\run_data\\round0019-parcelpoint-20261209-2245\\runtime\\d80716c726044e4cb34a8db51ee045b9\\report.json",
+    "restore": "PASS",
+    "checks": {
+      "baseline_restored": "PASS",
+      "fixture_cleanup": "PASS",
+      "deployment_close": "PASS",
+      "connection_close": "PASS",
+      "package_unchanged": "PASS"
+    },
+    "full_acceptance": false,
+    "cases": [
+      {
+        "id": "T-AC1",
+        "status": "PASS",
+        "criterion_id": "T-AC1",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC2",
+        "status": "FAIL",
+        "criterion_id": "T-AC2",
+        "message": "No visible validation evidence for the rejected input."
+      },
+      {
+        "id": "T-AC3",
+        "status": "PASS",
+        "criterion_id": "T-AC3",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC4",
+        "status": "PASS",
+        "criterion_id": "T-AC4",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC5",
+        "status": "PASS",
+        "criterion_id": "T-AC5",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC6",
+        "status": "PASS",
+        "criterion_id": "T-AC6",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC7",
+        "status": "PASS",
+        "criterion_id": "T-AC7",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC8",
+        "status": "PASS",
+        "criterion_id": "T-AC8",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC9",
+        "status": "PASS",
+        "criterion_id": "T-AC9",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC10",
+        "status": "PASS",
+        "criterion_id": "T-AC10",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC11",
+        "status": "PASS",
+        "criterion_id": "T-AC11",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "T-AC12",
+        "status": "FAIL",
+        "criterion_id": "T-AC12",
+        "message": "Visible columns differ from the specification."
+      },
+      {
+        "id": "X-AC-LOCALIZATION",
+        "status": "PASS",
+        "criterion_id": "X-AC-LOCALIZATION",
+        "message": "Native UI and required committed SQL evidence verified."
+      },
+      {
+        "id": "X-AC-DELETED",
+        "status": "FAIL",
+        "criterion_id": "X-AC-DELETED",
+        "message": "Visible columns differ from the specification."
+      },
+      {
+        "id": "X-AC-DATES",
+        "status": "PASS",
+        "criterion_id": "X-AC-DATES",
+        "message": "Native UI and required committed SQL evidence verified."
+      }
+    ],
+    "lock_retained": false,
+    "application_diagnostics": [
+      {
+        "operation": "Login",
+        "http_status": 422,
+        "kind": "http",
+        "reference_code": "261209224636.0706",
+        "lookup_status": "pending",
+        "authentication_probe": "resolved"
+      }
+    ]
+  },
+  "run_context": null,
+  "passed": false
+}
